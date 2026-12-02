@@ -7,6 +7,7 @@ import Contacts from './Contacts';
 import Dialer from './Dialer';
 import Home from './Home';
 import Messages from './Messages';
+import Settings from './Settings';
 
 export const apps: Partial<Record<SimScreen, ComponentType>> = {
   home: Home,
@@ -16,4 +17,5 @@ export const apps: Partial<Record<SimScreen, ComponentType>> = {
   messages: Messages,
   chat: Chat,
   camera: Camera,
+  settings: Settings,
 };

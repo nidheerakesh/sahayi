@@ -45,6 +45,21 @@ describe('mock apps', () => {
     });
   });
 
+  describe('settings', () => {
+    it('flips Wi-Fi on and off and shows the state in words', () => {
+      const { container } = render(<Frame start="settings" hl={null} onTap={() => {}} />);
+      expect(el(container, 'toggle-wifi')).toHaveTextContent('Off');
+      fireEvent.click(el(container, 'toggle-wifi'));
+      expect(el(container, 'toggle-wifi')).toHaveTextContent('On');
+      expect(el(container, 'toggle-bluetooth')).toHaveTextContent('Off');
+    });
+
+    it('lists Wi-Fi, Bluetooth and Airplane mode as sim targets', () => {
+      const { container } = render(<Frame start="settings" hl={null} onTap={() => {}} />);
+      expect(sims(container)).toEqual(expect.arrayContaining(['toggle-wifi', 'toggle-bluetooth', 'toggle-airplane']));
+    });
+  });
+
   describe('camera', () => {
     it('takes a photo and says nothing is saved', () => {
       const { container } = render(<Frame start="camera" hl={null} onTap={() => {}} />);

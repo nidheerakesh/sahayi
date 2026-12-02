@@ -357,3 +357,26 @@
   color: var(--fg);
   cursor: pointer;
 }
+
+.sim-toggle {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: var(--target);
+  background: var(--bg);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sim-toggle-main,
+.sim-toggle-state {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sim-toggle-state {
+  font-weight: 700;
+}
