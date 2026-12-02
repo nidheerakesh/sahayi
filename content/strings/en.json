@@ -74,5 +74,8 @@
   "symbols.danger": "Danger",
   "symbols.listen": "Listen",
   "symbols.no_voice": "This phone has no Malayalam voice installed. The text is shown on this screen.",
-  "symbols.missing": "This symbol is not in the picture dictionary."
+  "symbols.missing": "This symbol is not in the picture dictionary.",
+  "audio.listen": "Listen",
+  "audio.noVoice": "This phone has no Malayalam voice. The text is shown here.",
+  "audio.unsupported": "This phone cannot read text aloud. The text is shown here."
 }
