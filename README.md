@@ -1,11 +1,5 @@
 # Sahayi (സഹായി)
 
-An offline-first, installable web app that teaches seniors to use an Android smartphone, step by step, in Malayalam and English.
+Sahayi teaches seniors to use an Android smartphone, one small step at a time, in Malayalam and English. It is a web app that can be added to the phone's home screen and keeps working without internet once the lessons are saved. The lessons cover the basics, messages and email, search and maps, payments and online services, and how to stay safe from scams. A practice screen shows a fake phone, so the learner can tap through common tasks without changing anything real.
 
-Status: under construction. See the open issues for the build plan.
-
-- [DESIGN.md](DESIGN.md): design rules, architecture, folder ownership, content shapes
-- [CONTENT_GUIDE.md](CONTENT_GUIDE.md): how to write lessons and symbols
-- [CONTRIBUTING.md](CONTRIBUTING.md): workflow and checks
-
-Full setup, install and update instructions will be added here.
+Live site: https://nidheerakesh.github.io/sahayi/
