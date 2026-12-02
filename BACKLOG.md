@@ -44,3 +44,11 @@ To turn an idea into a lesson, run `npm run new-lesson` to create the JSON skele
 - `l4-gas-cylinder-booking`: **Book a gas cylinder**: Book an LPG refill through the gas agency app and track when it arrives.
 - `l4-movie-tickets`: **Book movie tickets**: Pick seats on a movie app and show the QR ticket at the theatre entrance.
 - `l4-hotel-booking`: **Book a hotel room**: Compare room options for a family trip and read the cancellation rules before confirming.
+
+## Level 5
+
+- `l5-find-my-device`: **Find a lost phone**: Locate a lost phone on a map with Find My Device and lock it remotely.
+- `l5-google-account-recovery`: **Set up account recovery**: Add a recovery phone number and email to your Google Account so you can get back in if locked out.
+- `l5-bluetooth-earbuds`: **Pair Bluetooth earbuds**: Pair earbuds with the phone so calls and music play through them.
+- `l5-tv-casting`: **Show photos on the TV**: Cast photos and videos from the phone to a smart TV on the same Wi-Fi.
+- `l5-smart-plug-home`: **Control a smart plug**: Switch a lamp or fan on and off from the phone with Google Home.
