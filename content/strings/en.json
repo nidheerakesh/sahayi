@@ -20,5 +20,8 @@
   "route.settings": "Settings",
   "route.certificate": "Certificate",
   "route.family": "Family",
-  "route.author": "Author"
+  "route.author": "Author",
+  "audio.listen": "Listen",
+  "audio.noVoice": "This phone has no Malayalam voice. The text is shown here.",
+  "audio.unsupported": "This phone cannot read text aloud. The text is shown here."
 }
