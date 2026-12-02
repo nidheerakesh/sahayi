@@ -4,12 +4,13 @@ import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import Dots from '../../components/Dots';
 import Icon from '../../components/Icon';
 import LangText from '../../components/LangText';
+import ListenButton from '../../components/ListenButton';
 import Screen from '../../components/Screen';
 import { lessonById, symbolById, symbols } from '../../lib/content';
-import { tr, useT } from '../../lib/i18n';
-import { useSettings, useStore } from '../../store';
+import { speak, stop } from '../../lib/audio';
+import { useT } from '../../lib/i18n';
+import { useStore } from '../../store';
 import type { Lesson, LessonType, Mark, Step, SymbolEntry } from '../../types/content';
-import { speak, stop } from './listen';
 import SafetyScenario from './types/SafetyScenario';
 import SymbolQuiz from './types/SymbolQuiz';
 import ChallengeNote from './types/Challenge';
@@ -62,7 +63,6 @@ type GuideProps = { lesson: Lesson; steps: Step[]; challenge?: boolean };
 
 function Guide({ lesson, steps, challenge }: GuideProps) {
   const t = useT();
-  const st = useSettings();
   const id = lesson.id;
   const stored = useStore((s) => s.progress.lessons[id]);
   const openLesson = useStore((s) => s.openLesson);
@@ -100,9 +100,10 @@ function Guide({ lesson, steps, challenge }: GuideProps) {
 
   const step = steps[i];
   const img = step.image ? imageUrls[`../../../content/${step.image}`] : undefined;
-  const lang = st.lang === 'en' ? 'en' : 'ml';
 
-  const listen = () => speak(tr(step.text, lang, st), lang);
+  const repeat = () => {
+    void speak({ lesson: id, step: i, lang: t.lang, text: step.text });
+  };
 
   if (finished) {
     return (
@@ -128,8 +129,10 @@ function Guide({ lesson, steps, challenge }: GuideProps) {
       <LangText as="p" className="player-step" text={step.text} />
 
       <div className="player-row">
-        <Btn k="player.listen" icon="volume_up" testId="listen" onClick={listen} />
-        <Btn k="player.repeat" icon="restart_alt" testId="repeat" onClick={listen} />
+        <div>
+          <ListenButton key={i} lesson={id} step={i} text={step.text} />
+        </div>
+        <Btn k="player.repeat" icon="restart_alt" testId="repeat" onClick={repeat} />
       </div>
 
       {step.why ? (
