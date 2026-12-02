@@ -1,0 +1,20 @@
+{
+  "id": "show-balance",
+  "title": { "ml": "ബാലൻസ് നോക്കുക", "en": "Check your balance" },
+  "app": "home",
+  "steps": [
+    {
+      "target": "app-pay",
+      "hint": { "ml": "\"Pay\" അമർത്തുക.", "en": "Tap \"Pay\". The pay screen opens." }
+    },
+    {
+      "target": "pay-eye",
+      "hint": { "ml": "\"Show balance\" അമർത്തുക. തുക കാണിക്കും.", "en": "Tap \"Show balance\". The amount appears." }
+    },
+    {
+      "target": "pay-eye",
+      "hint": { "ml": "വീണ്ടും അമർത്തുക. തുക മറയ്ക്കും.", "en": "Tap it again. The amount is hidden." }
+    }
+  ],
+  "todoReview": true
+}
