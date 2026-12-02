@@ -91,5 +91,8 @@
         "en": "Press Back to close the panel."
       }
     }
+  ],
+  "requires": [
+    "l1-volume-silent"
   ]
 }

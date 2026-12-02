@@ -2,7 +2,7 @@
   "id": "l1-volume-silent",
   "level": 1,
   "module": "sound",
-  "order": 1,
+  "order": 8,
   "type": "guide",
   "title": {
     "ml": "ശബ്ദം കൂട്ടുക, കുറയ്ക്കുക, നിശബ്ദമാക്കുക",
