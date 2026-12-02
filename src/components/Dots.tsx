@@ -10,7 +10,6 @@ export default function Dots({ n, i }: Props) {
       {Array.from({ length: n }, (_, j) => (
         <span key={j} className={j < i ? 'dot done' : j === i ? 'dot now' : 'dot'} />
       ))}
-      <span className="dots-n">{label}</span>
     </div>
   );
 }
