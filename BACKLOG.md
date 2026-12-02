@@ -25,3 +25,13 @@ To turn an idea into a lesson, run `npm run new-lesson` to create the JSON skele
 - `l2-scan-documents`: **Scan a document**: Scan a paper with the phone camera and save it as a PDF.
 - `l2-print-from-phone`: **Print from the phone**: Send a photo or ticket to a Wi-Fi printer from the share menu.
 - `l2-download-pdf`: **Open a PDF**: Open and save a PDF that a family member sent on WhatsApp.
+
+## Level 3
+
+- `l3-smart-speaker-message`: **Smart speaker messages**: Send a voice message or make a call to a family member by speaking to a smart speaker.
+- `l3-share-location`: **Share live location**: Share your location with a family member during a trip and stop sharing when you arrive.
+- `l3-cab-booking`: **Book a cab**: Book an Ola or Uber cab and check the driver's name, car number and phone before getting in.
+- `l3-hospital-appointment`: **Hospital appointment app**: Book a doctor's appointment through the hospital's app or website and find the visit time on the screen.
+- `l3-google-keep-list`: **Shopping list with voice**: Make a shopping list in Google Keep by typing or speaking each item.
+- `l3-ksrtc-bus-timings`: **KSRTC bus timings**: Check bus timings and route numbers on the official KSRTC app without booking a seat.
+- `l3-password-manager`: **Save a password safely**: Let Google Password Manager save and fill a login for you, so you never write a password down.
