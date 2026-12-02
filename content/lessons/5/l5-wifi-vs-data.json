@@ -1,0 +1,109 @@
+{
+  "id": "l5-wifi-vs-data",
+  "level": 5,
+  "module": "connect",
+  "order": 1,
+  "type": "guide",
+  "title": {
+    "ml": "Wi-Fi അല്ലെങ്കിൽ മൊബൈൽ ഡാറ്റ",
+    "en": "Wi-Fi or mobile data"
+  },
+  "summary": {
+    "ml": "{address}, ഫോൺ ഇന്റർനെറ്റിൽ എത്തുന്ന രണ്ട് വഴികൾ പഠിക്കാം.",
+    "en": "{address}, learn the two ways your phone reaches the internet."
+  },
+  "icon": "wifi",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ഫോണിന് ഇന്റർനെറ്റ് കിട്ടുന്ന വഴി പഠിക്കാം. ഒന്നും കേടാകില്ല.",
+        "en": "Hello {address}! Let us learn how your phone gets internet. Nothing can break."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "സ്ക്രീനിന്റെ മുകളിൽ നിന്ന് താഴേക്ക് വലിക്കുക. ചെറിയ ടൈലുകൾ കാണും.",
+        "en": "Swipe down from the top edge of the screen. Quick tiles appear."
+      },
+      "image": "images/l5-wifi-vs-data/step3.svg",
+      "mark": {
+        "x": 37.0,
+        "y": 17.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Wi-Fi\" എന്ന ടൈൽ നോക്കുക. ഇത് വീട്ടിലെ റൂട്ടറിലെ ഇന്റർനെറ്റ് ഉപയോഗിക്കും.",
+        "en": "Find the tile named \"Wi-Fi\". It uses the internet from your home router."
+      },
+      "image": "images/l5-wifi-vs-data/step4.svg",
+      "mark": {
+        "x": 37.0,
+        "y": 17.3,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "Wi-Fi സാധാരണ നിങ്ങൾക്ക് സൗജന്യമാണ്, വീട്ടിലെ കണക്ഷൻ ആണ് ഉപയോഗിക്കുന്നത്.",
+        "en": "Wi-Fi is usually free for you, because your home router pays for it."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Mobile data\" എന്ന ടൈൽ നോക്കുക. ഇത് സിം പ്ലാൻ ഉപയോഗിക്കും.",
+        "en": "Find the tile named \"Mobile data\". It uses your SIM card plan."
+      },
+      "image": "images/l5-wifi-vs-data/step5.svg",
+      "mark": {
+        "x": 51.0,
+        "y": 17.3,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "മൊബൈൽ ഡാറ്റ ദിവസത്തെ പ്ലാനിൽ നിന്ന് കുറയും. Wi-Fi കുറയില്ല.",
+        "en": "Mobile data counts against your daily plan. Wi-Fi does not."
+      }
+    },
+    {
+      "text": {
+        "ml": "നീല നിറമുള്ള ടൈൽ ഓൺ ആണ്. ചാരനിറം ഓഫ് ആണ്.",
+        "en": "A lit blue tile means that way is on. A grey tile means off."
+      },
+      "image": "images/l5-wifi-vs-data/step6.svg",
+      "mark": {
+        "x": 65.0,
+        "y": 17.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലെ ബാർ നോക്കുക. വിശറി ചിഹ്നം Wi-Fi കണക്ട് ആയതിന്റെ അടയാളം.",
+        "en": "Look at the top bar. A fan shape means Wi-Fi is connected."
+      }
+    },
+    {
+      "text": {
+        "ml": "വീട്ടിൽ Wi-Fi ഓണാക്കി വയ്ക്കുക. മൊബൈൽ ഡാറ്റ ലാഭിക്കാം.",
+        "en": "At home, keep Wi-Fi on. It saves your mobile data."
+      }
+    },
+    {
+      "text": {
+        "ml": "വളരെ നല്ലത്, {address}. ഇന്റർനെറ്റിന്റെ രണ്ട് വഴികളും ഇപ്പോൾ അറിയാം.",
+        "en": "Well done, {address}. You now know the two ways to get internet."
+      }
+    }
+  ]
+}
