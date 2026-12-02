@@ -1,0 +1,16 @@
+{
+  "id": "camera-then-home",
+  "title": { "ml": "ക്യാമറ വിട്ട് ഹോമിലേക്ക് പോകുക", "en": "Leave the camera and go Home" },
+  "app": "camera",
+  "steps": [
+    {
+      "target": "shutter",
+      "hint": { "ml": "ഷട്ടർ അമർത്തുക. ഫോട്ടോ എടുക്കും.", "en": "Tap the shutter. A photo is taken." }
+    },
+    {
+      "target": "nav-home",
+      "hint": { "ml": "താഴെയുള്ള ഹോം ബട്ടൺ അമർത്തുക. ഹോം സ്ക്രീൻ വരും.", "en": "Tap the Home button at the bottom. The home screen appears." }
+    }
+  ],
+  "todoReview": true
+}
