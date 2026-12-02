@@ -71,6 +71,7 @@ export default function Home() {
           <LangText k="home.daily.more" />
         </Link>
       </section>
+      <LangText as="p" className="home-reassure" k="home.reassure" />
     </Screen>
   );
 }

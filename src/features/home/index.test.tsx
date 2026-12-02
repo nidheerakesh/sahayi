@@ -34,6 +34,15 @@ describe('continue', () => {
   });
 });
 
+describe('primary button', () => {
+  it('is exactly one element on the screen, even with a review due', () => {
+    useStore.getState().completeLesson(lessons[0].id, 3, Date.now() - 2 * 86400000);
+    const { container } = renderHome();
+    expect(container.querySelectorAll('.primary')).toHaveLength(1);
+    expect(screen.getByTestId('review-due')).not.toHaveClass('primary');
+  });
+});
+
 describe('daily symbol', () => {
   it('shows today’s symbol with a link to its page', () => {
     const sym = dailySymbol(new Date());
