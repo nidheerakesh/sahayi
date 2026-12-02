@@ -52,3 +52,12 @@ To turn an idea into a lesson, run `npm run new-lesson` to create the JSON skele
 - `l5-bluetooth-earbuds`: **Pair Bluetooth earbuds**: Pair earbuds with the phone so calls and music play through them.
 - `l5-tv-casting`: **Show photos on the TV**: Cast photos and videos from the phone to a smart TV on the same Wi-Fi.
 - `l5-smart-plug-home`: **Control a smart plug**: Switch a lamp or fan on and off from the phone with Google Home.
+
+## Safety
+
+- `l1-emergency-sos`: **Emergency SOS**: Set up Emergency SOS and the medical ID so family can be reached quickly in an emergency.
+- `l2-fake-job-offer`: **Fake part-time job offers**: Spot job offers on WhatsApp that ask for a registration fee or a task payment before any work starts.
+- `l3-fake-courier-sms`: **Fake courier SMS**: Recognise a delivery SMS with a link and check the tracking on the courier's official site instead.
+- `l3-fake-bill-sms`: **Fake electricity bill SMS**: Recognise a bill-due SMS that asks you to install an app or pay through a link.
+- `l4-google-pay-rewards-caution`: **Google Pay rewards caution**: Recognise fake scratch-card rewards that ask you to enter a PIN or pay a fee to claim money.
+- `l4-matrimony-scam`: **Matrimony and romance scams**: Recognise profiles that build trust online and then ask for money for a gift, customs fee or emergency.
