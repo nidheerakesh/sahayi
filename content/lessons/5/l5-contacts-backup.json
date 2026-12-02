@@ -1,0 +1,115 @@
+{
+  "id": "l5-contacts-backup",
+  "level": 5,
+  "module": "backup",
+  "order": 12,
+  "type": "guide",
+  "title": {
+    "ml": "കോൺടാക്റ്റുകൾ ബാക്കപ്പ് ചെയ്യാം",
+    "en": "Back up your contacts"
+  },
+  "summary": {
+    "ml": "{address}, എല്ലാ ഫോൺ നമ്പറുകളും സുരക്ഷിതമാക്കാം.",
+    "en": "{address}, keep every phone number safe."
+  },
+  "icon": "contacts",
+  "requires": [
+    "l5-photos-backup"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! എല്ലാ ഫോൺ നമ്പറുകളുടെയും ഒരു പകർപ്പ് സൂക്ഷിക്കാം.",
+        "en": "Hello {address}! Let us save a copy of all your phone numbers."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Settings\" ആപ്പ് തുറക്കുക.",
+        "en": "Open the \"Settings\" app."
+      },
+      "image": "images/l5-contacts-backup/step3.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 53.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴേക്ക് നീക്കി \"Google\" അമർത്തുക. അക്കൗണ്ട് പേജ് തുറക്കും.",
+        "en": "Scroll down and tap \"Google\". Your account page opens."
+      },
+      "image": "images/l5-contacts-backup/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 68.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Backup\" അമർത്തുക. സൂക്ഷിക്കുന്ന കാര്യങ്ങളുടെ പട്ടിക കാണും.",
+        "en": "Tap \"Backup\". You see a list of what is saved."
+      },
+      "image": "images/l5-contacts-backup/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 45.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "പട്ടികയിൽ \"Contacts\" ഉണ്ടോ എന്ന് നോക്കുക.",
+        "en": "Check that \"Contacts\" is in the list."
+      },
+      "image": "images/l5-contacts-backup/step6.svg",
+      "mark": {
+        "x": 64.5,
+        "y": 34.0,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "Google അക്കൗണ്ടിൽ സൂക്ഷിച്ച കോൺടാക്റ്റുകൾ പുതിയ ഫോണിലും തിരിച്ചുവരും.",
+        "en": "Contacts saved to your Google account come back on any new phone."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Back up now\" അമർത്തുക. സേവ് ചെയ്യുന്നു എന്ന് ഒരു വരി കാണും.",
+        "en": "Tap \"Back up now\". A line says it is saving."
+      },
+      "image": "images/l5-contacts-backup/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 81.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Last backup\" ന് താഴെ ഇന്നത്തെ തീയതി വരുന്നത് വരെ കാത്തിരിക്കുക.",
+        "en": "Wait until it shows today's date under \"Last backup\"."
+      }
+    },
+    {
+      "text": {
+        "ml": "വളരെ നല്ലത്, {address}. മാസത്തിൽ ഒരിക്കൽ ഇത് ചെയ്യുക.",
+        "en": "Well done, {address}. Do this once a month."
+      }
+    }
+  ]
+}
