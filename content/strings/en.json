@@ -94,5 +94,6 @@
   "player.scenario.continue": "Continue",
   "player.rule.title": "Remember this",
   "player.rule.shield": "Safety rule",
-  "player.iDidIt": "I did it"
+  "player.iDidIt": "I did it",
+  "player.finish": "Finish"
 }
