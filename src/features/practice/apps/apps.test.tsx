@@ -2,7 +2,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { defaultSettings, useStore } from '../../../store';
 import Frame from '../Frame';
-import { isTarget } from '../targets';
+import { isTarget, targets } from '../targets';
 
 const sims = (c: HTMLElement) => [...c.querySelectorAll('[data-sim]')].map((e) => e.getAttribute('data-sim') ?? '');
 const el = (c: HTMLElement, id: string) => c.querySelector(`[data-sim="${id}"]`) as HTMLElement;
@@ -13,6 +13,16 @@ describe('mock apps', () => {
   });
 
   afterEach(cleanup);
+
+  describe('documented targets', () => {
+    it('every id in targets.ts renders on its screen', () => {
+      for (const id of Object.keys(targets)) {
+        const { container, unmount } = render(<Frame start="home" hl={id} onTap={() => {}} />);
+        expect(el(container, id), id).toHaveClass('sim-hl');
+        unmount();
+      }
+    });
+  });
 
   describe('home', () => {
     it('shows seven app tiles, all known sim targets', () => {
