@@ -1,0 +1,92 @@
+{
+  "id": "l3-youtube-search",
+  "level": 3,
+  "module": "youtube",
+  "order": 8,
+  "type": "guide",
+  "title": {
+    "ml": "വീഡിയോ കണ്ടുപിടിക്കുക",
+    "en": "Find a video"
+  },
+  "summary": {
+    "ml": "{address}, ഒരു പാചകവിധിയോ പാട്ടോ പ്രസംഗമോ തിരഞ്ഞ് കാണാം.",
+    "en": "{address}, search for a recipe, a song or a talk and watch it."
+  },
+  "icon": "smart_display",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, ഹോം സ്ക്രീനിൽ നിന്ന് \"YouTube\" എന്ന വീഡിയോ ആപ്പ് തുറക്കുക.",
+        "en": "{address}, open the video app named \"YouTube\" from the home screen."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിൽ വലതുവശത്തെ ഭൂതക്കണ്ണാടിയിൽ അമർത്തുക. സെർച്ച് പെട്ടി തുറക്കും.",
+        "en": "Tap the magnifying glass at the top right. A search box opens."
+      },
+      "image": "images/l3-youtube-search/step3.svg",
+      "mark": {
+        "x": 65.0,
+        "y": 11.3,
+        "r": 10,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "കാണേണ്ടത് ടൈപ്പ് ചെയ്യുക, ഉദാഹരണത്തിന് \"easy rice recipe\".",
+        "en": "Type what you want to watch, for example \"easy rice recipe\"."
+      }
+    },
+    {
+      "text": {
+        "ml": "കീബോർഡിലെ ഭൂതക്കണ്ണാടി കീ അമർത്തുക. വീഡിയോകൾ ലിസ്റ്റായി വരും.",
+        "en": "Tap the magnifying glass key on the keyboard. Videos appear in a list."
+      },
+      "image": "images/l3-youtube-search/step5.svg",
+      "mark": {
+        "x": 66.5,
+        "y": 85.3,
+        "r": 9,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഓരോ വീഡിയോയുടെയും ചിത്രവും പേരും നോക്കുക.",
+        "en": "Look at the picture and the title of each video."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു വീഡിയോയിൽ അമർത്തി അത് പ്ലേ ചെയ്യുക.",
+        "en": "Tap a video to play it."
+      },
+      "image": "images/l3-youtube-search/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 24.0,
+        "r": 24,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വീഡിയോയിൽ ഒരു തവണ അമർത്തുക. പോസ് ബട്ടൺ വരും.",
+        "en": "Tap the video once. A pause button appears."
+      },
+      "why": {
+        "ml": "ചിത്രം കാണാൻ വേണ്ടി ബട്ടണുകൾ താനേ മറയും.",
+        "en": "The buttons hide by themselves so you can see the picture."
+      }
+    }
+  ]
+}
