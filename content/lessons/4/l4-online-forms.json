@@ -1,0 +1,119 @@
+{
+  "id": "l4-online-forms",
+  "level": 4,
+  "module": "services",
+  "order": 17,
+  "type": "guide",
+  "title": {
+    "ml": "ഓൺലൈൻ ഫോം ശ്രദ്ധയോടെ വായിക്കാം",
+    "en": "Read an online form carefully"
+  },
+  "summary": {
+    "ml": "{address}, ഫോമിന്റെ ഓരോ ഭാഗവും പതുക്കെ വായിക്കാം. അപരിചിതന് പണം കൊടുക്കരുത്.",
+    "en": "{address}, read each part of a form slowly. Never pay a stranger."
+  },
+  "icon": "edit_document",
+  "requires": [
+    "l4-order-food"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ഓൺലൈൻ ഫോമുകൾ വായിക്കുന്നത് സുരക്ഷിതമാണ്. സാവധാനം ചെയ്യാം.",
+        "en": "Hello {address}! Forms online are safe to read. Take your time."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "കുടുംബമോ ഓഫീസോ തന്ന ഫോം തുറക്കുക. അറിയാത്ത ലിങ്കുകൾ തുറക്കരുത്.",
+        "en": "Open a form your family or office gave you. Do not use random links."
+      },
+      "image": "images/l4-online-forms/step3.svg",
+      "mark": {
+        "x": 50,
+        "y": 33.3,
+        "r": 14,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "അറിയാത്ത ലിങ്കുകളിലെ വ്യാജ ഫോമുകൾ യഥാർത്ഥ ഫോമിനെ പകർത്തും.",
+        "en": "Fake forms on random links copy real ones."
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലെ പേജ് തലക്കെട്ടും വെബ്സൈറ്റ് പേരും വായിക്കുക.",
+        "en": "Read the page title and the website name at the top."
+      },
+      "image": "images/l4-online-forms/step4.svg",
+      "mark": {
+        "x": 50,
+        "y": 11.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു സമയം ഒരു ലേബൽ വായിക്കുക. മനസ്സിലായത് മാത്രം പൂരിപ്പിക്കുക.",
+        "en": "Read one label at a time. Fill only what you understand."
+      },
+      "image": "images/l4-online-forms/step5.svg",
+      "mark": {
+        "x": 50,
+        "y": 26,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫീസ് അല്ലെങ്കിൽ പേ പോലുള്ള വാക്കുകൾ നോക്കുക. നിർത്തി കുടുംബത്തോട് ചോദിക്കുക.",
+        "en": "Look for words like fee or pay. Stop and ask family."
+      },
+      "image": "images/l4-online-forms/step6.svg",
+      "mark": {
+        "x": 50,
+        "y": 59,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോമിനായി ഒരാളുടെ ഫോൺ നമ്പറിലേക്ക് ഒരിക്കലും പണം അയയ്ക്കരുത്.",
+        "en": "Never pay to a person's phone number for a form."
+      },
+      "why": {
+        "ml": "യഥാർത്ഥ ഓഫീസുകൾ ഫീസ് വാങ്ങുന്നത് അവരുടെ ഔദ്യോഗിക പേജിലോ കൗണ്ടറിലോ മാത്രം.",
+        "en": "Real offices ask fees only on their own official page or counter."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Submit\" ചെയ്യും മുമ്പ് ഫോം മുഴുവൻ ഒരിക്കൽക്കൂടി വായിക്കുക.",
+        "en": "Before \"Submit\", read the whole form once more."
+      },
+      "image": "images/l4-online-forms/step8.svg",
+      "mark": {
+        "x": 50,
+        "y": 73.3,
+        "r": 11,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "സംശയമുണ്ടെങ്കിൽ Back അമർത്തി കുടുംബത്തോട് ചോദിക്കുക. ഒന്നും നഷ്ടപ്പെടില്ല.",
+        "en": "If unsure, press Back and ask family. Nothing is lost."
+      }
+    }
+  ]
+}
