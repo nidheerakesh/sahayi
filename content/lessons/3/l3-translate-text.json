@@ -1,0 +1,95 @@
+{
+  "id": "l3-translate-text",
+  "level": 3,
+  "module": "lens",
+  "order": 5,
+  "type": "guide",
+  "title": {
+    "ml": "വാക്കുകൾ പരിഭാഷപ്പെടുത്തുക",
+    "en": "Translate words"
+  },
+  "summary": {
+    "ml": "{address}, മലയാളം ഇംഗ്ലീഷാക്കാം, ഇംഗ്ലീഷ് മലയാളമാക്കാം.",
+    "en": "{address}, turn Malayalam into English, or English into Malayalam."
+  },
+  "icon": "translate",
+  "requires": [
+    "l3-google-lens"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, ഹോം സ്ക്രീനിൽ നിന്ന് \"Translate\" ആപ്പ് തുറക്കുക.",
+        "en": "{address}, open the app named \"Translate\" from the home screen."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലെ ഇടത് ഭാഷാ പെട്ടിയിൽ അമർത്തുക. ഭാഷകളുടെ ലിസ്റ്റ് തുറക്കും.",
+        "en": "Tap the left language box at the top. A list of languages opens."
+      },
+      "image": "images/l3-translate-text/step3.svg",
+      "mark": {
+        "x": 38.5,
+        "y": 11.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ലിസ്റ്റിൽ നിന്ന് \"Malayalam\" തിരഞ്ഞെടുക്കുക.",
+        "en": "Choose \"Malayalam\" in the list."
+      }
+    },
+    {
+      "text": {
+        "ml": "വലത് ഭാഷാ പെട്ടിയിൽ അമർത്തുക. ലിസ്റ്റ് വീണ്ടും തുറക്കും.",
+        "en": "Tap the right language box. The list opens again."
+      },
+      "image": "images/l3-translate-text/step5.svg",
+      "mark": {
+        "x": 61.5,
+        "y": 11.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ലിസ്റ്റിൽ നിന്ന് \"English\" തിരഞ്ഞെടുക്കുക.",
+        "en": "Choose \"English\" in the list."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Enter text\" അമർത്തി ഒരു ചെറിയ വാചകം ടൈപ്പ് ചെയ്യുക.",
+        "en": "Tap \"Enter text\" and type a short sentence."
+      },
+      "image": "images/l3-translate-text/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 26.7,
+        "r": 30,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റേ ഭാഷയിലെ അർത്ഥം നിങ്ങളുടെ വാക്കുകൾക്ക് താഴെ കാണാം.",
+        "en": "The meaning in the other language shows below your words."
+      },
+      "why": {
+        "ml": "ചെറിയ വാചകങ്ങൾ നീണ്ടവയെക്കാൾ നന്നായി പരിഭാഷപ്പെടും.",
+        "en": "Short sentences translate better than long ones."
+      }
+    }
+  ]
+}
