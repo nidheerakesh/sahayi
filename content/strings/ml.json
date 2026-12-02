@@ -20,5 +20,21 @@
   "route.settings": "ക്രമീകരണങ്ങൾ",
   "route.certificate": "സർട്ടിഫിക്കറ്റ്",
   "route.family": "കുടുംബം",
-  "route.author": "എഴുത്ത്"
+  "route.author": "എഴുത്ത്",
+  "settings.language": "ഭാഷ",
+  "settings.lang.ml": "മലയാളം",
+  "settings.lang.en": "English",
+  "settings.lang.both": "രണ്ടും",
+  "settings.scale": "അക്ഷര വലുപ്പം",
+  "settings.scale.preview": "അക്ഷരങ്ങൾ ഇങ്ങനെ കാണും.",
+  "settings.contrast": "കൂടുതൽ വ്യക്തമായ നിറങ്ങൾ",
+  "settings.contrast.on": "ഓൺ",
+  "settings.contrast.off": "ഓഫ്",
+  "settings.name": "നിങ്ങളുടെ പേര്",
+  "settings.address": "ആപ്പ് എങ്ങനെ വിളിക്കണം",
+  "settings.address.hint": "ഒന്നും എഴുതാതിരുന്നാൽ അപ്പൂപ്പാ.",
+  "settings.family": "കുടുംബാംഗത്തിന്റെ WhatsApp നമ്പർ",
+  "settings.family.hint": "അക്കങ്ങൾ മാത്രം, രാജ്യ കോഡോടെ, ഉദാ: 91XXXXXXXXXX",
+  "settings.saved": "ഈ ഫോണിൽ മാത്രം സൂക്ഷിക്കും.",
+  "settings.version": "പതിപ്പ് {v}"
 }
