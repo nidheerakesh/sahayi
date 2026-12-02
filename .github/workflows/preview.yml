@@ -1,0 +1,56 @@
+name: Preview
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [dev]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: preview-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run validate
+      - name: Build
+        env:
+          VITE_BASE: /
+        run: |
+          export VITE_VERSION="$(echo "$GITHUB_SHA" | cut -c1-7)"
+          export VITE_BUILD_DATE="$(date -u +%Y-%m-%d)"
+          npm run build
+      - name: Install Playwright
+        run: npx playwright install --with-deps chromium
+      - name: E2E
+        run: |
+          if ls e2e/*.spec.* >/dev/null 2>&1; then
+            npm run e2e
+          else
+            echo "no e2e specs yet, skipping"
+          fi
+      - name: Lighthouse
+        run: |
+          if [ -f lighthouserc.json ]; then
+            npx lhci autorun
+          else
+            echo "no lighthouserc.json, skipping"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sahayi-preview
+          path: dist
