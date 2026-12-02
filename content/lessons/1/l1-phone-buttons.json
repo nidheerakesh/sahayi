@@ -1,0 +1,102 @@
+{
+  "id": "l1-phone-buttons",
+  "level": 1,
+  "module": "basics",
+  "order": 1,
+  "type": "guide",
+  "title": {
+    "ml": "ഫോണിലെ ബട്ടണുകൾ",
+    "en": "The buttons on your phone"
+  },
+  "summary": {
+    "ml": "{address}, ഫോണിന്റെ വശത്തുള്ള ബട്ടണുകൾ പരിചയപ്പെടാം.",
+    "en": "{address}, let us meet the buttons on the side of the phone."
+  },
+  "icon": "smartphone",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ഇവിടെ ഒന്നും കേടാകില്ല. ഫോണിലെ ബട്ടണുകൾ നോക്കാം.",
+        "en": "Hello {address}! Nothing can break here. Let us look at the buttons."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോണിന്റെ വലതു വശം നോക്കുക. കനം കുറഞ്ഞ ചില ബട്ടണുകൾ കാണാം.",
+        "en": "Look at the right edge of your phone. You will see a few thin buttons."
+      },
+      "image": "images/l1-phone-buttons/step3.svg",
+      "mark": {
+        "x": 79.0,
+        "y": 43.3,
+        "kind": "arrow"
+      },
+      "why": {
+        "ml": "ചില ഫോണുകൾ അല്പം വ്യത്യസ്തമായിരിക്കും. ബട്ടണുകൾ ഇടതു വശത്തും ആകാം.",
+        "en": "Some phones look slightly different. The buttons may be on the left."
+      }
+    },
+    {
+      "text": {
+        "ml": "രണ്ടു വോളിയം ബട്ടണുകളുടെ താഴെയുള്ളത് ഓൺ ബട്ടൺ ആണ്.",
+        "en": "Find the button below the two volume buttons. It is the power button."
+      },
+      "image": "images/l1-phone-buttons/step4.svg",
+      "mark": {
+        "x": 76.0,
+        "y": 55.7,
+        "kind": "circle",
+        "r": 7.0
+      }
+    },
+    {
+      "text": {
+        "ml": "ഓൺ ബട്ടൺ ഒരു തവണ അമർത്തുക. സ്ക്രീൻ ഇരുണ്ടതാകും.",
+        "en": "Press the power button once. The screen turns dark."
+      },
+      "image": "images/l1-phone-buttons/step5.svg",
+      "mark": {
+        "x": 76.0,
+        "y": 55.7,
+        "kind": "circle",
+        "r": 7.0
+      }
+    },
+    {
+      "text": {
+        "ml": "ഓൺ ബട്ടൺ ഒന്നുകൂടി അമർത്തുക. സ്ക്രീൻ തെളിയും.",
+        "en": "Press the power button once more. The screen lights up."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഓൺ ബട്ടണിന് മുകളിലുള്ള രണ്ടു ബട്ടണുകൾ ശബ്ദം നിയന്ത്രിക്കുന്നു.",
+        "en": "Find the two buttons above the power button. They control the volume."
+      },
+      "image": "images/l1-phone-buttons/step7.svg",
+      "mark": {
+        "x": 76.0,
+        "y": 35.0,
+        "kind": "circle",
+        "r": 9.0
+      },
+      "why": {
+        "ml": "മുകളിലത്തേത് ശബ്ദം കൂട്ടും, താഴത്തേത് കുറയ്ക്കും.",
+        "en": "Plus makes the sound louder. Minus makes it softer."
+      }
+    },
+    {
+      "text": {
+        "ml": "വളരെ നല്ലത്, {address}. ഓൺ, വോളിയം ബട്ടണുകൾ ഇപ്പോൾ അറിയാം.",
+        "en": "Well done, {address}. You know the power and volume buttons now."
+      }
+    }
+  ]
+}
