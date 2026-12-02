@@ -1,0 +1,115 @@
+{
+  "id": "l4-mparivahan-basics",
+  "level": 4,
+  "module": "services",
+  "order": 14,
+  "type": "guide",
+  "title": {
+    "ml": "വാഹന രേഖകൾ കാണാം",
+    "en": "See your vehicle papers"
+  },
+  "summary": {
+    "ml": "{address}, വാഹന വിവരങ്ങളും ഇൻഷുറൻസ് തീരുന്ന തീയതിയും നോക്കാം.",
+    "en": "{address}, check your vehicle details and when insurance ends."
+  },
+  "icon": "directions_car",
+  "requires": [
+    "l4-digilocker-basics"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! വാഹന ആപ്പ് നിങ്ങളുടെ വാഹന രേഖകൾ ഫോണിൽ കാണിക്കും.",
+        "en": "Hello {address}! The vehicle app shows your vehicle papers on the phone."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "വാഹന രേഖ ആപ്പ് തുറക്കുക. ഏതാണെന്ന് കുടുംബം കാണിച്ചുതരും.",
+        "en": "Open the vehicle papers app. Family can show you which one."
+      },
+      "image": "images/l4-mparivahan-basics/step3.svg",
+      "mark": {
+        "x": 52,
+        "y": 29,
+        "r": 8,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വാഹന രേഖകളുടെ ബട്ടണിൽ തൊടുക, പലപ്പോഴും RC എന്ന് പേര്.",
+        "en": "Tap the button for your vehicle papers, often called RC."
+      },
+      "image": "images/l4-mparivahan-basics/step4.svg",
+      "mark": {
+        "x": 38,
+        "y": 46.7,
+        "r": 9,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "പട്ടികയിൽ നിന്ന് നിങ്ങളുടെ വാഹനത്തിൽ തൊടുക. രേഖകൾ തുറക്കും.",
+        "en": "Tap your vehicle from the list. Its papers open."
+      },
+      "image": "images/l4-mparivahan-basics/step5.svg",
+      "mark": {
+        "x": 50,
+        "y": 26,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വാഹന നമ്പർ വായിക്കുക. അത് നിങ്ങളുടെ വാഹനത്തിന്റേതാണോ എന്ന് നോക്കുക.",
+        "en": "Read the vehicle number. Check that it matches your vehicle."
+      },
+      "image": "images/l4-mparivahan-basics/step6.svg",
+      "mark": {
+        "x": 50,
+        "y": 25,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഇൻഷുറൻസ് തീരുന്ന തീയതി കണ്ടെത്തുക. പതുക്കെ വായിക്കുക.",
+        "en": "Find the insurance end date. Read it slowly."
+      },
+      "image": "images/l4-mparivahan-basics/step7.svg",
+      "mark": {
+        "x": 45,
+        "y": 52.7,
+        "r": 12,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "ഇൻഷുറൻസ് ഇല്ലാത്ത വാഹനത്തിന് പിഴ കിട്ടാം.",
+        "en": "A vehicle without valid insurance can get a fine."
+      }
+    },
+    {
+      "text": {
+        "ml": "ആ തീയതിക്ക് മുമ്പ് ഓർമ്മിപ്പിക്കാൻ കുടുംബത്തോട് പറയുക.",
+        "en": "Ask your family to remind you before that date."
+      }
+    },
+    {
+      "text": {
+        "ml": "പിഴയെക്കുറിച്ച് വിളിക്കുന്ന അപരിചിതന് ഒരിക്കലും പണം കൊടുക്കരുത്. ആദ്യം കുടുംബത്തോട് ചോദിക്കുക.",
+        "en": "Never pay a stranger who calls about fines. Ask family first."
+      }
+    }
+  ]
+}

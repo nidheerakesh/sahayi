@@ -1,0 +1,107 @@
+{
+  "id": "l4-bill-electricity",
+  "level": 4,
+  "module": "bills",
+  "order": 7,
+  "type": "guide",
+  "title": {
+    "ml": "വൈദ്യുതി ബിൽ വായിക്കാം",
+    "en": "Read your electricity bill"
+  },
+  "summary": {
+    "ml": "{address}, ഔദ്യോഗിക ആപ്പിൽ വൈദ്യുതി ബിൽ നോക്കാം.",
+    "en": "{address}, look at your electricity bill in the official app."
+  },
+  "icon": "bolt",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ബിൽ നോക്കുക മാത്രം ചെയ്യും. അടയ്ക്കില്ല.",
+        "en": "Hello {address}! We will only look at the bill. We will not pay it."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഔദ്യോഗിക വൈദ്യുതി ബോർഡ് ആപ്പ് തുറക്കുക. ഏതാണെന്ന് കുടുംബം കാണിച്ചുതരും.",
+        "en": "Open the official electricity board app. Family can show you which one."
+      },
+      "image": "images/l4-bill-electricity/step3.svg",
+      "mark": {
+        "x": 52,
+        "y": 29,
+        "r": 8,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "ഇത്തരം ആപ്പുകൾ Play Store ൽ നിന്ന് മാത്രം എടുക്കുക, സന്ദേശത്തിലെ ലിങ്കിൽ നിന്നല്ല.",
+        "en": "Install such apps only from the Play Store, never from a message link."
+      }
+    },
+    {
+      "text": {
+        "ml": "കടലാസ് ബില്ല് നോക്കുക. നീണ്ട കൺസ്യൂമർ നമ്പർ കണ്ടെത്തുക.",
+        "en": "Look at your paper bill. Find the long consumer number."
+      },
+      "image": "images/l4-bill-electricity/step4.svg",
+      "mark": {
+        "x": 50,
+        "y": 46.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ആപ്പിൽ \"View bill\" അമർത്തുക. ഏറ്റവും പുതിയ ബിൽ കാണും.",
+        "en": "In the app, tap \"View bill\". Your latest bill appears."
+      },
+      "image": "images/l4-bill-electricity/step5.svg",
+      "mark": {
+        "x": 50,
+        "y": 25.3,
+        "r": 14,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "വാക്കുകൾ അല്പം മാറാം. ബിൽ അല്ലെങ്കിൽ രൂപ ചിഹ്നം നോക്കുക.",
+        "en": "Words may differ a little. Look for the bill or the rupee sign."
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴെ അടയ്ക്കേണ്ട തുക കണ്ടെത്തുക. പതുക്കെ വായിക്കുക.",
+        "en": "Find the amount due near the bottom. Read it slowly."
+      },
+      "image": "images/l4-bill-electricity/step6.svg",
+      "mark": {
+        "x": 50,
+        "y": 66.3,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "അടയ്ക്കേണ്ട അവസാന തീയതി കണ്ടെത്തുക. കുടുംബത്തോട് പറയുക.",
+        "en": "Find the last date to pay. Tell your family about it."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഈ പാഠത്തിൽ അടയ്ക്കരുത്. യഥാർത്ഥ ബിൽ കുടുംബത്തിനൊപ്പം ഇരുന്ന് അടയ്ക്കുക.",
+        "en": "Do not pay in this lesson. Pay real bills with family beside you."
+      },
+      "why": {
+        "ml": "യഥാർത്ഥ പണം കൊണ്ട് പരിശീലിക്കുന്നത് അപകടമാണ്. കുടുംബത്തിന് Rs 1 മാത്രമാണ് നമ്മുടെ പരിശീലനം.",
+        "en": "Practising with real money is risky. Rs 1 to family is our only practice."
+      }
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "l4-bill-mobile-recharge",
+  "level": 4,
+  "module": "bills",
+  "order": 8,
+  "type": "guide",
+  "title": {
+    "ml": "മൊബൈൽ റീച്ചാർജ് പ്ലാനുകൾ നോക്കാം",
+    "en": "Look at mobile recharge plans"
+  },
+  "summary": {
+    "ml": "{address}, നിങ്ങളുടെ പ്ലാനും അവസാന ദിവസവും നോക്കാം. ഇവിടെ റീച്ചാർജ് ചെയ്യില്ല.",
+    "en": "{address}, see your plan and its last day. We do not recharge here."
+  },
+  "icon": "smartphone",
+  "requires": [
+    "l4-bill-electricity"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! പ്ലാനുകൾ നോക്കുക മാത്രം ചെയ്യും. റീച്ചാർജ് ചെയ്യില്ല.",
+        "en": "Hello {address}! We will look at plans only. We will not recharge."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "നിങ്ങളുടെ മൊബൈൽ കമ്പനി ആപ്പ് തുറക്കുക. ഏതാണെന്ന് കുടുംബം കാണിച്ചുതരും.",
+        "en": "Open your mobile company app. Family can show you which one."
+      },
+      "image": "images/l4-bill-mobile-recharge/step3.svg",
+      "mark": {
+        "x": 52,
+        "y": 29,
+        "r": 8,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ആദ്യ സ്ക്രീനിൽ പ്ലാൻ തീരുന്ന തീയതി കണ്ടെത്തുക. അതാണ് അവസാന ദിവസം.",
+        "en": "Find the plan end date on the first screen. It is the last day."
+      },
+      "image": "images/l4-bill-mobile-recharge/step4.svg",
+      "mark": {
+        "x": 50,
+        "y": 30,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Recharge\" അമർത്തുക. പ്ലാൻ കാർഡുകളുടെ പട്ടിക തുറക്കും.",
+        "en": "Tap \"Recharge\". A list of plan cards opens."
+      },
+      "image": "images/l4-bill-mobile-recharge/step5.svg",
+      "mark": {
+        "x": 50,
+        "y": 25.3,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു കാർഡ് വായിക്കുക. വില, ദിവസങ്ങൾ, ഡാറ്റ എന്നിവ കാണും.",
+        "en": "Read one card. It shows the price, the days and the data."
+      },
+      "image": "images/l4-bill-mobile-recharge/step6.svg",
+      "mark": {
+        "x": 50,
+        "y": 38.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വാലിഡിറ്റി നമ്പർ കണ്ടെത്തുക. പ്ലാൻ എത്ര ദിവസം നിൽക്കും എന്ന് അത് പറയും.",
+        "en": "Find the validity number. It tells how many days the plan lasts."
+      },
+      "image": "images/l4-bill-mobile-recharge/step7.svg",
+      "mark": {
+        "x": 62,
+        "y": 42,
+        "r": 8,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "വില കൂടുതലായാൽ ദിവസം കൂടണമെന്നില്ല. ദിവസങ്ങൾ താരതമ്യം ചെയ്യുക.",
+        "en": "A bigger price does not always mean more days. Compare the days."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഇവിടെ \"Pay\" അമർത്തരുത്. റീച്ചാർജ് ചെയ്യാൻ കുടുംബത്തോട് ചോദിക്കുക.",
+        "en": "Do not tap \"Pay\" here. Ask family to recharge with you."
+      }
+    }
+  ]
+}

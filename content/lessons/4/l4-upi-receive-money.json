@@ -1,0 +1,108 @@
+{
+  "id": "l4-upi-receive-money",
+  "level": 4,
+  "module": "upi",
+  "order": 5,
+  "type": "guide",
+  "title": {
+    "ml": "പണം സ്വീകരിക്കാം: PIN വേണ്ട",
+    "en": "Receive money: no PIN needed"
+  },
+  "summary": {
+    "ml": "{address}, പണം സ്വീകരിക്കാൻ ഒരിക്കലും PIN നൽകേണ്ടതില്ല.",
+    "en": "{address}, you never enter your PIN to receive money."
+  },
+  "icon": "savings",
+  "requires": [
+    "l4-upi-check-status"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! പണം സ്വീകരിക്കൽ എളുപ്പമാണ്. ഇതിന് ഒരിക്കലും PIN നൽകേണ്ടതില്ല.",
+        "en": "Hello {address}! Receiving money is easy. You never enter your PIN to receive money."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഹോം സ്ക്രീനിലെ പേയ്മെന്റ് ആപ്പ് ഐക്കണിൽ തൊടുക. പ്രധാന സ്ക്രീൻ തുറക്കും.",
+        "en": "Tap your payment app icon on the Home screen. The main screen opens."
+      },
+      "image": "images/l4-upi-receive-money/step3.svg",
+      "mark": {
+        "x": 52,
+        "y": 29,
+        "r": 8,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലെ ചെറിയ പ്രൊഫൈൽ ചിത്രത്തിൽ തൊടുക. നിങ്ങളുടെ സ്വന്തം QR കോഡ് തുറക്കും.",
+        "en": "Tap your small profile picture at the top. Your own QR code opens."
+      },
+      "image": "images/l4-upi-receive-money/step4.svg",
+      "mark": {
+        "x": 35,
+        "y": 11.7,
+        "r": 8,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഇതാണ് നിങ്ങളുടെ QR കോഡ്. പണം തരാൻ മറ്റുള്ളവർ ഇത് സ്കാൻ ചെയ്യും.",
+        "en": "This is your QR code. Others scan it to pay you."
+      },
+      "image": "images/l4-upi-receive-money/step5.svg",
+      "mark": {
+        "x": 50,
+        "y": 31.3,
+        "r": 20,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "കുടുംബാംഗത്തോട് ഇത് സ്കാൻ ചെയ്ത് Rs 1 അയയ്ക്കാൻ പറയുക.",
+        "en": "Ask your family member to scan it and send Rs 1."
+      }
+    },
+    {
+      "text": {
+        "ml": "അല്പം കാത്തിരിക്കുക. പണം കിട്ടി എന്ന സന്ദേശം കാണും.",
+        "en": "Wait a moment. A message says money is received."
+      },
+      "image": "images/l4-upi-receive-money/step7.svg",
+      "mark": {
+        "x": 50,
+        "y": 23,
+        "r": 18,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "പണം സ്വീകരിക്കാൻ ഒരിക്കലും PIN നൽകേണ്ടതില്ല.",
+        "en": "You never enter your PIN to receive money."
+      },
+      "why": {
+        "ml": "പണം തനിയെ വരും. അയയ്ക്കാൻ മാത്രമാണ് PIN വേണ്ടത്.",
+        "en": "Money comes in by itself. Only sending needs the PIN."
+      }
+    },
+    {
+      "text": {
+        "ml": "പണം സ്വീകരിക്കാൻ PIN ചോദിച്ചാൽ Back അമർത്തുക. ഒരിക്കലും തുടരരുത്.",
+        "en": "If a screen asks for your PIN to receive money, press Back. Never continue."
+      }
+    }
+  ]
+}

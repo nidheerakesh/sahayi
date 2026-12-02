@@ -1,0 +1,70 @@
+{
+  "id": "l4-bank-scam",
+  "level": 4,
+  "module": "bank",
+  "order": 11,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "\"ബാങ്കിൽ\" നിന്നുള്ള ഒരു കോൾ",
+    "en": "A call from \"the bank\""
+  },
+  "summary": {
+    "ml": "{address}, അക്കൗണ്ട് ബ്ലോക്ക് ആകും എന്ന് ഒരാൾ വിളിച്ചുപറയുന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a caller says your account will be blocked. What do you do?"
+  },
+  "icon": "warning",
+  "requires": [
+    "l4-bank-app-basics"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "call",
+    "from": {
+      "ml": "ബാങ്ക് ഓഫീസർ (+91 90000 00000)",
+      "en": "Bank officer (+91 90000 00000)"
+    },
+    "message": {
+      "ml": "നിങ്ങളുടെ അക്കൗണ്ട് ഇന്ന് ബ്ലോക്ക് ആകും. ഇപ്പോൾ ഫോണിൽ വന്ന OTP പറയൂ.",
+      "en": "Your account will be blocked today. Tell me the OTP that just came to your phone."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "അക്കൗണ്ട് രക്ഷിക്കാൻ OTP വായിച്ചുപറയും",
+          "en": "Read out the OTP to save my account"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "OTP കിട്ടിയാൽ അവർ നിങ്ങളുടെ പണം എടുക്കും. ദയവായി ഒരിക്കലും പറയരുത്.",
+          "en": "The OTP lets them take your money. Please never read it out."
+        }
+      },
+      {
+        "text": {
+          "ml": "ഫോൺ വയ്ക്കും. പാസ്ബുക്കിലോ കാർഡിലോ ഉള്ള നമ്പറിൽ വിളിക്കും, അല്ലെങ്കിൽ കുടുംബത്തോട് ചോദിക്കും",
+          "en": "Hang up. Call the number on my passbook or card, or ask family"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. ബാങ്ക് OTP യോ PIN ഓ ഒരിക്കലും ചോദിക്കില്ല. കാർഡിലെ നമ്പറാണ് സുരക്ഷിതം.",
+          "en": "Well done. Banks never ask for the OTP or PIN. The number on your card is the safe one."
+        }
+      },
+      {
+        "text": {
+          "ml": "OTP യുടെ പകുതി മാത്രം പറയും",
+          "en": "Tell only the first half of the OTP"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "പകുതി പോലും തട്ടിപ്പുകാരനെ സഹായിക്കും. പകരം ഫോൺ വയ്ക്കുക.",
+          "en": "Even half helps a scammer. Hang up instead."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "ബാങ്ക് ഒരിക്കലും OTP യോ PIN ഓ ചോദിക്കില്ല. ഫോൺ വച്ച് കാർഡിലെ നമ്പറിൽ വിളിക്കുക.",
+    "en": "Banks never ask for your OTP or PIN. Hang up and call the number on your card."
+  }
+}
