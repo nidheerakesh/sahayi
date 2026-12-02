@@ -1,0 +1,70 @@
+{
+  "id": "l3-assistant-scam",
+  "level": 3,
+  "module": "assistant",
+  "order": 20,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "സ്ക്രീനിൽ ഒരു വൈറസ് മുന്നറിയിപ്പ്",
+    "en": "A virus warning on the screen"
+  },
+  "summary": {
+    "ml": "{address}, നിങ്ങളുടെ ഫോണിൽ വൈറസ് ഉണ്ടെന്ന് ഒരു പോപ്പ്അപ്പ് പറയുന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a pop-up says your phone has a virus. What do you do?"
+  },
+  "icon": "warning",
+  "requires": [
+    "l3-assistant-call-family"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "popup",
+    "from": {
+      "ml": "ഒരു വെബ് പേജിലെ പോപ്പ്അപ്പ്",
+      "en": "Pop-up on a web page"
+    },
+    "message": {
+      "ml": "മുന്നറിയിപ്പ്! നിങ്ങളുടെ ഫോണിൽ 5 വൈറസുകൾ കണ്ടെത്തി. അവ നീക്കാൻ ഇപ്പോൾ Phone Cleaner ഇൻസ്റ്റാൾ ചെയ്യൂ.",
+      "en": "WARNING! 5 viruses found on your phone. Install Phone Cleaner now to remove them."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "സുരക്ഷയ്ക്കായി Install അമർത്തും",
+          "en": "Tap Install to be safe"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ആ ക്ലീനർ ആപ്പ് തന്നെയാണ് യഥാർത്ഥ വൈറസ്. പോപ്പ്അപ്പിൽ നിന്ന് ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യരുത്.",
+          "en": "The cleaner app is the real virus. Never install apps from a pop-up."
+        }
+      },
+      {
+        "text": {
+          "ml": "പോപ്പ്അപ്പ് അടച്ച് ഒന്നും ഇൻസ്റ്റാൾ ചെയ്യില്ല",
+          "en": "Close the pop-up and do not install anything"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. ഒരു വെബ് പേജിന് നിങ്ങളുടെ ഫോൺ സ്കാൻ ചെയ്യാൻ കഴിയില്ല. Back അമർത്തുകയോ പേജ് അടയ്ക്കുകയോ ചെയ്യുക.",
+          "en": "Well done. A web page cannot scan your phone. Press Back or close the page."
+        }
+      },
+      {
+        "text": {
+          "ml": "പോപ്പ്അപ്പിൽ കാണിച്ച ഹെൽപ്പ്ലൈൻ നമ്പറിൽ വിളിക്കും",
+          "en": "Call the helpline number shown in the pop-up"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ആ നമ്പർ എത്തുന്നത് കള്ളന്മാരുടെ അടുത്താണ്. ദയവായി വിളിക്കരുത്.",
+          "en": "That number reaches the thieves. Please do not call it."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "പോപ്പ്അപ്പിന് വൈറസ് കണ്ടെത്താൻ കഴിയില്ല. അത് അടയ്ക്കുക, ആപ്പുകൾ Play Store-ൽ നിന്ന് മാത്രം ഇൻസ്റ്റാൾ ചെയ്യുക.",
+    "en": "A pop-up cannot find a virus. Close it and install apps only from Play Store."
+  }
+}
