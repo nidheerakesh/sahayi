@@ -1,0 +1,70 @@
+{
+  "id": "l5-scam-sim-swap",
+  "level": 5,
+  "module": "scam-lab",
+  "order": 106,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "5G അപ്ഗ്രേഡ് SMS",
+    "en": "A 5G upgrade SMS"
+  },
+  "summary": {
+    "ml": "{address}, സിം 5G ആക്കാൻ ഒരു SMS അയയ്ക്കാൻ പറയുന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a caller asks you to send an SMS to upgrade your SIM to 5G. What do you do?"
+  },
+  "icon": "sim_card",
+  "requires": [
+    "l5-scam-screen-share"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "call",
+    "from": {
+      "ml": "Network Care (+91 90000 00000)",
+      "en": "Network Care (+91 90000 00000)"
+    },
+    "message": {
+      "ml": "{address}, നിങ്ങളുടെ സിം 5G ലേക്ക് മാറ്റാം. ഞാൻ പറയുന്ന 20 അക്ക സിം നമ്പർ ചേർത്ത് ഒരു SMS അയയ്ക്കൂ.",
+      "en": "{address}, we can upgrade your SIM to 5G. Send an SMS with the 20 digit SIM number I will tell you."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "5G കിട്ടാൻ SMS അയയ്ക്കും",
+          "en": "Send the SMS to get 5G"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "വേഗതയുള്ള ഇന്റർനെറ്റ് ആഗ്രഹിക്കുന്നത് സ്വാഭാവികമാണ്. പക്ഷേ ആ SMS അയച്ചാൽ നിങ്ങളുടെ നമ്പർ അവരുടെ സിമ്മിലേക്ക് മാറും.",
+          "en": "Wanting faster internet is natural. But sending that SMS moves your number to their SIM."
+        }
+      },
+      {
+        "text": {
+          "ml": "SMS അയയ്ക്കില്ല. കാൾ നിർത്തി കമ്പനിയുടെ ഔദ്യോഗിക ആപ്പിൽ നോക്കും",
+          "en": "Do not send it. Hang up and check the company's official app"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. സിം അപ്ഗ്രേഡിന് ആരും SMS അയയ്ക്കാൻ പറയില്ല. ഔദ്യോഗിക ആപ്പോ കടയോ മാത്രം.",
+          "en": "Well done. A real SIM upgrade never needs you to send an SMS on a call. Use the official app or shop."
+        }
+      },
+      {
+        "text": {
+          "ml": "സിം നമ്പർ മാത്രം അവർക്ക് പറഞ്ഞുകൊടുക്കും",
+          "en": "Only read out the SIM number to them"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "അയയ്ക്കണ്ട എന്ന് കരുതിയത് നല്ലതാണ്. പക്ഷേ സിം നമ്പറും അപകടമാണ്. ഒന്നും പറയരുത്.",
+          "en": "Good that you would not send it. But the SIM number is also risky. Share nothing."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "സിം അപ്ഗ്രേഡിന് ഫോണിൽ പറഞ്ഞ SMS അയയ്ക്കരുത്. അത് നിങ്ങളുടെ നമ്പർ തട്ടിയെടുക്കും.",
+    "en": "Never send an SMS a caller dictates for a SIM upgrade. It steals your number."
+  }
+}
