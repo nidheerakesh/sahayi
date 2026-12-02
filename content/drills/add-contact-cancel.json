@@ -1,0 +1,20 @@
+{
+  "id": "add-contact-cancel",
+  "title": { "ml": "കോൺടാക്റ്റ് ചേർക്കാതെ തിരിച്ചു വരിക", "en": "Open Add contact and cancel" },
+  "app": "home",
+  "steps": [
+    {
+      "target": "app-contacts",
+      "hint": { "ml": "\"Contacts\" അമർത്തുക.", "en": "Tap \"Contacts\". Your contact list opens." }
+    },
+    {
+      "target": "contact-add",
+      "hint": { "ml": "\"Add contact\" അമർത്തുക.", "en": "Tap \"Add contact\". A form opens." }
+    },
+    {
+      "target": "contact-cancel",
+      "hint": { "ml": "\"Cancel\" അമർത്തുക. ഒന്നും സേവ് ആകില്ല.", "en": "Tap \"Cancel\". Nothing is saved." }
+    }
+  ],
+  "todoReview": true
+}
