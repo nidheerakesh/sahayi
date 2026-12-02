@@ -1,0 +1,344 @@
+[
+  {
+    "id": "message-sent",
+    "category": "messaging",
+    "icon": "check",
+    "name": {
+      "ml": "അയച്ചു",
+      "en": "Sent"
+    },
+    "meaning": {
+      "ml": "ഒരു ചാര ടിക്ക്. മെസേജ് നിങ്ങളുടെ ഫോണിൽ നിന്ന് പോയി.",
+      "en": "One grey tick. The message left your phone."
+    },
+    "where": {
+      "ml": "ചാറ്റിന്റെ ഉള്ളിൽ.",
+      "en": "Inside a chat."
+    },
+    "todo": {
+      "ml": "കാത്തിരിക്കുക. മറ്റേ ഫോൺ ഓഫ് ആയിരിക്കാം.",
+      "en": "Wait. The other phone may be off."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "message-delivered",
+    "category": "messaging",
+    "icon": "done_all",
+    "name": {
+      "ml": "എത്തി",
+      "en": "Delivered"
+    },
+    "meaning": {
+      "ml": "രണ്ട് ചാര ടിക്ക്. മെസേജ് മറ്റേ ഫോണിൽ എത്തി.",
+      "en": "Two grey ticks. The message reached the other phone."
+    },
+    "where": {
+      "ml": "ചാറ്റിന്റെ ഉള്ളിൽ.",
+      "en": "Inside a chat."
+    },
+    "todo": {
+      "ml": "ഒന്നും വേണ്ട. അവർ ഇതുവരെ വായിച്ചിട്ടില്ല.",
+      "en": "Nothing to do. They have not read it yet."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "message-read",
+    "category": "messaging",
+    "icon": "done_all",
+    "name": {
+      "ml": "വായിച്ചു",
+      "en": "Read"
+    },
+    "meaning": {
+      "ml": "രണ്ട് നീല ടിക്ക്. അവർ വായിച്ചു.",
+      "en": "Two blue ticks. The other person has read it."
+    },
+    "where": {
+      "ml": "ചാറ്റിന്റെ ഉള്ളിൽ.",
+      "en": "Inside a chat."
+    },
+    "todo": {
+      "ml": "ഒന്നും ചെയ്യേണ്ടതില്ല. എല്ലാം ശരിയാണ്.",
+      "en": "Nothing to do. All is well."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "message-pending",
+    "category": "messaging",
+    "icon": "schedule",
+    "name": {
+      "ml": "അയയ്ക്കാൻ കാത്തിരിക്കുന്നു",
+      "en": "Waiting to send"
+    },
+    "meaning": {
+      "ml": "ചെറിയ ക്ലോക്ക്. മെസേജ് ഇന്റർനെറ്റിനായി കാത്തിരിക്കുന്നു.",
+      "en": "A small clock. The message is waiting for internet."
+    },
+    "where": {
+      "ml": "ചാറ്റിന്റെ ഉള്ളിൽ.",
+      "en": "Inside a chat."
+    },
+    "todo": {
+      "ml": "വൈഫൈ അല്ലെങ്കിൽ മൊബൈൽ ഡാറ്റ നോക്കുക.",
+      "en": "Check Wi-Fi or mobile data."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "attachment",
+    "category": "messaging",
+    "icon": "attach_file",
+    "name": {
+      "ml": "അറ്റാച്ച്",
+      "en": "Attach"
+    },
+    "meaning": {
+      "ml": "ക്ലിപ്പ്. മെസേജിൽ ഫോട്ടോയോ ഫയലോ ചേർക്കും.",
+      "en": "A paper clip. Adds a photo or file to your message."
+    },
+    "where": {
+      "ml": "ചാറ്റിന്റെ ഉള്ളിൽ.",
+      "en": "Inside a chat."
+    },
+    "todo": {
+      "ml": "അമർത്തിയിട്ട് ഫോട്ടോയോ ഫയലോ തിരഞ്ഞെടുക്കുക.",
+      "en": "Tap it, then choose a photo or file."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "voice-message",
+    "category": "messaging",
+    "icon": "voice_chat",
+    "name": {
+      "ml": "വോയിസ് മെസേജ്",
+      "en": "Voice message"
+    },
+    "meaning": {
+      "ml": "മൈക്ക്. പിടിച്ചുകൊണ്ട് ശബ്ദം റെക്കോർഡ് ചെയ്യാം.",
+      "en": "A microphone. Hold it to record your voice."
+    },
+    "where": {
+      "ml": "ചാറ്റിന്റെ ഉള്ളിൽ.",
+      "en": "Inside a chat."
+    },
+    "todo": {
+      "ml": "പിടിച്ച് സംസാരിച്ച് വിടുമ്പോൾ അയയ്ക്കും.",
+      "en": "Hold, speak, then let go to send."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "emoji",
+    "category": "messaging",
+    "icon": "mood",
+    "name": {
+      "ml": "ഇമോജി",
+      "en": "Emoji"
+    },
+    "meaning": {
+      "ml": "ചിരിക്കുന്ന മുഖം. മെസേജിൽ ചെറിയ ചിത്രങ്ങൾ ചേർക്കും.",
+      "en": "A smiley. Adds small pictures to your message."
+    },
+    "where": {
+      "ml": "കീബോർഡിൽ.",
+      "en": "On the keyboard."
+    },
+    "todo": {
+      "ml": "അമർത്തിയിട്ട് ചിത്രം തിരഞ്ഞെടുക്കുക.",
+      "en": "Tap it, then pick a picture."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "new-chat",
+    "category": "messaging",
+    "icon": "chat",
+    "name": {
+      "ml": "പുതിയ ചാറ്റ്",
+      "en": "New chat"
+    },
+    "meaning": {
+      "ml": "ഒരാളുമായി ചാറ്റ് തുടങ്ങും.",
+      "en": "Starts a chat with someone."
+    },
+    "where": {
+      "ml": "WhatsApp ൽ താഴെ വലത്ത്.",
+      "en": "Bottom right in WhatsApp."
+    },
+    "todo": {
+      "ml": "അമർത്തിയിട്ട് കോൺടാക്റ്റ് തിരഞ്ഞെടുക്കുക.",
+      "en": "Tap it, then choose a contact."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "reply",
+    "category": "messaging",
+    "icon": "reply",
+    "name": {
+      "ml": "മറുപടി",
+      "en": "Reply"
+    },
+    "meaning": {
+      "ml": "ഒരു പ്രത്യേക മെസേജിന് മറുപടി പറയും.",
+      "en": "Answers one particular message."
+    },
+    "where": {
+      "ml": "ചാറ്റിന്റെ ഉള്ളിൽ.",
+      "en": "Inside a chat."
+    },
+    "todo": {
+      "ml": "മെസേജിൽ അമർത്തിപ്പിടിച്ച് അമ്പ് അമർത്തുക.",
+      "en": "Press and hold a message, then tap the arrow."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "forward",
+    "category": "messaging",
+    "icon": "forward",
+    "name": {
+      "ml": "ഫോർവേഡ്",
+      "en": "Forward"
+    },
+    "meaning": {
+      "ml": "കിട്ടിയ മെസേജ് മറ്റൊരാൾക്ക് അയയ്ക്കും.",
+      "en": "Sends a message you got to someone else."
+    },
+    "where": {
+      "ml": "ചാറ്റിന്റെ ഉള്ളിൽ.",
+      "en": "Inside a chat."
+    },
+    "todo": {
+      "ml": "ശരിയെന്ന് അറിയുന്നത് മാത്രം ഫോർവേഡ് ചെയ്യുക.",
+      "en": "Forward only things you know are true."
+    },
+    "danger": {
+      "ml": "ഉറപ്പില്ലാത്ത വാർത്തയോ ഓഫറോ ഫോർവേഡ് ചെയ്യരുത്.",
+      "en": "Do not forward unchecked news or offers."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "archive",
+    "category": "messaging",
+    "icon": "archive",
+    "name": {
+      "ml": "ആർക്കൈവ്",
+      "en": "Archive"
+    },
+    "meaning": {
+      "ml": "ചാറ്റ് ഡിലീറ്റ് ചെയ്യാതെ ലിസ്റ്റിൽ നിന്ന് മറയ്ക്കും.",
+      "en": "Hides a chat from the list without deleting it."
+    },
+    "where": {
+      "ml": "ചാറ്റ് ലിസ്റ്റിൽ.",
+      "en": "In the chat list."
+    },
+    "todo": {
+      "ml": "ധൈര്യമായി ഉപയോഗിക്കാം. തിരിച്ചെടുക്കാം.",
+      "en": "Safe to use. You can bring it back."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "pinned-chat",
+    "category": "messaging",
+    "icon": "keep",
+    "name": {
+      "ml": "പിൻ ചെയ്തത്",
+      "en": "Pinned"
+    },
+    "meaning": {
+      "ml": "പിൻ അടയാളം. ഈ ചാറ്റ് ലിസ്റ്റിന്റെ മുകളിൽ നിൽക്കും.",
+      "en": "A pin. This chat stays at the top of the list."
+    },
+    "where": {
+      "ml": "ചാറ്റ് ലിസ്റ്റിൽ.",
+      "en": "In the chat list."
+    },
+    "todo": {
+      "ml": "ഒന്നും ചെയ്യേണ്ടതില്ല. എല്ലാം ശരിയാണ്.",
+      "en": "Nothing to do. All is well."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "muted-chat",
+    "category": "messaging",
+    "icon": "notifications_off",
+    "name": {
+      "ml": "മ്യൂട്ട് ചെയ്ത ചാറ്റ്",
+      "en": "Muted chat"
+    },
+    "meaning": {
+      "ml": "വെട്ടിയ മണി. ഈ ചാറ്റ് ശബ്ദമുണ്ടാക്കില്ല.",
+      "en": "A crossed bell. This chat makes no sound."
+    },
+    "where": {
+      "ml": "ചാറ്റ് ലിസ്റ്റിൽ.",
+      "en": "In the chat list."
+    },
+    "todo": {
+      "ml": "അലർട്ട് കേൾക്കാൻ ചാറ്റ് തുറന്ന് മ്യൂട്ട് മാറ്റുക.",
+      "en": "Open the chat and unmute it to hear alerts."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "missed-call",
+    "category": "messaging",
+    "icon": "phone_missed",
+    "name": {
+      "ml": "മിസ്ഡ് കോൾ",
+      "en": "Missed call"
+    },
+    "meaning": {
+      "ml": "കോൾ വന്നു, നിങ്ങൾ എടുത്തില്ല.",
+      "en": "A call came but you did not answer."
+    },
+    "where": {
+      "ml": "ഫോൺ ആപ്പിലും ചാറ്റിലും.",
+      "en": "In the Phone app and in chats."
+    },
+    "todo": {
+      "ml": "അറിയുന്ന ആളാണെങ്കിൽ മാത്രം തിരിച്ചു വിളിക്കുക.",
+      "en": "Call back only if you know the person."
+    },
+    "danger": {
+      "ml": "അറിയാത്ത വിദേശ നമ്പറിലേക്ക് തിരിച്ചു വിളിക്കരുത്.",
+      "en": "Do not call back unknown foreign numbers."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "forwarded-many",
+    "category": "messaging",
+    "icon": "forward",
+    "name": {
+      "ml": "പലതവണ ഫോർവേഡ് ചെയ്തത്",
+      "en": "Forwarded many times"
+    },
+    "meaning": {
+      "ml": "ഈ മെസേജ് പലതവണ കൈമാറി വന്നതാണെന്ന് ഈ ലേബൽ പറയുന്നു.",
+      "en": "The label means this message was passed on many times."
+    },
+    "where": {
+      "ml": "ചാറ്റിന്റെ ഉള്ളിൽ.",
+      "en": "Inside a chat."
+    },
+    "todo": {
+      "ml": "ശ്രദ്ധിക്കുക. വിശ്വസിക്കുന്നതിന് മുമ്പ് കുടുംബത്തോട് ചോദിക്കുക.",
+      "en": "Be careful. Ask family before believing it."
+    },
+    "danger": {
+      "ml": "പലതവണ ഫോർവേഡ് എന്നാൽ മിക്കവാറും വ്യാജം.",
+      "en": "Many forwards often means a fake message."
+    },
+    "todoReview": true
+  }
+]
