@@ -1,0 +1,122 @@
+{
+  "id": "l5-new-phone-setup",
+  "level": 5,
+  "module": "fix",
+  "order": 16,
+  "type": "guide",
+  "title": {
+    "ml": "പുതിയ ഫോൺ സെറ്റ് ചെയ്യാം",
+    "en": "Set up a new phone"
+  },
+  "summary": {
+    "ml": "{address}, വീട്ടിലുള്ളവരുടെ സഹായത്തോടെ പുതിയ ഫോണിലേക്ക് മാറാം.",
+    "en": "{address}, move to a new phone with a family helper."
+  },
+  "icon": "smartphone",
+  "requires": [
+    "l5-fix-common-problems"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! വീട്ടിലുള്ളവർ അടുത്തുണ്ടെങ്കിൽ പുതിയ ഫോൺ സെറ്റ് ചെയ്യാൻ എളുപ്പമാണ്.",
+        "en": "Hello {address}! Setting up a new phone is easier with family beside you."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "പുതിയ ഫോൺ തെളിയുന്നത് വരെ Power ബട്ടൺ അമർത്തിപ്പിടിക്കുക.",
+        "en": "Press and hold the Power button until the new phone lights up."
+      },
+      "image": "images/l5-new-phone-setup/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 36.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Start\" അമർത്തുക. പട്ടികയിൽ നിന്ന് ഭാഷ തിരഞ്ഞെടുക്കുക.",
+        "en": "Tap \"Start\". Then pick your language from the list."
+      },
+      "image": "images/l5-new-phone-setup/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 81.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "ഹെൽപ്പർ ചെയ്തിട്ടില്ലെങ്കിൽ സിം കാർഡ് വശത്തെ ട്രേയിൽ ഇടുക.",
+        "en": "Put your SIM card in the side tray if the helper has not done it."
+      }
+    },
+    {
+      "text": {
+        "ml": "പഴയ ഫോണിലെ കാര്യങ്ങൾ കൊണ്ടുവരാൻ \"Copy apps & data\" അമർത്തുക.",
+        "en": "Tap \"Copy apps & data\" to bring things from the old phone."
+      },
+      "image": "images/l5-new-phone-setup/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "പകർത്തിയാൽ കോൺടാക്റ്റുകൾ, ഫോട്ടോകൾ, ആപ്പുകൾ വീണ്ടും ചേർക്കേണ്ടതില്ല.",
+        "en": "Copying brings your contacts, photos and apps without retyping."
+      }
+    },
+    {
+      "text": {
+        "ml": "പഴയ ഫോൺ പുതിയതിന്റെ അടുത്ത് വയ്ക്കുക. സ്ക്രീൻ പറയുന്നത് പിന്തുടരുക.",
+        "en": "Place the old phone beside the new one. Follow the screen."
+      },
+      "image": "images/l5-new-phone-setup/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 53.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "അക്കൗണ്ട് സൈൻ ഇൻ ഹെൽപ്പർ ചെയ്യട്ടെ. നിങ്ങളുടെ വിവരങ്ങൾ രഹസ്യമായി വയ്ക്കുക.",
+        "en": "Let your helper handle the account sign-in. Keep your details private."
+      },
+      "image": "images/l5-new-phone-setup/step8.svg",
+      "mark": {
+        "x": 58.0,
+        "y": 53.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "ഹോം സ്ക്രീൻ വന്നാൽ \"Done\" അമർത്തുക. കോൺടാക്റ്റുകൾ ഉണ്ടോ എന്ന് നോക്കുക.",
+        "en": "Tap \"Done\" when the Home screen shows. Check your contacts."
+      },
+      "image": "images/l5-new-phone-setup/step9.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 81.3,
+        "kind": "circle",
+        "r": 8
+      }
+    }
+  ]
+}
