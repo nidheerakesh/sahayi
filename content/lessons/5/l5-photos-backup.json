@@ -1,0 +1,112 @@
+{
+  "id": "l5-photos-backup",
+  "level": 5,
+  "module": "backup",
+  "order": 11,
+  "type": "guide",
+  "title": {
+    "ml": "ഫോട്ടോകൾ ബാക്കപ്പ് ചെയ്യാം",
+    "en": "Back up your photos"
+  },
+  "summary": {
+    "ml": "{address}, ഫോൺ നഷ്ടപ്പെട്ടാലും ഫോട്ടോകൾ സുരക്ഷിതമാക്കാം.",
+    "en": "{address}, keep your photos safe even if the phone is lost."
+  },
+  "icon": "cloud_upload",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ബാക്കപ്പ് നിങ്ങളുടെ ഫോട്ടോകളുടെ ഒരു പകർപ്പ് ഓൺലൈനിൽ സൂക്ഷിക്കും.",
+        "en": "Hello {address}! A backup keeps a copy of your photos online."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Photos\" ആപ്പ് തുറക്കുക. നിറമുള്ള പൂവിന്റെ ചിഹ്നമാണ്.",
+        "en": "Open the \"Photos\" app. It has a colourful flower icon."
+      },
+      "image": "images/l5-photos-backup/step3.svg",
+      "mark": {
+        "x": 66.5,
+        "y": 17.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിൽ വലതുവശത്തെ വൃത്താകൃതിയിലുള്ള പ്രൊഫൈൽ ചിത്രത്തിൽ അമർത്തുക.",
+        "en": "Tap your round profile picture at the top right."
+      },
+      "image": "images/l5-photos-backup/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 12.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Turn on backup\" അമർത്തുക. നേരത്തെ ഓണാണെങ്കിൽ കഴിഞ്ഞു.",
+        "en": "Tap \"Turn on backup\". If it is already on, you are done."
+      },
+      "image": "images/l5-photos-backup/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "ബാക്കപ്പ് ഫോട്ടോകൾ Google അക്കൗണ്ടിലേക്ക് പകർത്തും, ഫോൺ പോയാലും ഒന്നും നഷ്ടപ്പെടില്ല.",
+        "en": "Backup copies photos to your Google account, so a lost phone loses nothing."
+      }
+    },
+    {
+      "text": {
+        "ml": "ക്വാളിറ്റി ഓപ്ഷനുകൾ വായിക്കുക. ആദ്യത്തേത് തിരഞ്ഞെടുക്കുക.",
+        "en": "Read the quality choices. Pick the first one, \"Original quality\"."
+      },
+      "image": "images/l5-photos-backup/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Confirm\" അമർത്തുക. ഫോട്ടോകൾ ഓൺലൈനിൽ പോകുന്നത് ചെറിയ വൃത്തം കാണിക്കും.",
+        "en": "Tap \"Confirm\". A small circle shows the photos going online."
+      },
+      "image": "images/l5-photos-backup/step7.svg",
+      "mark": {
+        "x": 58.0,
+        "y": 53.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "വൃത്തത്തിൽ ശരി അടയാളം വരുന്നത് വരെ Wi-Fi ൽ വയ്ക്കുക.",
+        "en": "Keep the phone on Wi-Fi until the circle shows a tick."
+      }
+    },
+    {
+      "text": {
+        "ml": "വളരെ നല്ലത്, {address}. ഓർമ്മകൾ ഇപ്പോൾ സുരക്ഷിതമാണ്.",
+        "en": "Well done, {address}. Your memories are now safe."
+      }
+    }
+  ]
+}
