@@ -20,5 +20,7 @@
   "route.settings": "Settings",
   "route.certificate": "Certificate",
   "route.family": "Family",
-  "route.author": "Author"
+  "route.author": "Author",
+  "pwa.update.msg": "New lessons are ready. Tap to update.",
+  "pwa.update.btn": "Update now"
 }
