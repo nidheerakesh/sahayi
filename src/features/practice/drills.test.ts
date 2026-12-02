@@ -3,8 +3,8 @@ import { drills } from '../../lib/content';
 import { isTarget } from './targets';
 
 describe('practice drill files', () => {
-  it('ships turn-on-wifi', () => {
-    expect(drills.map((d) => d.id)).toContain('turn-on-wifi');
+  it('ships the two sample drills', () => {
+    expect(drills.map((d) => d.id)).toEqual(['save-contact', 'turn-on-wifi']);
   });
 
   it('only targets ids the mock UI has', () => {
