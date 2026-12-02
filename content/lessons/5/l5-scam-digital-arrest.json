@@ -1,0 +1,70 @@
+{
+  "id": "l5-scam-digital-arrest",
+  "level": 5,
+  "module": "scam-lab",
+  "order": 109,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "പോലീസ് വീഡിയോ കാൾ",
+    "en": "A police video call"
+  },
+  "summary": {
+    "ml": "{address}, CBI എന്ന് പറഞ്ഞ് വീഡിയോ കാൾ വന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a video call arrives from someone claiming to be CBI. What do you do?"
+  },
+  "icon": "videocam",
+  "requires": [
+    "l5-scam-lottery-kyc"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "call",
+    "from": {
+      "ml": "CBI Officer Verma (+91 90000 00000)",
+      "en": "CBI Officer Verma (+91 90000 00000)"
+    },
+    "message": {
+      "ml": "{address}, നിങ്ങളുടെ പേരിലുള്ള പാഴ്സലിൽ നിയമവിരുദ്ധ സാധനങ്ങൾ കണ്ടു. നിങ്ങൾ ഇപ്പോൾ ഡിജിറ്റൽ അറസ്റ്റിലാണ്. ക്യാമറ ഓഫ് ചെയ്യരുത്, ആരോടും പറയരുത്.",
+      "en": "{address}, illegal items were found in a parcel in your name. You are under digital arrest now. Do not turn off the camera. Tell no one."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "പേടിച്ച് അവർ പറയുന്നത് അനുസരിക്കും",
+          "en": "Obey them out of fear"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "പേടി തോന്നുന്നത് സ്വാഭാവികമാണ്, തട്ടിപ്പുകാർ അത് ഉപയോഗിക്കുന്നു. ദയവായി അനുസരിക്കരുത്.",
+          "en": "Feeling scared is natural, and scammers count on it. Please do not obey."
+        }
+      },
+      {
+        "text": {
+          "ml": "കാൾ അവസാനിപ്പിച്ച് ഉടനെ കുടുംബത്തെ വിളിക്കും",
+          "en": "Hang up and call family at once"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. പോലീസോ കോടതിയോ വീഡിയോ കാളിൽ ആരെയും അറസ്റ്റ് ചെയ്യില്ല. കുടുംബത്തോട് പറയുക.",
+          "en": "Well done. Police and courts never arrest anyone on a video call. Tell your family."
+        }
+      },
+      {
+        "text": {
+          "ml": "പണം അടച്ച് കേസ് ഒഴിവാക്കും",
+          "en": "Pay money to avoid the case"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "കുഴപ്പം ഒഴിവാക്കാൻ തോന്നുന്നത് മനസ്സിലാക്കാം. പക്ഷേ ഇത് നിയമപരമല്ല. പണം അടയ്ക്കരുത്, കാൾ നിർത്തുക.",
+          "en": "Wanting to avoid trouble is understandable. But this is not legal. Do not pay, end the call."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "പോലീസോ കോടതിയോ വീഡിയോ കാളിൽ അറസ്റ്റ് ചെയ്യില്ല. കാൾ വെട്ടി കുടുംബത്തെ വിളിക്കുക.",
+    "en": "Police never arrest anyone on a video call. Hang up and call family."
+  }
+}
