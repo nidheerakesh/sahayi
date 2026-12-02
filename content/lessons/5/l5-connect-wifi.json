@@ -1,0 +1,122 @@
+{
+  "id": "l5-connect-wifi",
+  "level": 5,
+  "module": "connect",
+  "order": 2,
+  "type": "guide",
+  "title": {
+    "ml": "Wi-Fi യിൽ കണക്ട് ചെയ്യുക",
+    "en": "Connect to Wi-Fi"
+  },
+  "summary": {
+    "ml": "{address}, വീട്ടിലോ ബന്ധുവീട്ടിലോ Wi-Fi യിൽ ചേരാം.",
+    "en": "{address}, join a Wi-Fi network at home or at a relative's house."
+  },
+  "icon": "wifi",
+  "requires": [
+    "l5-wifi-vs-data"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! Wi-Fi യിൽ ചേരാം. വീട്ടിലെ ഒരാൾ അടുത്തിരിക്കട്ടെ.",
+        "en": "Hello {address}! Let us join a Wi-Fi network. A family member can sit beside you."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Settings\" ആപ്പ് തുറക്കുക. ഗിയർ ചിഹ്നമാണ്.",
+        "en": "Open the \"Settings\" app. It has a gear icon."
+      },
+      "image": "images/l5-connect-wifi/step3.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 53.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Network & internet\" അമർത്തുക. ഓപ്ഷനുകളുടെ പട്ടിക തുറക്കും.",
+        "en": "Tap \"Network & internet\". A list of options opens."
+      },
+      "image": "images/l5-connect-wifi/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Wi-Fi\" അമർത്തുക. അടുത്തുള്ള നെറ്റ്‌വർക്കുകളുടെ പേരുകൾ കാണും.",
+        "en": "Tap \"Wi-Fi\". Nearby network names appear in a list."
+      },
+      "image": "images/l5-connect-wifi/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലെ സ്വിച്ച് ഓണാക്കുക. പച്ചയോ നീലയോ ആകും.",
+        "en": "Turn the switch at the top on. It turns green or blue."
+      },
+      "image": "images/l5-connect-wifi/step6.svg",
+      "mark": {
+        "x": 64.5,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "പട്ടികയിൽ നിങ്ങളുടെ വീട്ടിലെ നെറ്റ്‌വർക്കിന്റെ പേര് അമർത്തുക.",
+        "en": "Tap your home network name in the list."
+      },
+      "image": "images/l5-connect-wifi/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 34.0,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "അറിയുന്ന നെറ്റ്‌വർക്ക് മാത്രം തിരഞ്ഞെടുക്കുക. തുറന്ന പൊതു നെറ്റ്‌വർക്കുകൾ സുരക്ഷിതമല്ല.",
+        "en": "Choose only networks you know. Open public networks can be unsafe."
+      }
+    },
+    {
+      "text": {
+        "ml": "ബോക്സ് നിറയ്ക്കാൻ വീട്ടിലെ ആളോട് പറയുക. എന്നിട്ട് \"Connect\" അമർത്തുക.",
+        "en": "Ask your family helper to fill in the box. Then tap \"Connect\"."
+      },
+      "image": "images/l5-connect-wifi/step8.svg",
+      "mark": {
+        "x": 58.0,
+        "y": 53.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "അല്പം കാത്തിരിക്കുക. പേരിന് താഴെ \"Connected\" എന്ന് കാണും.",
+        "en": "Wait a moment. \"Connected\" appears under the name."
+      }
+    }
+  ]
+}
