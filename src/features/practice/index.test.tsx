@@ -1,6 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { cleanup, render, screen } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
+import { drills } from '../../lib/content';
 import { defaultSettings, useStore } from '../../store';
 import Feature from './index';
 
@@ -24,6 +25,18 @@ describe('practice routes', () => {
   it('lists drills with the intro line', () => {
     renderAt('/practice');
     expect(screen.getByText("Practise on a fake phone. You can't break anything here.")).toBeInTheDocument();
+  });
+
+  it('every shipped drill can be finished by tapping its targets in order', () => {
+    for (const d of drills) {
+      const { unmount } = renderAt(`/practice/${d.id}`);
+      for (const s of d.steps) {
+        const el = document.querySelector(`[data-sim="${s.target}"]`) as HTMLElement;
+        fireEvent.click(el);
+      }
+      expect(screen.getByText('Well done')).toBeInTheDocument();
+      unmount();
+    }
   });
 
   it('says nothing is broken for an unknown drill', () => {
