@@ -36,4 +36,27 @@ describe('mock apps', () => {
       expect(screen.getByText('Settings')).toBeInTheDocument();
     });
   });
+
+  describe('phone', () => {
+    it('opens from the home tile and dials typed digits', () => {
+      const { container } = render(<Frame start="home" hl={null} onTap={() => {}} />);
+      fireEvent.click(el(container, 'app-phone'));
+      fireEvent.click(el(container, 'key-1'));
+      fireEvent.click(el(container, 'key-2'));
+      fireEvent.click(el(container, 'key-0'));
+      expect(screen.getByTestId('dialer-num')).toHaveTextContent('120');
+      fireEvent.click(el(container, 'key-delete'));
+      expect(screen.getByTestId('dialer-num')).toHaveTextContent('12');
+      fireEvent.click(el(container, 'call'));
+      expect(screen.getByText('Calling')).toBeInTheDocument();
+    });
+
+    it('has every keypad key as a sim target', () => {
+      const { container } = render(<Frame start="phone" hl={null} onTap={() => {}} />);
+      const ids = sims(container);
+      for (let d = 0; d <= 9; d++) expect(ids).toContain(`key-${d}`);
+      expect(ids).toContain('call');
+      expect(ids.every(isTarget)).toBe(true);
+    });
+  });
 });

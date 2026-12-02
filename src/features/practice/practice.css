@@ -119,3 +119,50 @@
 .sim-tile-t {
   font-size: 20px;
 }
+
+.sim-display {
+  min-height: 56px;
+  padding: 8px;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.sim-calling {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.sim-keys {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.sim-key {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--target);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  font-size: 28px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sim-call {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--target);
+  border: 0;
+  border-radius: var(--radius);
+  background: #2e7d32;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
