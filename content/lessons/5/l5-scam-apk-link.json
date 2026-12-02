@@ -1,0 +1,70 @@
+{
+  "id": "l5-scam-apk-link",
+  "level": 5,
+  "module": "scam-lab",
+  "order": 107,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "പെൻഷൻ അപ്ഡേറ്റ് ഫയൽ",
+    "en": "A pension update file"
+  },
+  "summary": {
+    "ml": "{address}, വാട്സ്ആപ്പിൽ ഒരു apk ഫയൽ വന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, an apk file arrives on WhatsApp. What do you do?"
+  },
+  "icon": "folder_zip",
+  "requires": [
+    "l5-scam-sim-swap"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "whatsapp",
+    "from": {
+      "ml": "പെൻഷൻ ഓഫീസ് (+91 90000 00000)",
+      "en": "Pension Office (+91 90000 00000)"
+    },
+    "message": {
+      "ml": "പ്രിയ {address}, പെൻഷൻ നിലയ്ക്കാതിരിക്കാൻ ഈ ഫയൽ PensionUpdate.apk തുറന്ന് ഇൻസ്റ്റാൾ ചെയ്യൂ. ഇന്ന് തന്നെ വേണം.",
+      "en": "Dear {address}, to keep your pension from stopping, open and install this file PensionUpdate.apk. It is needed today."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "പെൻഷൻ നിലയ്ക്കാതിരിക്കാൻ ഫയൽ ഇൻസ്റ്റാൾ ചെയ്യും",
+          "en": "Install the file so the pension does not stop"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "പെൻഷനെ കുറിച്ച് ആശങ്ക തോന്നുന്നത് സ്വാഭാവികമാണ്. പക്ഷേ ഇത് ഫോൺ കൈക്കലാക്കുന്ന വൈറസാണ്. തുറക്കരുത്.",
+          "en": "Worrying about the pension is natural. But this is a virus that takes over the phone. Do not open it."
+        }
+      },
+      {
+        "text": {
+          "ml": "ഫയൽ തുറക്കില്ല. ബ്ലോക്ക് ചെയ്ത് പെൻഷൻ ഓഫീസിൽ നേരിട്ട് ചോദിക്കും",
+          "en": "Do not open it. Block, and ask the pension office directly"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. ആപ്പുകൾ Play Store ൽ നിന്ന് മാത്രം. സംശയമുണ്ടെങ്കിൽ ഓഫീസിൽ ചെന്ന് ചോദിക്കുക.",
+          "en": "Well done. Apps come only from the Play Store. If unsure, ask the office in person."
+        }
+      },
+      {
+        "text": {
+          "ml": "കുടുംബ ഗ്രൂപ്പിലേക്ക് ഫോർവേഡ് ചെയ്ത് ചോദിക്കും",
+          "en": "Forward it to the family group and ask"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ചോദിക്കാൻ തോന്നിയത് നല്ലതാണ്. പക്ഷേ ഫോർവേഡ് ചെയ്താൽ മറ്റുള്ളവരും തുറന്നേക്കാം. ഫയൽ അയയ്ക്കാതെ വിവരം മാത്രം പറയുക.",
+          "en": "Asking is good. But forwarding may lead others to open it. Tell them about it without sending the file."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "സന്ദേശത്തിലെ ലിങ്കിൽ നിന്നോ ഫയലിൽ നിന്നോ ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യരുത്. Play Store മാത്രം.",
+    "en": "Never install an app from a message link or file. Play Store only."
+  }
+}
