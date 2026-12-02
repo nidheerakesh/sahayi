@@ -1,0 +1,89 @@
+{
+  "id": "l3-assistant-call-family",
+  "level": 3,
+  "module": "assistant",
+  "order": 19,
+  "type": "guide",
+  "title": {
+    "ml": "ശബ്ദം കൊണ്ട് കുടുംബത്തെ വിളിക്കുക",
+    "en": "Call family by voice"
+  },
+  "summary": {
+    "ml": "{address}, ഒരു പേര് പറഞ്ഞാൽ ഫോൺ ആ ആളെ വിളിച്ചുതരും.",
+    "en": "{address}, say a name and the phone dials that person for you."
+  },
+  "icon": "call",
+  "requires": [
+    "l3-assistant-ask"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, \"Hey Google\" എന്ന് പറഞ്ഞ് സഹായിയെ ഉണർത്തുക.",
+        "en": "{address}, wake the helper by saying \"Hey Google\"."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Call Amma\" എന്ന് പറയുക. കോൺടാക്റ്റിൽ സേവ് ചെയ്ത പേര് ഉപയോഗിക്കുക.",
+        "en": "Say \"Call Amma\". Use a name saved in your contacts."
+      },
+      "image": "images/l3-assistant-call-family/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 75.0,
+        "r": 32,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "സ്ക്രീനിലെ പേര് ശരിയായ ആളുടേതാണോ എന്ന് നോക്കുക.",
+        "en": "Check that the name on the screen is the right person."
+      },
+      "image": "images/l3-assistant-call-family/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 44.0,
+        "r": 28,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "സമാനമായ മറ്റൊരു പേര് അത് തെറ്റി എടുത്തേക്കാം.",
+        "en": "It can pick a similar name by mistake."
+      }
+    },
+    {
+      "text": {
+        "ml": "കാത്തിരിക്കുക. ഫോൺ താനേ വിളിച്ചുതുടങ്ങും.",
+        "en": "Wait. The phone starts calling by itself."
+      }
+    },
+    {
+      "text": {
+        "ml": "വിളി നിർത്താൻ ചുവന്ന ബട്ടൺ അമർത്തുക.",
+        "en": "To stop the call, tap the red button."
+      },
+      "image": "images/l3-assistant-call-family/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 78.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മെസേജ് അയയ്ക്കാൻ \"Send a message to Amma\" എന്ന് പറയുക.",
+        "en": "To text instead, say \"Send a message to Amma\"."
+      }
+    }
+  ]
+}
