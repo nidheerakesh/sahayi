@@ -1,0 +1,44 @@
+[
+  {
+    "id": "scam-rules",
+    "todoReview": true,
+    "title": { "ml": "തട്ടിപ്പ് തടയാൻ 5 നിയമങ്ങൾ", "en": "5 rules to stay safe" },
+    "body": {
+      "ml": "1. OTP-യോ PIN-ഓ ആരോടും പറയരുത്. ബാങ്ക് ഒരിക്കലും ചോദിക്കില്ല.\n2. പണം കിട്ടാൻ UPI PIN അടിക്കേണ്ട.\n3. മെസേജിലെ ലിങ്കിൽ നിന്ന് ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യരുത്. Play Store-ൽ നിന്ന് മാത്രം.\n4. Google-ൽ കാണുന്ന കസ്റ്റമർ കെയർ നമ്പർ വ്യാജമാകാം. കാർഡിലെ നമ്പറോ ഔദ്യോഗിക ആപ്പോ ഉപയോഗിക്കുക.\n5. പോലീസോ കോടതിയോ വീഡിയോ കോളിൽ ആരെയും അറസ്റ്റ് ചെയ്യില്ല. കോൾ കട്ട് ചെയ്ത് വീട്ടിലുള്ളവരെ വിളിക്കുക.",
+      "en": "1. Never share an OTP or PIN with anyone. Banks never ask.\n2. You never enter your UPI PIN to receive money.\n3. Do not install apps from links in messages. Only from Play Store.\n4. Customer care numbers from Google search can be fake. Use the number on the card or the official app.\n5. Police or courts never arrest anyone on a video call. Hang up and call family."
+    }
+  },
+  {
+    "id": "flashlight",
+    "todoReview": true,
+    "title": { "ml": "ടോർച്ച് ഓൺ ആക്കാൻ", "en": "Turn on the flashlight" },
+    "body": {
+      "ml": "1. ഫോണിന്റെ സ്ക്രീനിന്റെ മുകളിൽ നിന്ന് താഴേക്ക് വലിക്കുക.\n2. \"Flashlight\" ബട്ടൺ അമർത്തുക.\n3. ടോർച്ച് കത്തും. ഓഫ് ആക്കാൻ അതേ ബട്ടൺ വീണ്ടും അമർത്തുക.",
+      "en": "1. Pull down from the top of the phone screen.\n2. Tap the \"Flashlight\" button.\n3. The light turns on. Tap the same button again to turn it off."
+    }
+  },
+  {
+    "id": "silent-mode",
+    "todoReview": true,
+    "title": { "ml": "സൈലന്റ് മോഡ് ഓഫ് ആക്കാൻ", "en": "Turn off silent mode" },
+    "body": {
+      "ml": "1. ഫോണിന്റെ വശത്തുള്ള ശബ്ദം കൂട്ടുന്ന ബട്ടൺ അമർത്തുക.\n2. സ്ക്രീനിൽ വരുന്ന മണിയുടെ ചിത്രത്തിൽ അമർത്തുക.\n3. ചിത്രത്തിൽ വര ഇല്ലാതാകുമ്പോൾ ഫോൺ ശബ്ദത്തോടെ റിംഗ് ചെയ്യും.",
+      "en": "1. Press the volume up button on the side of the phone.\n2. Tap the bell picture that appears on the screen.\n3. When the line through the bell is gone, the phone will ring with sound."
+    }
+  },
+  {
+    "id": "bigger-text",
+    "todoReview": true,
+    "title": { "ml": "ഫോണിലെ അക്ഷരം വലുതാക്കാൻ", "en": "Make the text bigger on the phone" },
+    "body": {
+      "ml": "1. \"Settings\" തുറക്കുക.\n2. \"Display\" അമർത്തുക.\n3. \"Font size and style\" അമർത്തുക.\n4. അക്ഷരത്തിന്റെ വലുപ്പം കാണിക്കുന്ന വര വലത്തോട്ട് നീക്കുക.",
+      "en": "1. Open \"Settings\".\n2. Tap \"Display\".\n3. Tap \"Font size and style\".\n4. Move the size bar to the right."
+    }
+  },
+  {
+    "id": "family-numbers",
+    "todoReview": true,
+    "title": { "ml": "വീട്ടുകാരുടെ നമ്പറുകൾ", "en": "Family numbers" },
+    "body": { "ml": "", "en": "" }
+  }
+]
