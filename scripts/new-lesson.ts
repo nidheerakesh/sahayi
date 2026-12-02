@@ -1,5 +1,8 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
+import { createInterface } from 'node:readline/promises';
+import { fileURLToPath } from 'node:url';
+import { parseArgs } from 'node:util';
 import Ajv from 'ajv';
 
 export const TYPES = ['guide', 'symbol-quiz', 'challenge', 'safety-scenario', 'review'];
@@ -88,3 +91,44 @@ export const createLesson = (root: string, inp: Input): string => {
   writeFileSync(file, JSON.stringify(lesson, null, 2) + '\n');
   return file;
 };
+
+const opts = {
+  level: { type: 'string' },
+  id: { type: 'string' },
+  type: { type: 'string' },
+  module: { type: 'string' },
+  'title-en': { type: 'string' },
+  'title-ml': { type: 'string' },
+} as const;
+
+const ask = (rl: ReturnType<typeof createInterface>, label: string, given?: string): Promise<string> => {
+  if (given !== undefined) return Promise.resolve(given.trim());
+  return new Promise((res, rej) => {
+    rl.once('close', () => rej(new Error('input ended before all values were given')));
+    rl.question(`${label}: `).then((a) => res(a.trim()), rej);
+  });
+};
+
+const main = async (): Promise<void> => {
+  const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+  const { values: v } = parseArgs({ options: opts, strict: true });
+  const rl = createInterface({ input: process.stdin, output: process.stdout });
+  try {
+    const inp: Input = {
+      level: Number(await ask(rl, 'Level (1-5)', v.level)),
+      id: await ask(rl, 'Id (e.g. l1-volume-buttons)', v.id),
+      type: await ask(rl, `Type (${TYPES.join(', ')})`, v.type),
+      module: await ask(rl, 'Module (e.g. basics)', v.module),
+      titleEn: await ask(rl, 'Title (English)', v['title-en']),
+      titleMl: await ask(rl, 'Title (Malayalam)', v['title-ml']),
+    };
+    console.log(`wrote ${createLesson(root, inp)}`);
+  } catch (e) {
+    console.error(`error: ${(e as Error).message}`);
+    process.exitCode = 1;
+  } finally {
+    rl.close();
+  }
+};
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) void main();
