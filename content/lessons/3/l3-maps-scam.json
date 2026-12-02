@@ -1,0 +1,70 @@
+{
+  "id": "l3-maps-scam",
+  "level": 3,
+  "module": "maps",
+  "order": 17,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "ലൊക്കേഷൻ പങ്കിടാൻ ആവശ്യപ്പെട്ടു",
+    "en": "Asked to share your location"
+  },
+  "summary": {
+    "ml": "{address}, നിങ്ങൾ എവിടെയെന്ന് കാണണമെന്ന് ഒരു അപരിചിതൻ പറയുന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a stranger wants to see where you are. What do you do?"
+  },
+  "icon": "warning",
+  "requires": [
+    "l3-maps-share-location"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "whatsapp",
+    "from": {
+      "ml": "അറിയാത്ത നമ്പർ (+91 90000 00000)",
+      "en": "Unknown number (+91 90000 00000)"
+    },
+    "message": {
+      "ml": "അഭിനന്ദനങ്ങൾ {address}, നിങ്ങൾക്ക് ഒരു സമ്മാനം കിട്ടി. ഞങ്ങളുടെ റൈഡർ കൊണ്ടുവരാൻ ഇപ്പോൾ ലൈവ് ലൊക്കേഷൻ പങ്കിടൂ. ഫീസ് Rs 99.",
+      "en": "Congratulations {address}, you won a gift. Share your live location now so our rider can bring it. Fee Rs 99."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "സമ്മാനത്തിനല്ലേ, ലൈവ് ലൊക്കേഷൻ പങ്കിടും",
+          "en": "Share my live location, it is only for a gift"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "നിങ്ങൾ എവിടെയെന്ന് അപരിചിതൻ കണ്ടാൽ വീട് എപ്പോൾ ഒഴിവാണെന്നും അറിയും. ദയവായി പങ്കിടരുത്.",
+          "en": "A stranger who sees where you are also learns when your home is empty. Please do not share."
+        }
+      },
+      {
+        "text": {
+          "ml": "1 മണിക്കൂർ മാത്രം പങ്കിടും, അത് സുരക്ഷിതമായിരിക്കും",
+          "en": "Share for 1 hour only, that must be safe"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ഒരു അപരിചിതന് ഒരു മണിക്കൂർ പോലും കൂടുതലാണ്. ഒട്ടും പങ്കിടരുത്.",
+          "en": "Even one hour is too long for a stranger. Do not share at all."
+        }
+      },
+      {
+        "text": {
+          "ml": "പങ്കിടില്ല. നമ്പർ ബ്ലോക്ക് ചെയ്ത് കുടുംബത്തോട് പറയും",
+          "en": "Do not share. Block the number and tell family"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. യഥാർത്ഥ സമ്മാനത്തിന് ലൈവ് ലൊക്കേഷനോ ഫീസോ വേണ്ട.",
+          "en": "Well done. A real gift never needs your live location or a fee."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "നന്നായി അറിയുന്ന കുടുംബത്തോട് മാത്രം ലൈവ് ലൊക്കേഷൻ പങ്കിടുക.",
+    "en": "Share your live location only with family you know well."
+  }
+}

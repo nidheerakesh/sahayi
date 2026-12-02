@@ -1,0 +1,86 @@
+{
+  "id": "l3-assistant-ask",
+  "level": 3,
+  "module": "assistant",
+  "order": 18,
+  "type": "guide",
+  "title": {
+    "ml": "ഫോണിനോട് ഒരു ചോദ്യം ചോദിക്കുക",
+    "en": "Ask the phone a question"
+  },
+  "summary": {
+    "ml": "{address}, സഹായിയോടെന്ന പോലെ ഫോണിനോട് സംസാരിച്ച് ഉത്തരം നേടാം.",
+    "en": "{address}, talk to the phone like a helper and get an answer."
+  },
+  "icon": "record_voice_over",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, ഫോൺ അൺലോക്ക് ചെയ്ത് ഹോം സ്ക്രീൻ തുറന്നുവയ്ക്കുക.",
+        "en": "{address}, unlock the phone and keep the home screen open."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Hey Google\" എന്ന് വ്യക്തമായി പറയുക. ഒരു നിറമുള്ള വര വരും.",
+        "en": "Say \"Hey Google\" in a clear voice. A coloured bar appears."
+      },
+      "image": "images/l3-assistant-ask/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 80.0,
+        "r": 32,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒന്നും സംഭവിച്ചില്ലെങ്കിൽ പവർ ബട്ടൺ ഒരു സെക്കൻഡ് അമർത്തിപ്പിടിക്കുക.",
+        "en": "If nothing happens, press and hold the power button for one second."
+      },
+      "image": "images/l3-assistant-ask/step4.svg",
+      "mark": {
+        "x": 72.5,
+        "y": 41.7,
+        "r": 10,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു ചോദ്യം ചോദിക്കുക, ഉദാഹരണത്തിന് \"What is the weather today?\"",
+        "en": "Ask a question, for example \"What is the weather today?\""
+      }
+    },
+    {
+      "text": {
+        "ml": "ഉത്തരം കേൾക്കുക. അതേ വാക്കുകൾ സ്ക്രീനിലും കാണാം.",
+        "en": "Listen to the answer. The same words also show on the screen."
+      },
+      "image": "images/l3-assistant-ask/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 31.7,
+        "r": 34,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "എത്ര തവണ വേണമെങ്കിലും വീണ്ടും ചോദിക്കാം.",
+        "en": "You can ask again as many times as you like."
+      }
+    },
+    {
+      "text": {
+        "ml": "അത് അടയ്ക്കാൻ കാർഡിന് പുറത്ത് അമർത്തുക.",
+        "en": "Tap outside the card to close it."
+      }
+    }
+  ]
+}

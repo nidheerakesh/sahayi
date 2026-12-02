@@ -1,0 +1,90 @@
+{
+  "id": "l3-google-lens",
+  "level": 3,
+  "module": "lens",
+  "order": 4,
+  "type": "guide",
+  "title": {
+    "ml": "കാണുന്നതിനെക്കുറിച്ച് ചോദിക്കുക",
+    "en": "Ask about what you see"
+  },
+  "summary": {
+    "ml": "{address}, ക്യാമറ ഒരു ചെടിയിലോ വസ്തുവിലോ കാണിച്ച് അതെന്താണെന്ന് അറിയാം.",
+    "en": "{address}, point the camera at a plant or thing and learn what it is."
+  },
+  "icon": "photo_camera",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, ഹോം സ്ക്രീനിലെ Google സെർച്ച് ബാർ കണ്ടുപിടിക്കുക.",
+        "en": "{address}, find the Google search bar on the home screen."
+      },
+      "image": "images/l3-google-lens/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 78.7,
+        "r": 30,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "സെർച്ച് ബാറിലെ ചെറിയ ക്യാമറ ചിഹ്നത്തിൽ അമർത്തുക. ക്യാമറ തുറക്കും.",
+        "en": "Tap the small camera icon in the search bar. The camera view opens."
+      },
+      "image": "images/l3-google-lens/step3.svg",
+      "mark": {
+        "x": 59.0,
+        "y": 78.7,
+        "r": 8,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോൺ ക്യാമറ ചോദിച്ചാൽ \"While using the app\" അമർത്തുക.",
+        "en": "If the phone asks for the camera, tap \"While using the app\"."
+      },
+      "why": {
+        "ml": "ഉപയോഗിക്കുമ്പോൾ മാത്രം ക്യാമറ പ്രവർത്തിക്കാൻ ഇത് അനുവദിക്കുന്നു.",
+        "en": "This lets the camera work only while you use it."
+      }
+    },
+    {
+      "text": {
+        "ml": "ക്യാമറ ഒരു ചെടിയിലോ സാധനത്തിലോ പിടിക്കുക. ഫോൺ അനക്കാതെ വയ്ക്കുക.",
+        "en": "Point the camera at a plant or a product. Hold the phone steady."
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴത്തെ വൃത്താകൃതിയിലെ സെർച്ച് ബട്ടൺ അമർത്തുക. ഫലങ്ങൾ വരും.",
+        "en": "Tap the round search button at the bottom. Results appear."
+      },
+      "image": "images/l3-google-lens/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 83.3,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "അത് കണ്ടെത്തിയതിനെക്കുറിച്ച് കൂടുതൽ വായിക്കാൻ മുകളിലേക്ക് സ്വൈപ്പ് ചെയ്യുക.",
+        "en": "Swipe up to read more about what it found."
+      },
+      "why": {
+        "ml": "അതിന് തെറ്റിപ്പോകാം, അതിനാൽ വിശ്വസിക്കുംമുമ്പ് പരിശോധിക്കുക.",
+        "en": "It can guess wrong, so check before you trust it."
+      }
+    }
+  ]
+}

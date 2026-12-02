@@ -1,0 +1,101 @@
+{
+  "id": "l3-maps-navigation",
+  "level": 3,
+  "module": "maps",
+  "order": 15,
+  "type": "guide",
+  "title": {
+    "ml": "പറഞ്ഞുതരുന്ന വഴി കാണിക്കൽ",
+    "en": "Get spoken directions"
+  },
+  "summary": {
+    "ml": "{address}, ഫോൺ വഴി കാണിക്കുകയും ഓരോ തിരിവും പറഞ്ഞുതരികയും ചെയ്യും.",
+    "en": "{address}, let the phone show the way and speak each turn."
+  },
+  "icon": "navigation",
+  "requires": [
+    "l3-maps-bus-route"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, \"Maps\" എന്ന മാപ്പ് ആപ്പ് തുറക്കുക.",
+        "en": "{address}, open the map app named \"Maps\"."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "പോകേണ്ട സ്ഥലം സെർച്ച് പെട്ടിയിൽ ടൈപ്പ് ചെയ്യുക.",
+        "en": "Type the place you want to go to in the search box."
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴെയുള്ള ലിസ്റ്റിൽ ശരിയായ പേരിൽ അമർത്തുക.",
+        "en": "Tap the matching name in the list below."
+      }
+    },
+    {
+      "text": {
+        "ml": "കാർഡിലെ \"Directions\" ബട്ടൺ അമർത്തുക.",
+        "en": "Tap the \"Directions\" button on the card."
+      },
+      "image": "images/l3-maps-navigation/step5.svg",
+      "mark": {
+        "x": 40.0,
+        "y": 78.3,
+        "r": 16,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലെ കാർ ചിഹ്നത്തിൽ അമർത്തുക. മാപ്പിൽ ഒരു നീല വര കാണാം.",
+        "en": "Tap the car icon at the top. A blue line shows on the map."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Start\" അമർത്തുക. ഓരോ തിരിവും ഫോൺ പറഞ്ഞുതുടങ്ങും.",
+        "en": "Tap \"Start\". The phone begins to speak each turn."
+      },
+      "image": "images/l3-maps-navigation/step7.svg",
+      "mark": {
+        "x": 59.0,
+        "y": 85.3,
+        "r": 14,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "വണ്ടി ഓടിക്കുമ്പോൾ ഫോണിൽ നോക്കരുത്. കൂടെയുള്ളവരോട് ചോദിക്കുക.",
+        "en": "Please do not look at the phone while driving. Ask a passenger."
+      }
+    },
+    {
+      "text": {
+        "ml": "നീല വരയിലൂടെ പോകുക. പറയുന്ന തിരിവുകൾ ശ്രദ്ധിക്കുക.",
+        "en": "Follow the blue line. Listen for the spoken turns."
+      }
+    },
+    {
+      "text": {
+        "ml": "നിർത്താൻ താഴെ \"Exit\" അമർത്തുക.",
+        "en": "To stop, tap \"Exit\" at the bottom."
+      },
+      "image": "images/l3-maps-navigation/step9.svg",
+      "mark": {
+        "x": 59.0,
+        "y": 86.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    }
+  ]
+}
