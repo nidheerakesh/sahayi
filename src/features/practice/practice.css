@@ -401,3 +401,37 @@
   border: 2px solid var(--line);
   border-radius: var(--radius);
 }
+
+.sim-hint {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.sim-hint p {
+  margin: 0;
+}
+
+.sim-hint-t {
+  font-weight: 700;
+}
+
+.sim-hint-help {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.sim-done {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  align-items: stretch;
+  text-align: center;
+}
+
+.sim-done h2 {
+  margin: 0;
+}
