@@ -20,5 +20,7 @@
   "route.settings": "ക്രമീകരണങ്ങൾ",
   "route.certificate": "സർട്ടിഫിക്കറ്റ്",
   "route.family": "കുടുംബം",
-  "route.author": "എഴുത്ത്"
+  "route.author": "എഴുത്ത്",
+  "pwa.update.msg": "പുതിയ പാഠങ്ങൾ തയ്യാറാണ്. പുതുക്കാൻ തൊടുക.",
+  "pwa.update.btn": "പുതുക്കുക"
 }
