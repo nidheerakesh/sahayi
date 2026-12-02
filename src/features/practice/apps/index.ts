@@ -1,5 +1,6 @@
 import type { ComponentType } from 'react';
 import type { SimScreen } from '../targets';
+import Camera from './Camera';
 import Chat from './Chat';
 import ContactForm from './ContactForm';
 import Contacts from './Contacts';
@@ -14,4 +15,5 @@ export const apps: Partial<Record<SimScreen, ComponentType>> = {
   'contact-form': ContactForm,
   messages: Messages,
   chat: Chat,
+  camera: Camera,
 };

@@ -45,6 +45,15 @@ describe('mock apps', () => {
     });
   });
 
+  describe('camera', () => {
+    it('takes a photo and says nothing is saved', () => {
+      const { container } = render(<Frame start="camera" hl={null} onTap={() => {}} />);
+      expect(screen.queryByText(/Photo taken/)).toBeNull();
+      fireEvent.click(el(container, 'shutter'));
+      expect(screen.getByText('Photo taken. Nothing is saved on your phone.')).toBeInTheDocument();
+    });
+  });
+
   describe('chat', () => {
     it('opens the tapped thread and records a voice note on mic taps', () => {
       const { container } = render(<Frame start="messages" hl={null} onTap={() => {}} />);
