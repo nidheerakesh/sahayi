@@ -1,0 +1,102 @@
+{
+  "id": "l1-take-photo",
+  "level": 1,
+  "module": "camera",
+  "order": 15,
+  "type": "guide",
+  "title": {
+    "ml": "ഫോട്ടോ എടുക്കുക",
+    "en": "Take a photo"
+  },
+  "summary": {
+    "ml": "{address}, ഒരു അമർത്തലിൽ ഓർമ്മ സൂക്ഷിക്കാം.",
+    "en": "{address}, keep a memory with one touch."
+  },
+  "icon": "photo_camera",
+  "requires": [
+    "l1-save-contact"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, \"Camera\" ആപ്പ് തുറക്കുക.",
+        "en": "{address}, open the \"Camera\" app."
+      },
+      "image": "images/l1-take-photo/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 21.7,
+        "r": 16,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോണിന്റെ പിൻഭാഗം ഫോട്ടോ എടുക്കേണ്ടതിലേക്ക് തിരിക്കുക. സ്ക്രീനിൽ അത് കാണാം.",
+        "en": "Point the back of the phone at what you want. You see it live."
+      },
+      "image": "images/l1-take-photo/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 36.1,
+        "r": 30,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "രണ്ട് കൈകൊണ്ടും ഫോൺ അനങ്ങാതെ പിടിക്കുക.",
+        "en": "Hold the phone still with both hands."
+      },
+      "why": {
+        "ml": "അനങ്ങാതെ പിടിച്ചാൽ ഫോട്ടോ തെളിഞ്ഞിരിക്കും.",
+        "en": "A steady phone gives a clear photo."
+      }
+    },
+    {
+      "text": {
+        "ml": "വലിയ വെളുത്ത വട്ടബട്ടണിൽ അമർത്തുക.",
+        "en": "Tap the big round white button."
+      },
+      "image": "images/l1-take-photo/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 84.7,
+        "r": 22,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോട്ടോ എടുത്തു. മൂലയിൽ ചെറിയ ചിത്രം കാണാം.",
+        "en": "The picture is taken. A small photo shows in the corner."
+      },
+      "image": "images/l1-take-photo/step6.svg",
+      "mark": {
+        "x": 22.5,
+        "y": 84.7,
+        "r": 20,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വലുതായി കാണാൻ ചെറിയ ചിത്രത്തിൽ അമർത്തുക.",
+        "en": "Tap the small photo to see it big."
+      }
+    },
+    {
+      "text": {
+        "ml": "ക്യാമറയിലേക്ക് മടങ്ങാൻ Back അമർത്തുക.",
+        "en": "Press Back to return to the camera."
+      }
+    }
+  ]
+}
