@@ -1,0 +1,116 @@
+{
+  "id": "l1-voice-typing-ml",
+  "level": 1,
+  "module": "typing",
+  "order": 11,
+  "type": "guide",
+  "title": {
+    "ml": "മലയാളം പറഞ്ഞ് ടൈപ്പ് ചെയ്യുക",
+    "en": "Type by speaking Malayalam"
+  },
+  "summary": {
+    "ml": "{address}, നിങ്ങൾ പറഞ്ഞാൽ ഫോൺ അത് എഴുതും.",
+    "en": "{address}, speak and the phone writes your words."
+  },
+  "icon": "keyboard_voice",
+  "requires": [
+    "l1-flashlight"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, ടൈപ്പ് ചെയ്യാവുന്ന ഒരു ആപ്പ് തുറക്കുക, ഉദാഹരണത്തിന് \"Messages\".",
+        "en": "{address}, open an app where you can type, like \"Messages\"."
+      },
+      "image": "images/l1-voice-typing-ml/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 21.7,
+        "r": 16,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴെയുള്ള ഒഴിഞ്ഞ പെട്ടിയിൽ അമർത്തുക. കീബോർഡ് തെളിയും.",
+        "en": "Tap the empty box at the bottom. The keyboard appears."
+      },
+      "image": "images/l1-voice-typing-ml/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 44.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "കീബോർഡിന്റെ മുകളിലെ വരിയിലെ ചെറിയ മൈക്രോഫോണിൽ അമർത്തുക.",
+        "en": "Tap the small microphone on the top row of the keyboard."
+      },
+      "image": "images/l1-voice-typing-ml/step4.svg",
+      "mark": {
+        "x": 80.0,
+        "y": 51.9,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വോയ്സ് ബോക്സിൽ കാണുന്ന ഭാഷയുടെ പേരിൽ അമർത്തുക.",
+        "en": "Tap the language name shown on the voice box."
+      },
+      "image": "images/l1-voice-typing-ml/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 52.5,
+        "r": 16,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "പട്ടികയിൽ നിന്ന് \"മലയാളം\" തിരഞ്ഞെടുക്കുക.",
+        "en": "Choose \"മലയാളം\" from the list."
+      },
+      "image": "images/l1-voice-typing-ml/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 43.3,
+        "r": 18,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "നിങ്ങൾ ഏത് ഭാഷയാണ് പറയുന്നതെന്ന് Gboard അറിയണം.",
+        "en": "Gboard must know which language you will speak."
+      }
+    },
+    {
+      "text": {
+        "ml": "മലയാളത്തിൽ സാവധാനം പറയുക. നിങ്ങളുടെ വാക്കുകൾ എഴുത്തായി വരും.",
+        "en": "Speak slowly in Malayalam. Your words appear as writing."
+      }
+    },
+    {
+      "text": {
+        "ml": "നിർത്താൻ മൈക്രോഫോണിൽ വീണ്ടും അമർത്തുക.",
+        "en": "Tap the microphone again to stop."
+      },
+      "image": "images/l1-voice-typing-ml/step8.svg",
+      "mark": {
+        "x": 80.0,
+        "y": 51.9,
+        "r": 12,
+        "kind": "circle"
+      }
+    }
+  ]
+}

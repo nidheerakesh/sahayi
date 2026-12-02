@@ -1,0 +1,99 @@
+{
+  "id": "l1-save-contact",
+  "level": 1,
+  "module": "calls",
+  "order": 14,
+  "type": "guide",
+  "title": {
+    "ml": "പുതിയ കോൺടാക്റ്റ് സേവ് ചെയ്യുക",
+    "en": "Save a new contact"
+  },
+  "summary": {
+    "ml": "{address}, നമ്പർ ഒരിക്കൽ സേവ് ചെയ്താൽ എപ്പോഴും പേര് നോക്കി വിളിക്കാം.",
+    "en": "{address}, save a number once and call by name always."
+  },
+  "icon": "person_add",
+  "requires": [
+    "l1-answer-end-call"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, \"Contacts\" ആപ്പ് തുറക്കുക.",
+        "en": "{address}, open the \"Contacts\" app."
+      },
+      "image": "images/l1-save-contact/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 21.7,
+        "r": 16,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "പ്ലസ് ചിഹ്നമുള്ള \"Create contact\" ബട്ടണിൽ അമർത്തുക.",
+        "en": "Tap the \"Create contact\" button with a plus sign."
+      },
+      "image": "images/l1-save-contact/step3.svg",
+      "mark": {
+        "x": 69.5,
+        "y": 83.1,
+        "r": 24,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"First name\" പെട്ടിയിൽ അമർത്തുക. പേര് ടൈപ്പ് ചെയ്യുക.",
+        "en": "Tap the \"First name\" box. Type the name."
+      },
+      "image": "images/l1-save-contact/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 20.3,
+        "r": 18,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Phone\" പെട്ടിയിൽ അമർത്തുക. നമ്പർ ടൈപ്പ് ചെയ്യുക.",
+        "en": "Tap the \"Phone\" box. Type the number."
+      },
+      "image": "images/l1-save-contact/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 31.4,
+        "r": 18,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Save\" മുകളിൽ വലതുവശത്ത് അമർത്തുക. നമ്പർ ഒരിക്കൽ ശരിയാണെന്ന് നോക്കുക.",
+        "en": "Tap \"Save\" at the top right. Check the number once."
+      },
+      "image": "images/l1-save-contact/step6.svg",
+      "mark": {
+        "x": 76.5,
+        "y": 11.7,
+        "r": 18,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "പുതിയ കോൺടാക്റ്റിന്റെ പേജ് തുറക്കും. കോൺടാക്റ്റ് സേവ് ആയി.",
+        "en": "The new contact page opens. Your contact is saved."
+      }
+    }
+  ]
+}

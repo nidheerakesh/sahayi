@@ -1,0 +1,107 @@
+{
+  "id": "l1-answer-end-call",
+  "level": 1,
+  "module": "calls",
+  "order": 13,
+  "type": "guide",
+  "title": {
+    "ml": "കോൾ എടുക്കുകയും അവസാനിപ്പിക്കുകയും ചെയ്യുക",
+    "en": "Answer and end a call"
+  },
+  "summary": {
+    "ml": "{address}, ഫോൺ അടിക്കുമ്പോൾ എന്ത് ചെയ്യണമെന്ന് പഠിക്കാം.",
+    "en": "{address}, learn what to do when the phone rings."
+  },
+  "icon": "phone_in_talk",
+  "requires": [
+    "l1-make-call"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, ഫോൺ അടിക്കുമ്പോൾ സ്ക്രീനിലെ പേര് നോക്കുക.",
+        "en": "{address}, when the phone rings, look at the name on the screen."
+      },
+      "image": "images/l1-answer-end-call/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 52.2,
+        "r": 28,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "പച്ച \"Answer\" ബട്ടൺ അമർത്തുക.",
+        "en": "Press the green \"Answer\" button."
+      },
+      "image": "images/l1-answer-end-call/step3.svg",
+      "mark": {
+        "x": 75.0,
+        "y": 77.8,
+        "r": 22,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "ചില ഫോണുകളിൽ ഇത് മുകളിലേക്ക് നീക്കണം.",
+        "en": "On some phones you swipe it upwards instead."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോൺ ചെവിയോട് ചേർത്ത് ഹലോ പറയുക.",
+        "en": "Hold the phone to your ear. Say hello."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോൺ പിടിക്കാതെ കേൾക്കാൻ \"Speaker\" അമർത്തുക.",
+        "en": "Tap \"Speaker\" to hear without holding the phone."
+      },
+      "image": "images/l1-answer-end-call/step5.svg",
+      "mark": {
+        "x": 30.0,
+        "y": 52.8,
+        "r": 22,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "അവസാനിപ്പിക്കാൻ ചുവന്ന \"End call\" ബട്ടണിൽ അമർത്തുക.",
+        "en": "To finish, tap the red \"End call\" button."
+      },
+      "image": "images/l1-answer-end-call/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 77.8,
+        "r": 22,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വിളിക്കുന്നത് ആരെന്ന് അറിയില്ലെങ്കിൽ ചുവന്ന \"Decline\" ബട്ടൺ അമർത്തുക.",
+        "en": "If you do not know the caller, press the red \"Decline\" button."
+      },
+      "image": "images/l1-answer-end-call/step7.svg",
+      "mark": {
+        "x": 25.0,
+        "y": 77.8,
+        "r": 22,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "അറിയാത്ത വിളികൾ തട്ടിപ്പാകാം. നിങ്ങൾക്ക് നിരസിക്കാം.",
+        "en": "Unknown callers can be scammers. You may decline."
+      }
+    }
+  ]
+}
