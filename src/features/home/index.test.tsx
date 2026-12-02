@@ -1,7 +1,8 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { cleanup, render, screen } from '@testing-library/react';
+import { cleanup, render, screen, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { lessons } from '../../lib/content';
+import { dailySymbol } from '../../lib/daily';
 import { nextLesson } from '../../lib/unlock';
 import { useStore } from '../../store';
 import Home from './index';
@@ -30,6 +31,17 @@ describe('continue', () => {
     lessons.forEach((l) => useStore.getState().completeLesson(l.id, 3));
     renderHome();
     expect(screen.getByTestId('continue')).toHaveAttribute('href', '/practice');
+  });
+});
+
+describe('daily symbol', () => {
+  it('shows today’s symbol with a link to its page', () => {
+    const sym = dailySymbol(new Date());
+    renderHome();
+    const card = screen.getByTestId('daily-symbol');
+    expect(card).toHaveTextContent(sym.name.en);
+    expect(card).toHaveTextContent(sym.meaning.en);
+    expect(within(card).getByRole('link')).toHaveAttribute('href', `/symbols/${sym.id}`);
   });
 });
 

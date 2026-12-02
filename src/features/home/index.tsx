@@ -3,6 +3,7 @@ import Icon from '../../components/Icon';
 import LangText from '../../components/LangText';
 import Screen from '../../components/Screen';
 import { lessonById, lessons } from '../../lib/content';
+import { dailySymbol } from '../../lib/daily';
 import { dueReviews } from '../../lib/review';
 import { nextLesson } from '../../lib/unlock';
 import { useProgress } from '../../store';
@@ -24,6 +25,7 @@ export default function Home() {
   const review = dueReviews(progress.lessons, Date.now())
     .map((id) => lessonById(id))
     .find((l) => l !== undefined);
+  const sym = dailySymbol(new Date());
 
   return (
     <Screen>
@@ -60,6 +62,15 @@ export default function Home() {
           </Link>
         ))}
       </div>
+      <section className="home-card" data-testid="daily-symbol">
+        <Icon name={sym.icon} size={48} />
+        <LangText as="h2" k="home.daily" />
+        <LangText as="p" className="home-card-name" text={sym.name} />
+        <LangText as="p" text={sym.meaning} />
+        <Link to={`/symbols/${sym.id}`} className="big secondary">
+          <LangText k="home.daily.more" />
+        </Link>
+      </section>
     </Screen>
   );
 }
