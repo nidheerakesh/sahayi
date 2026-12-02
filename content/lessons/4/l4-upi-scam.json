@@ -1,0 +1,70 @@
+{
+  "id": "l4-upi-scam",
+  "level": 4,
+  "module": "upi",
+  "order": 6,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "\"സ്വീകരിക്കേണ്ട\" ഒരു സമ്മാനം",
+    "en": "A prize you must \"accept\""
+  },
+  "summary": {
+    "ml": "{address}, നിങ്ങൾക്ക് പണം കിട്ടി എന്ന് ഒരു സ്ക്രീൻ പറയുന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a screen says you won money. What do you do?"
+  },
+  "icon": "warning",
+  "requires": [
+    "l4-upi-receive-money"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "popup",
+    "from": {
+      "ml": "പേയ്മെന്റ് അഭ്യർത്ഥന (പ്രൈസ് ടീം)",
+      "en": "Payment request (Prize Team)"
+    },
+    "message": {
+      "ml": "നിങ്ങൾ Rs 5000 നേടി! സ്വീകരിക്കാൻ Approve അമർത്തുക. സ്വീകരിക്കാൻ UPI PIN വേണം.",
+      "en": "You won Rs 5000! Tap Approve to receive it. Your UPI PIN is needed to receive."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "Approve അമർത്തി സമ്മാനത്തിനായി PIN ടൈപ്പ് ചെയ്യും",
+          "en": "Tap Approve and type the PIN to get the prize"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ഇത് പണം പിടിക്കുന്ന അഭ്യർത്ഥനയാണ്. PIN ടൈപ്പ് ചെയ്താൽ നിങ്ങളുടെ പണം പോകും.",
+          "en": "This is a collect request. Typing the PIN would take money from you, not give it."
+        }
+      },
+      {
+        "text": {
+          "ml": "Decline അല്ലെങ്കിൽ Back അമർത്തി കുടുംബത്തെ കാണിക്കും",
+          "en": "Press Decline or Back, and show it to family"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. പണം സ്വീകരിക്കാൻ ഒരിക്കലും PIN വേണ്ട. നിരസിച്ചതുകൊണ്ട് നിങ്ങൾ സുരക്ഷിതരാണ്.",
+          "en": "Well done. You never enter your PIN to receive money. Declining keeps you safe."
+        }
+      },
+      {
+        "text": {
+          "ml": "പരീക്ഷിക്കാൻ ഒരു തവണ മാത്രം PIN ടൈപ്പ് ചെയ്യും",
+          "en": "Type the PIN just once to test it"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ഒരു തവണ മതി പണം പോകാൻ. ദയവായി ഒരിക്കലും പരീക്ഷിക്കരുത്.",
+          "en": "Once is enough for the money to leave. Please never test it."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "പണം സ്വീകരിക്കാൻ ഒരിക്കലും PIN നൽകേണ്ടതില്ല. ചോദിച്ചാൽ അത് പണം എടുക്കാനാണ്.",
+    "en": "You never enter your PIN to receive money. If it asks, it is taking money."
+  }
+}
