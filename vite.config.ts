@@ -7,8 +7,8 @@ const base = process.env.VITE_BASE || '/';
 export default defineConfig({
   base,
   define: {
-    'import.meta.env.VITE_VERSION': JSON.stringify(process.env.npm_package_version || 'dev'),
-    'import.meta.env.VITE_BUILD_DATE': JSON.stringify(new Date().toISOString().slice(0, 10)),
+    'import.meta.env.VITE_VERSION': JSON.stringify(process.env.VITE_VERSION || process.env.npm_package_version || 'dev'),
+    'import.meta.env.VITE_BUILD_DATE': JSON.stringify(process.env.VITE_BUILD_DATE || new Date().toISOString().slice(0, 10)),
   },
   plugins: [
     react(),
