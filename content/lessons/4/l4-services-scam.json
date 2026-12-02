@@ -1,0 +1,70 @@
+{
+  "id": "l4-services-scam",
+  "level": 4,
+  "module": "services",
+  "order": 18,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "സൗജന്യ സർക്കാർ പദ്ധതി",
+    "en": "A free government scheme"
+  },
+  "summary": {
+    "ml": "{address}, ചെറിയ ഫീസിന് സൗജന്യ പണം എന്ന് ഒരു സന്ദേശം. എന്ത് ചെയ്യും?",
+    "en": "{address}, a message offers free money for a small fee. What do you do?"
+  },
+  "icon": "warning",
+  "requires": [
+    "l4-online-forms"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "sms",
+    "from": {
+      "ml": "GOVT-SCHEME (അറിയാത്ത അയച്ചയാൾ)",
+      "en": "GOVT-SCHEME (unknown sender)"
+    },
+    "message": {
+      "ml": "നിങ്ങളെ Rs 50000 വീട് സഹായത്തിന് തിരഞ്ഞെടുത്തു. ഇന്ന് തന്നെ ഈ ലിങ്കിൽ Rs 999 ഫീസ് അടയ്ക്കുക.",
+      "en": "You are chosen for Rs 50000 housing help. Pay Rs 999 fee at this link today to claim."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "ഓഫർ തീരും മുമ്പ് ഇപ്പോൾ Rs 999 അടയ്ക്കും",
+          "en": "Pay Rs 999 now before the offer ends"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "യഥാർത്ഥ പദ്ധതികൾ സന്ദേശത്തിൽ ഫീസ് ചോദിക്കില്ല. പണം നഷ്ടപ്പെടും.",
+          "en": "Real schemes do not ask a fee in a message. The money will be lost."
+        }
+      },
+      {
+        "text": {
+          "ml": "ലിങ്കിൽ തൊടില്ല. കുടുംബത്തെ കാണിച്ച് ചോദിക്കും",
+          "en": "Do not tap the link. Show it to family and ask"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. പഞ്ചായത്തിലോ ഔദ്യോഗിക ഓഫീസിലോ കുടുംബത്തിന് യഥാർത്ഥ പദ്ധതി ഉറപ്പാക്കാം.",
+          "en": "Well done. Family can check the real scheme at the panchayat or the official office."
+        }
+      },
+      {
+        "text": {
+          "ml": "കൂട്ടുകാർക്കും അടയ്ക്കാൻ ഇത് അവർക്ക് ഫോർവേഡ് ചെയ്യും",
+          "en": "Forward it to my friends so they can pay too"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ഇത് കൂട്ടുകാരെയും അപകടത്തിലാക്കും. ദയവായി ഫോർവേഡ് ചെയ്യരുത്.",
+          "en": "That puts your friends at risk too. Please do not forward it."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "യഥാർത്ഥ പദ്ധതി സന്ദേശത്തിലെ ലിങ്ക് വഴി ഫീസ് ചോദിക്കില്ല. ആദ്യം കുടുംബത്തോട് ചോദിക്കുക.",
+    "en": "A real scheme never asks a fee through a message link. Ask family first."
+  }
+}
