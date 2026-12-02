@@ -1,0 +1,93 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "lesson.schema.json",
+  "title": "Lesson",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "level", "module", "order", "type", "title", "summary", "icon"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "level": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "module": { "type": "string", "minLength": 1 },
+    "order": { "type": "number" },
+    "type": { "enum": ["guide", "symbol-quiz", "challenge", "safety-scenario", "review"] },
+    "title": { "$ref": "#/definitions/T" },
+    "summary": { "$ref": "#/definitions/T" },
+    "icon": { "type": "string", "minLength": 1 },
+    "requires": { "type": "array", "items": { "type": "string" } },
+    "todoReview": { "type": "boolean" },
+    "steps": { "type": "array", "items": { "$ref": "#/definitions/Step" } },
+    "scenario": { "$ref": "#/definitions/Scenario" },
+    "quiz": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["symbols"],
+      "properties": { "symbols": { "type": "array", "items": { "type": "string" } } }
+    },
+    "rule": { "$ref": "#/definitions/T" }
+  },
+  "definitions": {
+    "T": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ml", "en"],
+      "properties": { "ml": { "type": "string" }, "en": { "type": "string" } }
+    },
+    "ShortT": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ml", "en"],
+      "properties": {
+        "ml": { "type": "string", "maxLength": 140 },
+        "en": { "type": "string", "maxLength": 140 }
+      }
+    },
+    "Step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text"],
+      "properties": {
+        "text": { "$ref": "#/definitions/ShortT" },
+        "image": { "type": "string" },
+        "mark": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["x", "y", "kind"],
+          "properties": {
+            "x": { "type": "number", "minimum": 0, "maximum": 100 },
+            "y": { "type": "number", "minimum": 0, "maximum": 100 },
+            "r": { "type": "number", "minimum": 0, "maximum": 100 },
+            "kind": { "enum": ["circle", "arrow"] }
+          }
+        },
+        "why": { "$ref": "#/definitions/T" },
+        "audio": { "type": "boolean" }
+      }
+    },
+    "Scenario": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "from", "message", "choices"],
+      "properties": {
+        "kind": { "enum": ["sms", "whatsapp", "call", "popup"] },
+        "from": { "$ref": "#/definitions/T" },
+        "message": { "$ref": "#/definitions/T" },
+        "choices": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["text", "correct", "feedback"],
+            "properties": {
+              "text": { "$ref": "#/definitions/T" },
+              "correct": { "type": "boolean" },
+              "feedback": { "$ref": "#/definitions/T" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

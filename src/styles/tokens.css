@@ -1,0 +1,62 @@
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/fonts/noto-sans-latin-400-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../assets/fonts/noto-sans-latin-700-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Noto Sans Malayalam';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../assets/fonts/noto-sans-malayalam-malayalam-400-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Noto Sans Malayalam';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../assets/fonts/noto-sans-malayalam-malayalam-700-normal.woff2') format('woff2');
+}
+
+:root {
+  --scale: 1;
+  --bg: #ffffff;
+  --fg: #111111;
+  --muted: #333333;
+  --primary: #0b4f9c;
+  --on-primary: #ffffff;
+  --ok: #0a5c2b;
+  --danger: #9b1111;
+  --focus: #ffbf00;
+  --line: #111111;
+  --radius: 16px;
+  --gap: 16px;
+  --target: 56px;
+  --fs-body: calc(20px * var(--scale));
+  --fs-h: calc(28px * var(--scale));
+  --font: 'Noto Sans', 'Noto Sans Malayalam', system-ui, sans-serif;
+}
+
+.contrast {
+  --bg: #000000;
+  --fg: #ffffff;
+  --muted: #ffffff;
+  --primary: #ffdd00;
+  --on-primary: #000000;
+  --ok: #7dff9a;
+  --danger: #ff9a9a;
+  --focus: #ffdd00;
+  --line: #ffffff;
+}

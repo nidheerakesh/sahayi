@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "symbol.schema.json",
+  "title": "Symbol",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "category", "icon", "name", "meaning", "where", "todo"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "category": {
+      "enum": ["status", "navigation", "buttons", "messaging", "payments", "warnings"]
+    },
+    "icon": { "type": "string", "minLength": 1 },
+    "name": { "$ref": "#/definitions/T" },
+    "meaning": { "$ref": "#/definitions/T" },
+    "where": { "$ref": "#/definitions/T" },
+    "todo": { "$ref": "#/definitions/T" },
+    "danger": { "$ref": "#/definitions/T" },
+    "screenshot": { "type": "string" },
+    "todoReview": { "type": "boolean" }
+  },
+  "definitions": {
+    "T": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ml", "en"],
+      "properties": { "ml": { "type": "string" }, "en": { "type": "string" } }
+    }
+  }
+}
