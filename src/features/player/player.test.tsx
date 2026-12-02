@@ -47,6 +47,8 @@ const { fx } = vi.hoisted(() => {
 
 vi.mock('../../lib/content', () => ({
   lessonById: (id: string) => fx[id] as Lesson | undefined,
+  symbolById: () => undefined,
+  symbols: [],
 }));
 
 const speak = vi.fn();

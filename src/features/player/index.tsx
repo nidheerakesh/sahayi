@@ -5,11 +5,12 @@ import Dots from '../../components/Dots';
 import Icon from '../../components/Icon';
 import LangText from '../../components/LangText';
 import Screen from '../../components/Screen';
-import { lessonById } from '../../lib/content';
+import { lessonById, symbolById, symbols } from '../../lib/content';
 import { tr, useT } from '../../lib/i18n';
 import { useSettings, useStore } from '../../store';
-import type { Lesson, LessonType, Mark, Step } from '../../types/content';
+import type { Lesson, LessonType, Mark, Step, SymbolEntry } from '../../types/content';
 import { speak, stop } from './listen';
+import SymbolQuiz from './types/SymbolQuiz';
 import { Btn, HomeLink, clamp } from './types/shared';
 import './player.css';
 
@@ -161,6 +162,10 @@ export default function Player() {
   const { id = '' } = useParams();
   const lesson = lessonById(id);
   if (!lesson) return <Missing />;
+  if (lesson.type === 'symbol-quiz') {
+    const items = (lesson.quiz?.symbols ?? []).map((x) => symbolById(x)).filter((x): x is SymbolEntry => !!x);
+    return items.length ? <SymbolQuiz key={lesson.id} lesson={lesson} items={items} pool={symbols} /> : <ComingSoon />;
+  }
   const steps = lesson.steps ?? [];
   if (!supported.includes(lesson.type) || steps.length === 0) return <ComingSoon />;
   return <Guide key={lesson.id} lesson={lesson} steps={steps} />;
