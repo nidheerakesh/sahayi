@@ -1,0 +1,100 @@
+{
+  "id": "l3-youtube-captions-quality",
+  "level": 3,
+  "module": "youtube",
+  "order": 11,
+  "type": "guide",
+  "title": {
+    "ml": "സബ്ടൈറ്റിലും ചിത്ര നിലവാരവും",
+    "en": "Subtitles and picture quality"
+  },
+  "summary": {
+    "ml": "{address}, വീഡിയോയിൽ വാക്കുകൾ കാണിക്കാം, മൊബൈൽ ഡാറ്റ ലാഭിക്കാം.",
+    "en": "{address}, show words on the video and save mobile data."
+  },
+  "icon": "closed_caption",
+  "requires": [
+    "l3-youtube-playlist"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, വീഡിയോ ആപ്പിൽ ഏതെങ്കിലും ഒരു വീഡിയോ പ്ലേ ചെയ്യുക.",
+        "en": "{address}, play any video in the video app."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "വീഡിയോയിൽ ഒരു തവണ അമർത്തുക. മുകളിൽ ചെറിയ ബട്ടണുകൾ വരും.",
+        "en": "Tap the video once. Small buttons appear on top."
+      },
+      "image": "images/l3-youtube-captions-quality/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 10.7,
+        "r": 40,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലെ \"CC\" ബട്ടൺ അമർത്തുക. താഴെ എഴുതിയ വാക്കുകൾ കാണാം.",
+        "en": "Tap the \"CC\" button at the top. Written words show at the bottom."
+      },
+      "image": "images/l3-youtube-captions-quality/step4.svg",
+      "mark": {
+        "x": 54.5,
+        "y": 10.7,
+        "r": 10,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "ശബ്ദം കുറവായാലും ഭാഷ പുതിയതായാലും വാക്കുകൾ സഹായിക്കും.",
+        "en": "The words help when the sound is low or the language is new."
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിൽ വലതുവശത്തെ മൂന്ന് പുള്ളികളിൽ അമർത്തുക. സെറ്റിങ്സ് ലിസ്റ്റ് തുറക്കും.",
+        "en": "Tap the three dots at the top right. A settings list opens."
+      },
+      "image": "images/l3-youtube-captions-quality/step5.svg",
+      "mark": {
+        "x": 65.0,
+        "y": 12.0,
+        "r": 10,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Quality\" അമർത്തുക. 360p, 720p പോലുള്ള നമ്പറുകളുടെ ലിസ്റ്റ് തുറക്കും.",
+        "en": "Tap \"Quality\". A list of numbers like 360p and 720p opens."
+      },
+      "image": "images/l3-youtube-captions-quality/step6.svg",
+      "mark": {
+        "x": 40.0,
+        "y": 49.0,
+        "r": 24,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മൊബൈൽ ഡാറ്റ തീരാറായാൽ \"Data saver\" തിരഞ്ഞെടുക്കുക.",
+        "en": "Choose \"Data saver\" if your mobile data is running low."
+      },
+      "why": {
+        "ml": "നിലവാരം കുറഞ്ഞാൽ ഡാറ്റ കുറച്ചേ പോകൂ, കൂടുതൽ ദിവസം നിൽക്കും.",
+        "en": "Lower quality uses less data, so it lasts longer."
+      }
+    }
+  ]
+}
