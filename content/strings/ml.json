@@ -90,5 +90,18 @@
   "symbols.find.ask": "ഈ മൂന്നെണ്ണം നിങ്ങളുടെ ഫോണിൽ നോക്കുക.",
   "symbols.find.link": "ഫോണിൽ കണ്ടുപിടിക്കുക",
   "symbols.find.done_btn": "കഴിഞ്ഞു",
-  "symbols.find.done": "നന്നായി. ഇവ നിങ്ങളുടെ ഫോണിൽ കണ്ടുപിടിച്ചു."
+  "symbols.find.done": "നന്നായി. ഇവ നിങ്ങളുടെ ഫോണിൽ കണ്ടുപിടിച്ചു.",
+  "home.continue": "തുടരുക",
+  "home.practice": "പരിശീലിക്കുക",
+  "home.refresh": "പുതുക്കുക:",
+  "home.tile.learn": "പഠിക്കാം",
+  "home.tile.symbols": "ചിഹ്നങ്ങൾ",
+  "home.tile.practice": "പരിശീലനം",
+  "home.tile.cheatsheet": "എന്റെ ചുരുക്കക്കുറിപ്പ്",
+  "home.tile.safety": "സുരക്ഷിതരായിരിക്കുക",
+  "home.tile.help": "സഹായം ചോദിക്കുക",
+  "home.tile.settings": "ക്രമീകരണങ്ങൾ",
+  "home.daily": "ഇന്നത്തെ ചിഹ്നം",
+  "home.daily.more": "ഈ ചിഹ്നം കാണുക",
+  "home.reassure": "ഇവിടെ ഒന്നും കേടാകില്ല."
 }

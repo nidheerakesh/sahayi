@@ -90,5 +90,18 @@
   "symbols.find.ask": "Look for these three on your own phone.",
   "symbols.find.link": "Find it on your phone",
   "symbols.find.done_btn": "Done",
-  "symbols.find.done": "Well done. You found them on your phone."
+  "symbols.find.done": "Well done. You found them on your phone.",
+  "home.continue": "Continue",
+  "home.practice": "Practice",
+  "home.refresh": "Refresh:",
+  "home.tile.learn": "Learn",
+  "home.tile.symbols": "Symbols",
+  "home.tile.practice": "Practice",
+  "home.tile.cheatsheet": "My Cheat Sheet",
+  "home.tile.safety": "Stay Safe",
+  "home.tile.help": "Ask for Help",
+  "home.tile.settings": "Settings",
+  "home.daily": "Symbol of the day",
+  "home.daily.more": "See this symbol",
+  "home.reassure": "You can't break anything here."
 }
