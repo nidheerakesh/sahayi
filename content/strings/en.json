@@ -20,5 +20,21 @@
   "route.settings": "Settings",
   "route.certificate": "Certificate",
   "route.family": "Family",
-  "route.author": "Author"
+  "route.author": "Author",
+  "settings.language": "Language",
+  "settings.lang.ml": "Malayalam",
+  "settings.lang.en": "English",
+  "settings.lang.both": "Both",
+  "settings.scale": "Text size",
+  "settings.scale.preview": "This is how the text will look.",
+  "settings.contrast": "High contrast",
+  "settings.contrast.on": "On",
+  "settings.contrast.off": "Off",
+  "settings.name": "Your name",
+  "settings.address": "How the app addresses you",
+  "settings.address.hint": "Leave empty to use Appooppa.",
+  "settings.family": "Family WhatsApp number",
+  "settings.family.hint": "Digits only, with country code, e.g. 91XXXXXXXXXX",
+  "settings.saved": "Saved only on this phone.",
+  "settings.version": "Version {v}"
 }
