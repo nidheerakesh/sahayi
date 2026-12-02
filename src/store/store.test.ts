@@ -31,9 +31,9 @@ describe('store', () => {
     useStore.setState({ settings: defaultSettings, progress: defaultProgress });
   });
 
-  it('uses key sahayi and version 1', () => {
+  it('uses key sahayi and version 2', () => {
     expect(storeKey).toBe('sahayi');
-    expect(storeVersion).toBe(1);
+    expect(storeVersion).toBe(2);
   });
 
   it('updates settings', () => {
