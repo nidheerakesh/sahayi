@@ -11,7 +11,7 @@ import './home.css';
 
 const tiles = [
   { name: 'learn', to: '/learn', icon: 'school' },
-  { name: 'symbols', to: '/symbols', icon: 'pictograms' },
+  { name: 'symbols', to: '/symbols', icon: 'emoji_symbols' },
   { name: 'practice', to: '/practice', icon: 'touch_app' },
   { name: 'cheatsheet', to: '/cheatsheet', icon: 'sticky_note_2' },
   { name: 'safety', to: '/safety', icon: 'shield' },
