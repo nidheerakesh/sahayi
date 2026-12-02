@@ -1,0 +1,70 @@
+{
+  "id": "l5-scam-otp-call",
+  "level": 5,
+  "module": "scam-lab",
+  "order": 104,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "OTP ചോദിച്ച് ഒരു കാൾ",
+    "en": "A call asking for an OTP"
+  },
+  "summary": {
+    "ml": "{address}, ബാങ്കിൽ നിന്നെന്ന് പറഞ്ഞ് ഒരാൾ OTP ചോദിക്കുന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a caller from a bank asks for an OTP. What do you do?"
+  },
+  "icon": "dialpad",
+  "requires": [
+    "l5-scam-collect-request"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "call",
+    "from": {
+      "ml": "HDFC Bank Support (+91 90000 00000)",
+      "en": "HDFC Bank Support (+91 90000 00000)"
+    },
+    "message": {
+      "ml": "{address}, നിങ്ങളുടെ അക്കൗണ്ടിൽ സംശയാസ്പദമായ ഇടപാട് കണ്ടു. ഇപ്പോൾ വന്ന 6 അക്ക OTP പറഞ്ഞാൽ ഞങ്ങൾ അത് തടയാം.",
+      "en": "{address}, we saw a suspicious payment in your account. Tell us the 6 digit OTP you just got and we can stop it."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "ഇടപാട് തടയാൻ OTP പറഞ്ഞുകൊടുക്കും",
+          "en": "Read out the OTP to stop the payment"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "പണം രക്ഷിക്കാൻ തോന്നിയത് സ്വാഭാവികമാണ്. പക്ഷേ OTP പറഞ്ഞാൽ അവർ തന്നെ പണം എടുക്കും.",
+          "en": "Wanting to save your money is natural. But if you tell the OTP, they take the money themselves."
+        }
+      },
+      {
+        "text": {
+          "ml": "OTP പറയില്ല. കാൾ നിർത്തി ബാങ്കിന്റെ ഔദ്യോഗിക നമ്പറിൽ വിളിക്കും",
+          "en": "Do not tell it. Hang up and call the bank's official number"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. ബാങ്കുകൾ ഒരിക്കലും OTP ചോദിക്കില്ല. ഉറപ്പിക്കാൻ ഔദ്യോഗിക നമ്പറിൽ വിളിക്കുക.",
+          "en": "Well done. Banks never ask for an OTP. Call the official number to be sure."
+        }
+      },
+      {
+        "text": {
+          "ml": "പകുതി അക്കങ്ങൾ മാത്രം പറയും",
+          "en": "Tell only half of the digits"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ശ്രദ്ധിച്ചത് നല്ലതാണ്. പക്ഷേ പകുതി അക്കവും തട്ടിപ്പുകാർക്ക് സഹായമാകും. ഒരു അക്കവും പറയരുത്.",
+          "en": "Being careful is good. But even half the digits help a scammer. Do not tell a single digit."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "OTP ആരോടും പറയരുത്. ബാങ്കുകൾ ഒരിക്കലും ചോദിക്കില്ല.",
+    "en": "Never share an OTP with anyone. Banks never ask."
+  }
+}
