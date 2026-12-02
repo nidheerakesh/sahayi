@@ -1,0 +1,109 @@
+{
+  "id": "l1-swipe",
+  "level": 1,
+  "module": "basics",
+  "order": 4,
+  "type": "guide",
+  "title": {
+    "ml": "വിരൽ നീക്കുക (സ്വൈപ്പ്)",
+    "en": "Slide your finger (swipe)"
+  },
+  "summary": {
+    "ml": "{address}, സ്ക്രീൻ മുകളിലേക്കും വശങ്ങളിലേക്കും നീക്കാൻ പഠിക്കാം.",
+    "en": "{address}, let us learn to move the screen up, down and sideways."
+  },
+  "icon": "swipe",
+  "requires": [
+    "l1-long-press"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! സ്വൈപ്പ് പഠിക്കാം. സാവധാനം പതുക്കെ ചെയ്താൽ മതി.",
+        "en": "Hello {address}! Let us learn to swipe. Slow and gentle is best."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Settings\" ആപ്പ് തുറക്കുക. ഒരു നീണ്ട പട്ടിക കാണാം.",
+        "en": "Open the \"Settings\" app. You will see a long list."
+      },
+      "image": "images/l1-swipe/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 43.3,
+        "kind": "circle",
+        "r": 9.0
+      }
+    },
+    {
+      "text": {
+        "ml": "വിരൽ പതുക്കെ മുകളിലേക്ക് നീക്കുക. പട്ടിക മുകളിലേക്ക് നീങ്ങും.",
+        "en": "Slide your finger upward slowly. The list moves up."
+      },
+      "image": "images/l1-swipe/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 23.3,
+        "kind": "arrow"
+      },
+      "why": {
+        "ml": "മുകളിലേക്ക് നീക്കിയാൽ താഴെയുള്ളത് കാണാം, പേജ് മറിക്കുന്നപോലെ.",
+        "en": "Swiping up shows more below, like turning a page."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഇനി വിരൽ പതുക്കെ താഴേക്ക് നീക്കുക. പട്ടിക തിരിച്ച് താഴേക്ക് വരും.",
+        "en": "Now slide your finger downward slowly. The list moves back down."
+      },
+      "image": "images/l1-swipe/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 73.3,
+        "kind": "arrow"
+      }
+    },
+    {
+      "text": {
+        "ml": "Home അമർത്തുക. എന്നിട്ട് സ്ക്രീനിൽ വിരൽ വലത്തുനിന്ന് ഇടത്തേക്ക് നീക്കുക.",
+        "en": "Press Home. Then slide a finger from right to left on the screen."
+      },
+      "image": "images/l1-swipe/step6.svg",
+      "mark": {
+        "x": 35.0,
+        "y": 50.0,
+        "kind": "arrow"
+      },
+      "why": {
+        "ml": "ചില ഫോണുകളിൽ ഒരു പേജ് മാത്രമേ ഉണ്ടാകൂ. അപ്പോൾ ഒന്നും നീങ്ങില്ല, സാരമില്ല.",
+        "en": "Some phones have only one page of icons. Then nothing moves, and that is fine."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഇടത്തുനിന്ന് വലത്തേക്ക് നീക്കുക. ആദ്യ പേജിലേക്ക് തിരിച്ചെത്തും.",
+        "en": "Slide from left to right. You return to the first page."
+      },
+      "image": "images/l1-swipe/step7.svg",
+      "mark": {
+        "x": 65.0,
+        "y": 50.0,
+        "kind": "arrow"
+      }
+    },
+    {
+      "text": {
+        "ml": "വളരെ നല്ലത്, {address}. സ്വൈപ്പ് പുസ്തകത്തിന്റെ താൾ മറിക്കുന്നതുപോലെയാണ്.",
+        "en": "Well done, {address}. Swiping is like turning pages of a book."
+      }
+    }
+  ]
+}

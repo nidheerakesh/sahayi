@@ -1,0 +1,126 @@
+{
+  "id": "l1-volume-silent",
+  "level": 1,
+  "module": "sound",
+  "order": 1,
+  "type": "guide",
+  "title": {
+    "ml": "ശബ്ദം കൂട്ടുക, കുറയ്ക്കുക, നിശബ്ദമാക്കുക",
+    "en": "Volume up, down and silent"
+  },
+  "summary": {
+    "ml": "{address}, ഫോണിന്റെ ശബ്ദം നിയന്ത്രിക്കാൻ പഠിക്കാം.",
+    "en": "{address}, let us learn to control the sound of your phone."
+  },
+  "icon": "volume_up",
+  "requires": [
+    "l1-notifications"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ഇവിടെ ഒന്നും കേടാകില്ല. ശബ്ദം നിയന്ത്രിക്കാൻ പഠിക്കാം.",
+        "en": "Hello {address}! Nothing can break here. Let us control the sound."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "വലതു വശത്ത് ഓൺ ബട്ടണിന് മുകളിലുള്ള രണ്ടു വോളിയം ബട്ടണുകൾ കണ്ടെത്തുക.",
+        "en": "Find the two volume buttons on the right edge, above the power button."
+      },
+      "image": "images/l1-volume-silent/step3.svg",
+      "mark": {
+        "x": 76.0,
+        "y": 35.0,
+        "kind": "circle",
+        "r": 9.0
+      },
+      "why": {
+        "ml": "ചില ഫോണുകൾ അല്പം വ്യത്യസ്തമായിരിക്കും. ബട്ടണുകൾ ഇടതു വശത്തും ആകാം.",
+        "en": "Some phones look slightly different. The buttons may be on the left."
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലത്തെ വോളിയം ബട്ടൺ ഒരു തവണ അമർത്തുക. സ്ക്രീനിൽ ഒരു വോളിയം ബാർ വരും.",
+        "en": "Press the top volume button once. A volume bar appears on the screen."
+      },
+      "image": "images/l1-volume-silent/step4.svg",
+      "mark": {
+        "x": 76.0,
+        "y": 30.3,
+        "kind": "circle",
+        "r": 4.0
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴത്തെ ബട്ടൺ ഒരു തവണ അമർത്തുക. ബാർ ചെറുതാകും, ശബ്ദം കുറയും.",
+        "en": "Press the lower button once. The bar gets shorter and sound is softer."
+      },
+      "image": "images/l1-volume-silent/step5.svg",
+      "mark": {
+        "x": 76.0,
+        "y": 39.7,
+        "kind": "circle",
+        "r": 4.0
+      }
+    },
+    {
+      "text": {
+        "ml": "ബാർ നോക്കുക. ബാർ നീളം കൂടിയാൽ ശബ്ദം കൂടും.",
+        "en": "Look at the bar. A longer bar means louder sound."
+      },
+      "image": "images/l1-volume-silent/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 44.7,
+        "kind": "circle",
+        "r": 13.0
+      }
+    },
+    {
+      "text": {
+        "ml": "ബാർ ശൂന്യമാകുന്നതുവരെ താഴത്തെ ബട്ടൺ അമർത്തുക. ഫോൺ നിശബ്ദമാകും.",
+        "en": "Press the lower button until the bar is empty. The phone is silent."
+      },
+      "image": "images/l1-volume-silent/step7.svg",
+      "mark": {
+        "x": 76.0,
+        "y": 39.7,
+        "kind": "circle",
+        "r": 4.0
+      },
+      "why": {
+        "ml": "നിശബ്ദമാകുമ്പോൾ ഫോൺ ബെല്ലടിക്കില്ല. കോൾ സ്ക്രീനിൽ കാണാം.",
+        "en": "In silent mode the phone will not ring. You can still see calls on screen."
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലത്തെ ബട്ടൺ കുറച്ചു തവണ അമർത്തുക. ബാർ വളരും, ശബ്ദം തിരിച്ചുവരും.",
+        "en": "Press the top button a few times. The bar grows and sound returns."
+      },
+      "image": "images/l1-volume-silent/step8.svg",
+      "mark": {
+        "x": 76.0,
+        "y": 30.3,
+        "kind": "circle",
+        "r": 4.0
+      }
+    },
+    {
+      "text": {
+        "ml": "വളരെ നല്ലത്, {address}. ഇനി ഇഷ്ടമുള്ളപ്പോൾ ശബ്ദം മാറ്റാം.",
+        "en": "Well done, {address}. You can now change the sound whenever you like."
+      }
+    }
+  ]
+}

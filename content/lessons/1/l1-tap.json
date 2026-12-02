@@ -1,0 +1,105 @@
+{
+  "id": "l1-tap",
+  "level": 1,
+  "module": "basics",
+  "order": 2,
+  "type": "guide",
+  "title": {
+    "ml": "സ്ക്രീനിൽ തൊടുക (ടാപ്പ്)",
+    "en": "Tap the screen"
+  },
+  "summary": {
+    "ml": "{address}, സ്ക്രീനിൽ പതുക്കെ തൊടുന്നത് പഠിക്കാം.",
+    "en": "{address}, let us learn to touch the screen gently."
+  },
+  "icon": "touch_app",
+  "requires": [
+    "l1-phone-buttons"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! സ്ക്രീനിൽ തൊടാൻ പഠിക്കാം. ഇത് സുരക്ഷിതമാണ്.",
+        "en": "Hello {address}! Let us learn to tap the screen. It is gentle and safe."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഹോം സ്ക്രീൻ നോക്കുക. ചെറിയ ചിത്രങ്ങളെ ഐക്കണുകൾ എന്ന് പറയും.",
+        "en": "Look at the Home screen. The small pictures are called icons."
+      },
+      "image": "images/l1-tap/step3.svg",
+      "mark": {
+        "x": 37.5,
+        "y": 17.0,
+        "kind": "circle",
+        "r": 8.0
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു ഐക്കണിൽ വിരൽത്തുമ്പ് കൊണ്ട് പതുക്കെ തൊടുക.",
+        "en": "Touch one icon lightly with your fingertip."
+      },
+      "image": "images/l1-tap/step4.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 29.0,
+        "kind": "circle",
+        "r": 8.0
+      },
+      "why": {
+        "ml": "ടാപ്പ് എന്നാൽ കോളിംഗ് ബെല്ലിൽ അമർത്തുന്നപോലെ ചെറുതായി തൊടുന്നതാണ്.",
+        "en": "A tap is a short, light touch, like pressing a doorbell."
+      }
+    },
+    {
+      "text": {
+        "ml": "വിരൽ എടുക്കുക. ആപ്പ് തുറന്ന് സ്ക്രീൻ നിറയും.",
+        "en": "Lift your finger. The app opens and fills the screen."
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴെയുള്ള Back ബട്ടൺ അമർത്തുക. ഐക്കണുകളിലേക്ക് തിരിച്ചെത്തും.",
+        "en": "Press the Back button at the bottom. You return to the icons."
+      },
+      "image": "images/l1-tap/step6.svg",
+      "mark": {
+        "x": 38.5,
+        "y": 86.0,
+        "kind": "circle",
+        "r": 7.0
+      }
+    },
+    {
+      "text": {
+        "ml": "അതേ ഐക്കണിൽ ഒരിക്കൽക്കൂടി പതുക്കെ തൊടുക. വീണ്ടും തുറക്കും.",
+        "en": "Tap the same icon again with a light touch. It opens again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒന്നും സംഭവിച്ചില്ലെങ്കിൽ അല്പം കാത്തിരുന്ന് വീണ്ടും തൊടുക. ശക്തിയായി അമർത്തേണ്ട.",
+        "en": "If nothing happens, wait a moment and tap again. Do not press hard."
+      },
+      "why": {
+        "ml": "ശക്തിയായി അമർത്തിയാൽ കാര്യമില്ല. പതുക്കെ തൊട്ടാൽ മതി.",
+        "en": "Pressing hard does not help. A light touch is enough."
+      }
+    },
+    {
+      "text": {
+        "ml": "വളരെ നല്ലത്, {address}. ഏറ്റവും കൂടുതൽ ഉപയോഗിക്കുന്നത് ടാപ്പ് ആണ്.",
+        "en": "Well done, {address}. Tapping is the move you will use most."
+      }
+    }
+  ]
+}
