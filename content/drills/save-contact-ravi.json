@@ -1,0 +1,28 @@
+{
+  "id": "save-contact-ravi",
+  "title": { "ml": "Ravi യെ സേവ് ചെയ്യുക", "en": "Save Ravi as a contact" },
+  "app": "home",
+  "steps": [
+    {
+      "target": "app-contacts",
+      "hint": { "ml": "\"Contacts\" അമർത്തുക.", "en": "Tap \"Contacts\"." }
+    },
+    {
+      "target": "contact-add",
+      "hint": { "ml": "\"Add contact\" അമർത്തുക.", "en": "Tap \"Add contact\"." }
+    },
+    {
+      "target": "preset-name-ravi",
+      "hint": { "ml": "\"Ravi\" എന്ന പേര് അമർത്തുക.", "en": "Tap the name \"Ravi\"." }
+    },
+    {
+      "target": "preset-number-2",
+      "hint": { "ml": "നമ്പർ 99470 00011 അമർത്തുക.", "en": "Tap the number 99470 00011." }
+    },
+    {
+      "target": "contact-save",
+      "hint": { "ml": "\"Save\" അമർത്തുക. കോൺടാക്റ്റ് സേവ് ആകും.", "en": "Tap \"Save\". The contact is saved." }
+    }
+  ],
+  "todoReview": true
+}
