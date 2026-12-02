@@ -1,0 +1,113 @@
+{
+  "id": "l5-uninstall-app",
+  "level": 5,
+  "module": "apps",
+  "order": 9,
+  "type": "guide",
+  "title": {
+    "ml": "ഉപയോഗിക്കാത്ത ആപ്പ് നീക്കം ചെയ്യുക",
+    "en": "Remove an app you do not use"
+  },
+  "summary": {
+    "ml": "{address}, ആവശ്യമില്ലാത്ത ആപ്പുകൾ നീക്കം ചെയ്യാം.",
+    "en": "{address}, remove apps you no longer need."
+  },
+  "icon": "delete",
+  "requires": [
+    "l5-play-store-update"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ആപ്പ് നീക്കുന്നത് സുരക്ഷിതമാണ്. എപ്പോൾ വേണമെങ്കിലും വീണ്ടും ഇൻസ്റ്റാൾ ചെയ്യാം.",
+        "en": "Hello {address}! Removing an app is safe. You can install it again any time."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഹോം സ്ക്രീനിൽ ഉപയോഗിക്കാത്ത ആപ്പ് കണ്ടെത്തുക.",
+        "en": "Find the app you do not use on your Home screen."
+      },
+      "image": "images/l5-uninstall-app/step3.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 41.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "അതിന്റെ ഐക്കണിൽ ഒരു സെക്കൻഡ് അമർത്തിപ്പിടിക്കുക. ചെറിയ മെനു വരും.",
+        "en": "Touch and hold its icon for one second. A small menu pops up."
+      },
+      "image": "images/l5-uninstall-app/step4.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 41.0,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "പിടിച്ചാൽ മെനു വരും. ചെറുതായി തൊട്ടാൽ ആപ്പ് തുറക്കും.",
+        "en": "Holding opens the menu. A short tap would only open the app."
+      }
+    },
+    {
+      "text": {
+        "ml": "ചെറിയ മെനുവിൽ \"App info\" അമർത്തുക.",
+        "en": "Tap \"App info\" in the small menu."
+      },
+      "image": "images/l5-uninstall-app/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 34.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Uninstall\" അമർത്തുക. ഒരു ചോദ്യ ബോക്സ് വരും.",
+        "en": "Tap \"Uninstall\". A question box appears."
+      },
+      "image": "images/l5-uninstall-app/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 81.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "ബോക്സ് വായിക്കുക. ഉറപ്പാണെങ്കിൽ മാത്രം \"OK\" അമർത്തുക.",
+        "en": "Read the box. Tap \"OK\" only if you are sure."
+      },
+      "image": "images/l5-uninstall-app/step7.svg",
+      "mark": {
+        "x": 58.0,
+        "y": 53.3,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "\"Phone\", \"Messages\", \"Settings\" എന്നിവ നീക്കരുത്. സംശയമുണ്ടെങ്കിൽ വീട്ടിലുള്ളവരോട് ചോദിക്കുക.",
+        "en": "Do not remove \"Phone\", \"Messages\" or \"Settings\". Ask family if unsure."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഐക്കൺ ഹോം സ്ക്രീനിൽ നിന്ന് മായും. ഫോണിൽ കൂടുതൽ സ്ഥലം കിട്ടി.",
+        "en": "The icon disappears from the Home screen. The phone has more room now."
+      }
+    }
+  ]
+}
