@@ -20,5 +20,17 @@
   "route.settings": "ക്രമീകരണങ്ങൾ",
   "route.certificate": "സർട്ടിഫിക്കറ്റ്",
   "route.family": "കുടുംബം",
-  "route.author": "എഴുത്ത്"
+  "route.author": "എഴുത്ത്",
+  "player.notFound": "ഈ പാഠം കണ്ടെത്താനായില്ല. ഒന്നും കേടായിട്ടില്ല.",
+  "player.comingSoon": "ഈ തരം പാഠം ഉടൻ വരുന്നു.",
+  "player.prev": "മുമ്പത്തേത്",
+  "player.next": "അടുത്തത്",
+  "player.listen": "കേൾക്കുക",
+  "player.repeat": "ഈ ഘട്ടം വീണ്ടും",
+  "player.why": "എന്തുകൊണ്ട്?",
+  "player.done": "ഫോണിൽ ഞാൻ ഇത് ചെയ്തു",
+  "player.again": "ഒന്നുകൂടി കാണിക്കൂ",
+  "player.finishedTitle": "നന്നായി.",
+  "player.finishedText": "ഈ പാഠം പൂർത്തിയാക്കി. ഹോമിലേക്ക് പോകാം, അല്ലെങ്കിൽ വീണ്ടും കാണാം.",
+  "player.picture": "ഈ ഘട്ടത്തിന്റെ ചിത്രം"
 }
