@@ -20,5 +20,8 @@
   "route.settings": "ക്രമീകരണങ്ങൾ",
   "route.certificate": "സർട്ടിഫിക്കറ്റ്",
   "route.family": "കുടുംബം",
-  "route.author": "എഴുത്ത്"
+  "route.author": "എഴുത്ത്",
+  "audio.listen": "കേൾക്കുക",
+  "audio.noVoice": "ഈ ഫോണിൽ മലയാളം ശബ്ദം ഇല്ല. വാചകം ഇവിടെ കാണാം.",
+  "audio.unsupported": "ഈ ഫോണിൽ ഉറക്കെ വായിക്കാൻ കഴിയില്ല. വാചകം ഇവിടെ കാണാം."
 }
