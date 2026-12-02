@@ -77,5 +77,18 @@
   "symbols.missing": "ഈ ചിഹ്നം ചിത്രനിഘണ്ടുവിൽ ഇല്ല.",
   "audio.listen": "കേൾക്കുക",
   "audio.noVoice": "ഈ ഫോണിൽ മലയാളം ശബ്ദം ഇല്ല. വാചകം ഇവിടെ കാണാം.",
-  "audio.unsupported": "ഈ ഫോണിൽ ഉറക്കെ വായിക്കാൻ കഴിയില്ല. വാചകം ഇവിടെ കാണാം."
+  "audio.unsupported": "ഈ ഫോണിൽ ഉറക്കെ വായിക്കാൻ കഴിയില്ല. വാചകം ഇവിടെ കാണാം.",
+  "symbols.quiz.title": "എന്നെ പരീക്ഷിക്കുക",
+  "symbols.quiz.ask": "ഈ അടയാളത്തിന്റെ അർത്ഥം എന്താണ്?",
+  "symbols.quiz.correct": "ശരി",
+  "symbols.quiz.retry": "വീണ്ടും ശ്രമിക്കുക",
+  "symbols.quiz.next": "അടുത്തത്",
+  "symbols.quiz.count": "{n} / {total}",
+  "symbols.quiz.end": "ഇവിടെയുള്ള എല്ലാ അടയാളങ്ങളും കണ്ടു കഴിഞ്ഞു. ഇനിയും എപ്പോൾ വേണമെങ്കിലും തുടങ്ങാം.",
+  "symbols.quiz.again": "വീണ്ടും തുടങ്ങുക",
+  "symbols.find.title": "ഫോണിൽ കണ്ടുപിടിക്കുക",
+  "symbols.find.ask": "ഈ മൂന്നെണ്ണം നിങ്ങളുടെ ഫോണിൽ നോക്കുക.",
+  "symbols.find.link": "ഫോണിൽ കണ്ടുപിടിക്കുക",
+  "symbols.find.done_btn": "കഴിഞ്ഞു",
+  "symbols.find.done": "നന്നായി. ഇവ നിങ്ങളുടെ ഫോണിൽ കണ്ടുപിടിച്ചു."
 }
