@@ -1,0 +1,116 @@
+{
+  "id": "l2-whatsapp-video-call",
+  "level": 2,
+  "module": "whatsapp",
+  "order": 9,
+  "type": "guide",
+  "title": {
+    "ml": "വീഡിയോ കോൾ ചെയ്യുക",
+    "en": "Make a video call"
+  },
+  "summary": {
+    "ml": "{address}, ഫോണിലൂടെ കുടുംബത്തെ മുഖാമുഖം കാണാം.",
+    "en": "{address}, see your family face to face on the phone."
+  },
+  "icon": "videocam",
+  "requires": [
+    "l2-whatsapp-status"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, കാണേണ്ട ആളുടെ ചാറ്റ് തുറക്കുക.",
+        "en": "{address}, open the chat of the person you want to see."
+      },
+      "image": "images/l2-whatsapp-video-call/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 20.6,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ചാറ്റിന്റെ മുകളിൽ വലതുവശത്ത് വീഡിയോ ക്യാമറ ബട്ടൺ കണ്ടുപിടിക്കുക.",
+        "en": "Look at the top right of the chat. Find the video camera button."
+      },
+      "image": "images/l2-whatsapp-video-call/step3.svg",
+      "mark": {
+        "x": 74.0,
+        "y": 9.7,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "Wi-Fi അല്ലെങ്കിൽ മൊബൈൽ ഡാറ്റ ഓൺ ആണെന്ന് ഉറപ്പാക്കുക.",
+        "en": "Check that Wi-Fi or mobile data is on."
+      },
+      "why": {
+        "ml": "വീഡിയോ കോൾ ഇന്റർനെറ്റ് ഉപയോഗിക്കുന്നു, ടോക്ക് ടൈം അല്ല.",
+        "en": "A video call uses the internet, not your talk time."
+      }
+    },
+    {
+      "text": {
+        "ml": "വീഡിയോ ക്യാമറ ബട്ടണിൽ അമർത്തുക. ചോദിച്ചാൽ \"Video call\" അമർത്തുക.",
+        "en": "Tap the video camera button. If it asks, tap \"Video call\"."
+      },
+      "image": "images/l2-whatsapp-video-call/step5.svg",
+      "mark": {
+        "x": 65.0,
+        "y": 52.5,
+        "r": 16,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "കാത്തിരിക്കുക. ഫോൺ റിങ് ചെയ്യും. അവർ എടുക്കുമ്പോൾ അവരുടെ മുഖം കാണും.",
+        "en": "Wait. The phone rings. Their face shows when they answer."
+      },
+      "image": "images/l2-whatsapp-video-call/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 41.7,
+        "r": 22,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോൺ മുഖത്തിന് മുന്നിൽ അനങ്ങാതെ പിടിക്കുക.",
+        "en": "Hold the phone steady in front of your face."
+      },
+      "image": "images/l2-whatsapp-video-call/step7.svg",
+      "mark": {
+        "x": 77.5,
+        "y": 79.2,
+        "r": 19,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "അവസാനിപ്പിക്കാൻ ചുവന്ന \"End call\" ബട്ടണിൽ അമർത്തുക.",
+        "en": "To finish, tap the red \"End call\" button."
+      },
+      "image": "images/l2-whatsapp-video-call/step8.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 84.7,
+        "r": 15,
+        "kind": "circle"
+      }
+    }
+  ]
+}
