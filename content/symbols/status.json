@@ -1,0 +1,18 @@
+[
+  {
+    "id": "wifi",
+    "category": "status",
+    "icon": "wifi",
+    "name": { "ml": "വൈഫൈ", "en": "Wi-Fi" },
+    "meaning": {
+      "ml": "ഫോൺ വൈഫൈ ഇന്റർനെറ്റിൽ ബന്ധിപ്പിച്ചിരിക്കുന്നു.",
+      "en": "The phone is connected to the internet over Wi-Fi."
+    },
+    "where": { "ml": "സ്ക്രീനിന്റെ മുകളിൽ.", "en": "At the top of the screen." },
+    "todo": {
+      "ml": "ഒന്നും ചെയ്യേണ്ടതില്ല. എല്ലാം ശരിയാണ്.",
+      "en": "Nothing to do. All is well."
+    },
+    "todoReview": true
+  }
+]

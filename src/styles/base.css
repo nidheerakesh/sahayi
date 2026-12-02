@@ -1,0 +1,166 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font);
+  font-size: var(--fs-body);
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-size: var(--fs-h);
+  line-height: 1.3;
+  margin: 0 0 var(--gap);
+}
+
+p {
+  margin: 0 0 var(--gap);
+}
+
+:focus-visible {
+  outline: 4px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.hdr {
+  display: flex;
+  gap: var(--gap);
+  align-items: stretch;
+  padding: var(--gap);
+  border-bottom: 2px solid var(--line);
+  flex-wrap: wrap;
+}
+
+.hbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: var(--target);
+  min-height: var(--target);
+  padding: 8px 12px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+  font-size: var(--fs-body);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.hbtn.lang {
+  margin-left: auto;
+}
+
+.body {
+  flex: 1;
+  padding: var(--gap);
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+.lt.both {
+  display: block;
+}
+
+.big {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: var(--target);
+  padding: 12px 20px;
+  border: 2px solid var(--primary);
+  border-radius: var(--radius);
+  font: inherit;
+  font-size: var(--fs-body);
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.big.primary {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.big.secondary {
+  background: var(--bg);
+  color: var(--primary);
+}
+
+.big.danger {
+  background: var(--bg);
+  color: var(--danger);
+  border-color: var(--danger);
+}
+
+.big:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid var(--fg);
+  background: transparent;
+}
+
+.dot.done {
+  background: var(--ok);
+  border-color: var(--ok);
+}
+
+.dot.now {
+  background: var(--fg);
+}
+
+.dots-n {
+  margin-left: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

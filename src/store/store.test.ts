@@ -1,0 +1,47 @@
+import { beforeEach, describe, expect, it } from 'vitest';
+import { defaultProgress, defaultSettings, migrate, storeKey, storeVersion, useStore } from './index';
+
+describe('migrate', () => {
+  it('fills defaults for empty or old data', () => {
+    const r = migrate(undefined, 0);
+    expect(r.settings).toEqual(defaultSettings);
+    expect(r.progress).toEqual(defaultProgress);
+  });
+
+  it('keeps stored values and adds missing keys', () => {
+    const r = migrate({ settings: { lang: 'en', scale: 1.5 }, progress: { lessons: {} } }, 0);
+    expect(r.settings.lang).toBe('en');
+    expect(r.settings.scale).toBe(1.5);
+    expect(r.settings.contrast).toBe(false);
+    expect(r.progress.badges).toEqual([]);
+    expect(r.progress.challenges).toEqual({});
+  });
+});
+
+describe('store', () => {
+  beforeEach(() => {
+    useStore.setState({ settings: defaultSettings, progress: defaultProgress });
+  });
+
+  it('uses key sahayi and version 1', () => {
+    expect(storeKey).toBe('sahayi');
+    expect(storeVersion).toBe(1);
+  });
+
+  it('updates settings', () => {
+    useStore.getState().setSettings({ lang: 'both', contrast: true });
+    expect(useStore.getState().settings.lang).toBe('both');
+    expect(useStore.getState().settings.contrast).toBe(true);
+  });
+
+  it('tracks lesson progress', () => {
+    const s = useStore.getState();
+    s.setStep('a', 3);
+    s.completeLesson('a', 2, 1000);
+    const l = useStore.getState().progress.lessons.a;
+    expect(l.done).toBe(true);
+    expect(l.stars).toBe(2);
+    expect(l.doneAt).toBe(1000);
+    expect(l.step).toBe(0);
+  });
+});
