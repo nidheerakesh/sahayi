@@ -164,3 +164,11 @@ p {
     scroll-behavior: auto !important;
   }
 }
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  overflow: hidden;
+  flex-shrink: 0;
+}
