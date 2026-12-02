@@ -11,10 +11,11 @@ import { useSettings, useStore } from '../../store';
 import type { Lesson, LessonType, Mark, Step, SymbolEntry } from '../../types/content';
 import { speak, stop } from './listen';
 import SymbolQuiz from './types/SymbolQuiz';
-import { Btn, HomeLink, clamp } from './types/shared';
+import ChallengeNote from './types/Challenge';
+import { Btn, Finished, HomeLink, clamp } from './types/shared';
 import './player.css';
 
-const supported: LessonType[] = ['guide', 'review'];
+const supported: LessonType[] = ['guide', 'review', 'challenge'];
 
 const imageUrls = import.meta.glob('../../../content/**/*.{svg,png,jpg,jpeg,webp}', {
   eager: true,
@@ -56,9 +57,9 @@ function ComingSoon() {
   );
 }
 
-type GuideProps = { lesson: Lesson; steps: Step[] };
+type GuideProps = { lesson: Lesson; steps: Step[]; challenge?: boolean };
 
-function Guide({ lesson, steps }: GuideProps) {
+function Guide({ lesson, steps, challenge }: GuideProps) {
   const t = useT();
   const st = useSettings();
   const id = lesson.id;
@@ -66,6 +67,7 @@ function Guide({ lesson, steps }: GuideProps) {
   const openLesson = useStore((s) => s.openLesson);
   const setStep = useStore((s) => s.setStep);
   const completeLesson = useStore((s) => s.completeLesson);
+  const setChallenge = useStore((s) => s.setChallenge);
   const last = steps.length - 1;
   const [i, setI] = useState(() => clamp(stored?.step ?? 0, last));
   const [why, setWhy] = useState(false);
@@ -86,6 +88,7 @@ function Guide({ lesson, steps }: GuideProps) {
   const finish = () => {
     stop();
     completeLesson(id, (stored?.stars ?? 0) + 1);
+    if (challenge) setChallenge(id, { done: true });
     setFinished(true);
   };
 
@@ -102,14 +105,9 @@ function Guide({ lesson, steps }: GuideProps) {
 
   if (finished) {
     return (
-      <Screen title={lesson.title}>
-        <LangText as="h2" k="player.finishedTitle" />
-        <LangText as="p" k="player.finishedText" />
-        <div className="player-row">
-          <Btn k="player.again" icon="replay" testId="again" onClick={again} />
-          <HomeLink />
-        </div>
-      </Screen>
+      <Finished lesson={lesson} onAgain={again}>
+        {challenge ? <ChallengeNote id={id} /> : null}
+      </Finished>
     );
   }
 
@@ -145,7 +143,13 @@ function Guide({ lesson, steps }: GuideProps) {
         {i < last ? (
           <Btn k="player.next" icon="arrow_forward" variant="primary" testId="next" onClick={() => go(i + 1)} />
         ) : (
-          <Btn k="player.done" icon="check_circle" variant="primary" testId="done" onClick={finish} />
+          <Btn
+            k={challenge ? 'player.challengeDone' : 'player.done'}
+            icon="check_circle"
+            variant="primary"
+            testId="done"
+            onClick={finish}
+          />
         )}
       </div>
 
@@ -168,5 +172,5 @@ export default function Player() {
   }
   const steps = lesson.steps ?? [];
   if (!supported.includes(lesson.type) || steps.length === 0) return <ComingSoon />;
-  return <Guide key={lesson.id} lesson={lesson} steps={steps} />;
+  return <Guide key={lesson.id} lesson={lesson} steps={steps} challenge={lesson.type === 'challenge'} />;
 }
