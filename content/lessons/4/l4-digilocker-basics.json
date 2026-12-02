@@ -1,0 +1,112 @@
+{
+  "id": "l4-digilocker-basics",
+  "level": 4,
+  "module": "services",
+  "order": 13,
+  "type": "guide",
+  "title": {
+    "ml": "DigiLocker ൽ രേഖകൾ കാണാം",
+    "en": "See your documents in DigiLocker"
+  },
+  "summary": {
+    "ml": "{address}, DigiLocker ആപ്പ് തുറന്ന് സൂക്ഷിച്ച രേഖകൾ കാണാം.",
+    "en": "{address}, open the DigiLocker app and view your saved papers."
+  },
+  "icon": "folder_shared",
+  "requires": [
+    "l4-irctc-basics"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! DigiLocker നിങ്ങളുടെ പ്രധാന രേഖകൾ ഫോണിൽ സുരക്ഷിതമായി സൂക്ഷിക്കുന്നു.",
+        "en": "Hello {address}! DigiLocker keeps your important papers safe on the phone."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "DigiLocker ആപ്പ് തുറക്കുക. ഏത് ഐക്കൺ എന്ന് കുടുംബം കാണിച്ചുതരും.",
+        "en": "Open the DigiLocker app. Family can show you which icon."
+      },
+      "image": "images/l4-digilocker-basics/step3.svg",
+      "mark": {
+        "x": 52,
+        "y": 29,
+        "r": 8,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "സൈൻ ഇന്നിന് ആധാർ നമ്പർ ചോദിക്കാം. യഥാർത്ഥ ആപ്പ് മാത്രം, അവിടെ മാത്രം. മറ്റെവിടെയും ഒരിക്കലും ടൈപ്പ് ചെയ്യരുത്.",
+        "en": "Sign-in may ask for an Aadhaar number. Only the real app asks, only there. Never type it elsewhere."
+      },
+      "why": {
+        "ml": "ഞങ്ങളുടെ പാഠങ്ങൾ ഇത് ഒരിക്കലും ചോദിക്കില്ല. സൈൻ ഇൻ ചെയ്യാൻ കുടുംബത്തോട് ചോദിക്കുക.",
+        "en": "Our lessons never ask for it. Ask family to help you sign in."
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴെ \"Documents\" അമർത്തുക. സൂക്ഷിച്ച രേഖകൾ കാണും.",
+        "en": "Tap \"Documents\" at the bottom. Your saved papers appear."
+      },
+      "image": "images/l4-digilocker-basics/step5.svg",
+      "mark": {
+        "x": 50,
+        "y": 26,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു രേഖയിൽ തൊടുക, ഉദാഹരണത്തിന് ഡ്രൈവിംഗ് ലൈസൻസ്. അത് തുറക്കും.",
+        "en": "Tap one document, such as a driving licence. It opens."
+      },
+      "image": "images/l4-digilocker-basics/step6.svg",
+      "mark": {
+        "x": 50,
+        "y": 42,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "രേഖയിൽ രണ്ട് വിരലുകൾ അകറ്റുക. അത് വലുതാകും.",
+        "en": "Spread two fingers on the document. It grows bigger."
+      },
+      "image": "images/l4-digilocker-basics/step7.svg",
+      "mark": {
+        "x": 50,
+        "y": 36.7,
+        "r": 20,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "വലിയ അക്ഷരങ്ങൾ വായിക്കാൻ എളുപ്പമാണ്. ചെറുതാക്കാൻ വിരലുകൾ അടുപ്പിക്കുക.",
+        "en": "Bigger letters are easier to read. Pinch to make it small again."
+      }
+    },
+    {
+      "text": {
+        "ml": "Back അമർത്തുക. രേഖകളുടെ പട്ടികയിലേക്ക് തിരിച്ചെത്തും.",
+        "en": "Press Back. You return to the list of papers."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഈ രേഖകൾ വിശ്വസ്തരെ മാത്രം കാണിക്കുക, {address}. വളരെ നല്ലത്.",
+        "en": "Show these papers only to people you trust, {address}. Well done."
+      }
+    }
+  ]
+}
