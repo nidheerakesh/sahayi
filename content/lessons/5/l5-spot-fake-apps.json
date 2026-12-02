@@ -1,0 +1,113 @@
+{
+  "id": "l5-spot-fake-apps",
+  "level": 5,
+  "module": "apps",
+  "order": 10,
+  "type": "guide",
+  "title": {
+    "ml": "വ്യാജ ആപ്പ് തിരിച്ചറിയാം",
+    "en": "Spot a fake app"
+  },
+  "summary": {
+    "ml": "{address}, ഏത് ആപ്പ് ഇടുന്നതിനും മുൻപ് മൂന്ന് കാര്യങ്ങൾ നോക്കാം.",
+    "en": "{address}, check three things before installing any app."
+  },
+  "icon": "gpp_maybe",
+  "requires": [
+    "l5-uninstall-app"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! വ്യാജ ആപ്പുകൾ യഥാർത്ഥ ആപ്പുകളെ അനുകരിക്കും. മൂന്ന് പരിശോധനകൾ സുരക്ഷ തരും.",
+        "en": "Hello {address}! Fake apps copy real ones. Three checks keep you safe."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ആപ്പുകൾ \"Play Store\" ൽ നിന്ന് മാത്രം എടുക്കുക. സന്ദേശത്തിലെ ലിങ്കിൽ നിന്ന് ഒരിക്കലും വേണ്ട.",
+        "en": "Install apps only from the \"Play Store\". Never from a link in a message."
+      },
+      "image": "images/l5-spot-fake-apps/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 12.0,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "സന്ദേശങ്ങളിലെ ലിങ്കുകൾ പണം മോഷ്ടിക്കുന്ന വ്യാജ ആപ്പുകളിലേക്ക് നയിക്കാറുണ്ട്.",
+        "en": "Links in messages often lead to fake apps that steal money."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒന്ന്: ആപ്പിന്റെ പേരിന് താഴെ നിർമ്മാതാവിന്റെ പേര് നോക്കുക.",
+        "en": "Check one: look under the app name for the maker's name."
+      },
+      "image": "images/l5-spot-fake-apps/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 26.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "ഇത് യഥാർത്ഥ കമ്പനി തന്നെയോ? അക്ഷരത്തെറ്റുള്ള പേര് അപകടസൂചനയാണ്.",
+        "en": "Is it the real company? A misspelt name is a warning sign."
+      }
+    },
+    {
+      "text": {
+        "ml": "രണ്ട്: പേജിലെ ഡൗൺലോഡുകളുടെ എണ്ണം നോക്കുക.",
+        "en": "Check two: look at the number of downloads on the page."
+      },
+      "image": "images/l5-spot-fake-apps/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 53.3,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "പ്രശസ്തമായ ആപ്പുകൾക്ക് ലക്ഷക്കണക്കിന് ഡൗൺലോഡ് ഉണ്ടാകും. വ്യാജന് വളരെ കുറവ്.",
+        "en": "Popular apps have millions of downloads. Fakes have very few."
+      }
+    },
+    {
+      "text": {
+        "ml": "മൂന്ന്: കുറച്ച് റിവ്യൂകൾ വായിക്കുക. \"സൗജന്യ പണം\" റിവ്യൂകൾ മോശം ലക്ഷണം.",
+        "en": "Check three: read a few reviews. Many \"free money\" reviews are a bad sign."
+      },
+      "image": "images/l5-spot-fake-apps/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "ഏതെങ്കിലും പരിശോധന തെറ്റിയാൽ \"Install\" അമർത്തരുത്. വീട്ടിലുള്ളവരോട് ചോദിക്കുക.",
+        "en": "If any check fails, do not tap \"Install\". Ask your family first."
+      },
+      "image": "images/l5-spot-fake-apps/step8.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 81.3,
+        "kind": "circle",
+        "r": 8
+      }
+    }
+  ]
+}
