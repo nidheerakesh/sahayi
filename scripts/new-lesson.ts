@@ -1,4 +1,9 @@
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import Ajv from 'ajv';
+
 export const TYPES = ['guide', 'symbol-quiz', 'challenge', 'safety-scenario', 'review'];
+const ID_RE = /^l[1-5]-[a-z0-9-]+$/;
 
 const PH_EN = 'Add the first step here.';
 const PH_ML = 'ആദ്യ ഘട്ടം ഇവിടെ ചേർക്കുക.';
@@ -41,3 +46,45 @@ export const buildLesson = (inp: Input, order: number): Lesson => ({
   todoReview: true,
   ...body(inp.type),
 });
+
+type Entry = { level: number; id: string; file: string; order: number };
+
+export const readEntries = (root: string): Entry[] => {
+  const dir = join(root, 'content', 'lessons');
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir).flatMap((lv) =>
+    readdirSync(join(dir, lv))
+      .filter((f) => f.endsWith('.json'))
+      .map((f) => {
+        const d = JSON.parse(readFileSync(join(dir, lv, f), 'utf8'));
+        return { level: Number(lv), id: d.id, file: f.slice(0, -5), order: d.order };
+      }),
+  );
+};
+
+const schemaErrors = (root: string, lesson: Lesson): string[] => {
+  const v = new Ajv({ allErrors: true }).compile(
+    JSON.parse(readFileSync(join(root, 'schemas', 'lesson.schema.json'), 'utf8')),
+  );
+  return v(lesson) ? [] : (v.errors ?? []).map((e) => `${e.instancePath || '/'} ${e.message}`);
+};
+
+export const createLesson = (root: string, inp: Input): string => {
+  if (!Number.isInteger(inp.level) || inp.level < 1 || inp.level > 5) throw new Error('level must be 1 to 5');
+  if (!ID_RE.test(inp.id) || !inp.id.startsWith(`l${inp.level}-`)) {
+    throw new Error(`id must look like l${inp.level}-name (lowercase, digits, hyphens)`);
+  }
+  if (!TYPES.includes(inp.type)) throw new Error(`type must be one of: ${TYPES.join(', ')}`);
+  if (!inp.module || !inp.titleEn || !inp.titleMl) throw new Error('module, title-en and title-ml are required');
+  const all = readEntries(root);
+  if (all.some((e) => e.id === inp.id || e.file === inp.id)) throw new Error(`duplicate id "${inp.id}"`);
+  const order = nextOrder(all.filter((e) => e.level === inp.level).map((e) => e.order));
+  const lesson = buildLesson(inp, order);
+  const errs = schemaErrors(root, lesson);
+  if (errs.length) throw new Error(`schema: ${errs.join('; ')}`);
+  const dir = join(root, 'content', 'lessons', String(inp.level));
+  mkdirSync(dir, { recursive: true });
+  const file = join(dir, `${inp.id}.json`);
+  writeFileSync(file, JSON.stringify(lesson, null, 2) + '\n');
+  return file;
+};
