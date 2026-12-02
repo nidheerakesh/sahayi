@@ -1,14 +1,14 @@
 import { test, expect } from '@playwright/test';
 
 test.fixme('open lesson and step forward with next, needs lesson player PR 42', async ({ page }) => {
-  await page.goto('/#/lesson/l1-sample');
+  await page.goto('/#/lesson/l1-phone-buttons');
   await expect(page.getByTestId('listen')).toBeVisible();
   await page.getByTestId('next').click();
   await expect(page.getByTestId('next').or(page.getByTestId('done'))).toBeVisible();
 });
 
 test.fixme('complete lesson reaches done, needs lesson player PR 42', async ({ page }) => {
-  await page.goto('/#/lesson/l1-sample');
+  await page.goto('/#/lesson/l1-phone-buttons');
   for (let i = 0; i < 50; i++) {
     if (await page.getByTestId('done').isVisible()) break;
     await page.getByTestId('next').click();
@@ -19,7 +19,7 @@ test.fixme('complete lesson reaches done, needs lesson player PR 42', async ({ p
 
 test.fixme('skill tree lists lessons, needs skill tree PR 40', async ({ page }) => {
   await page.goto('/#/learn');
-  await expect(page.getByTestId('lesson-l1-sample')).toBeVisible();
+  await expect(page.getByTestId('lesson-l1-phone-buttons')).toBeVisible();
 });
 
 test.fixme('settings text scale persists after reload, needs settings feature', async ({ page }) => {

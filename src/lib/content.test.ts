@@ -5,8 +5,8 @@ import type { Lesson } from '../types/content';
 const mk = (id: string, level: number, order: number) => ({ id, level, order }) as Lesson;
 
 describe('content index', () => {
-  it('loads the sample lesson and symbol', () => {
-    expect(lessonById('l1-sample')?.level).toBe(1);
+  it('loads the first lesson and a symbol', () => {
+    expect(lessonById('l1-phone-buttons')?.level).toBe(1);
     expect(symbolById('wifi')?.category).toBe('status');
     expect(lessons.length).toBeGreaterThan(0);
     expect(symbols.length).toBeGreaterThan(0);

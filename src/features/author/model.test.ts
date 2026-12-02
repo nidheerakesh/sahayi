@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import sample from '../../../content/lessons/1/l1-sample.json';
+import sample from '../../../content/lessons/1/l1-phone-buttons.json';
 import type { Lesson } from '../../types/content';
 import {
   buildLesson,

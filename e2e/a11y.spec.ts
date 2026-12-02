@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
 const par: Record<string, string> = {
-  id: 'l1-sample',
+  id: 'l1-phone-buttons',
   drillId: 'sample',
   level: '1',
 };
