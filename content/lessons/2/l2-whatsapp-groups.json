@@ -1,0 +1,110 @@
+{
+  "id": "l2-whatsapp-groups",
+  "level": 2,
+  "module": "whatsapp",
+  "order": 5,
+  "type": "guide",
+  "title": {
+    "ml": "ഗ്രൂപ്പുകൾ",
+    "en": "Groups"
+  },
+  "summary": {
+    "ml": "{address}, ഫാമിലി ഗ്രൂപ്പിൽ വായിക്കാനും എഴുതാനും പഠിക്കാം.",
+    "en": "{address}, read and write in a family group."
+  },
+  "icon": "groups",
+  "requires": [
+    "l2-whatsapp-send-photo"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, ചാറ്റ് പട്ടികയിൽ ഒരു ഗ്രൂപ്പ് നോക്കുക.",
+        "en": "{address}, look at the list of chats for a group."
+      },
+      "image": "images/l2-whatsapp-groups/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 20.6,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഗ്രൂപ്പിന് Family പോലെ ഒരുപാട് പേരുള്ള ഒരു പേരുണ്ട്. അതിൽ അമർത്തുക.",
+        "en": "A group has a name for many people, like Family. Tap it."
+      },
+      "image": "images/l2-whatsapp-groups/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 20.6,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഓരോ സന്ദേശത്തിനും മുകളിൽ അയച്ച ആളുടെ പേര് കാണാം.",
+        "en": "Above each message you see the name of who sent it."
+      },
+      "image": "images/l2-whatsapp-groups/step4.svg",
+      "mark": {
+        "x": 20.0,
+        "y": 19.4,
+        "r": 15,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "പെട്ടിയിൽ സന്ദേശം ടൈപ്പ് ചെയ്ത് പച്ച \"Send\" ബട്ടണിൽ അമർത്തുക.",
+        "en": "Type your message in the box and tap the green \"Send\" button."
+      },
+      "image": "images/l2-whatsapp-groups/step5.svg",
+      "mark": {
+        "x": 86.0,
+        "y": 88.3,
+        "r": 12,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "ഗ്രൂപ്പിലെ എല്ലാവരും ഇത് കാണും. സ്വകാര്യ കാര്യങ്ങൾ സ്വകാര്യ ചാറ്റിൽ മാത്രം.",
+        "en": "Everyone in the group sees it. Keep private things for private chats."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഗ്രൂപ്പിൽ ആരൊക്കെയുണ്ടെന്ന് കാണാൻ മുകളിലെ ഗ്രൂപ്പ് പേരിൽ അമർത്തുക.",
+        "en": "Tap the group name at the top to see who is in the group."
+      },
+      "image": "images/l2-whatsapp-groups/step6.svg",
+      "mark": {
+        "x": 30.0,
+        "y": 10.0,
+        "r": 16,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "അംഗങ്ങളുടെ പട്ടിക തുറക്കും. മടങ്ങാൻ Back അമർത്തുക.",
+        "en": "The list of members opens. Press Back to return."
+      },
+      "image": "images/l2-whatsapp-groups/step7.svg",
+      "mark": {
+        "x": 12.0,
+        "y": 11.1,
+        "r": 10,
+        "kind": "circle"
+      }
+    }
+  ]
+}

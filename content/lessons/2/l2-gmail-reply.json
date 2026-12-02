@@ -1,0 +1,123 @@
+{
+  "id": "l2-gmail-reply",
+  "level": 2,
+  "module": "gmail",
+  "order": 15,
+  "type": "guide",
+  "title": {
+    "ml": "ഇമെയിലിന് മറുപടി അയയ്ക്കുക",
+    "en": "Reply to an email"
+  },
+  "summary": {
+    "ml": "{address}, കിട്ടിയ ഒരു ഇമെയിലിന് മറുപടി നൽകാം.",
+    "en": "{address}, answer an email you received."
+  },
+  "icon": "reply",
+  "requires": [
+    "l2-gmail-read"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, മറുപടി നൽകേണ്ട ഇമെയിൽ തുറക്കുക.",
+        "en": "{address}, open the email you want to answer."
+      },
+      "image": "images/l2-gmail-reply/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 20.6,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴെ വരെ മുകളിലേക്ക് നീക്കുക. \"Reply\" ബട്ടൺ കണ്ടുപിടിക്കുക.",
+        "en": "Slide up to the bottom. Find the \"Reply\" button."
+      },
+      "image": "images/l2-gmail-reply/step3.svg",
+      "mark": {
+        "x": 29.5,
+        "y": 84.4,
+        "r": 18,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Reply\" അമർത്തുക. അവരുടെ പേര് മുൻകൂട്ടി നിറച്ച ഒരു പുതിയ പേജ് തുറക്കും.",
+        "en": "Tap \"Reply\". A new page opens with their name already filled."
+      },
+      "image": "images/l2-gmail-reply/step4.svg",
+      "mark": {
+        "x": 29.5,
+        "y": 84.4,
+        "r": 18,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴത്തെ ഒഴിഞ്ഞ സ്ഥലത്ത് അമർത്തി മറുപടി ടൈപ്പ് ചെയ്യുക.",
+        "en": "Tap the empty space below and type your reply."
+      },
+      "image": "images/l2-gmail-reply/step5.svg",
+      "mark": {
+        "x": 45.0,
+        "y": 27.8,
+        "r": 24,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലെ \"To\" ന് ശേഷമുള്ള പേര് നോക്കുക.",
+        "en": "Check the name after \"To\" at the top."
+      },
+      "image": "images/l2-gmail-reply/step6.svg",
+      "mark": {
+        "x": 30.0,
+        "y": 19.4,
+        "r": 17,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "നിങ്ങളുടെ മറുപടി ആ ആൾക്ക് മാത്രം പോകും.",
+        "en": "Your reply goes to that person only."
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിൽ വലതുവശത്തെ പേപ്പർ വിമാന \"Send\" ബട്ടണിൽ അമർത്തുക.",
+        "en": "Tap the paper plane \"Send\" button at the top right."
+      },
+      "image": "images/l2-gmail-reply/step7.svg",
+      "mark": {
+        "x": 82.0,
+        "y": 9.7,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴെ \"Sent\" എന്നൊരു ചെറിയ കുറിപ്പ് കാണാം. കഴിഞ്ഞു.",
+        "en": "A small note at the bottom says \"Sent\". You are done."
+      },
+      "image": "images/l2-gmail-reply/step8.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 85.8,
+        "r": 24,
+        "kind": "circle"
+      }
+    }
+  ]
+}

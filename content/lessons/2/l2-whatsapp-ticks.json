@@ -1,0 +1,114 @@
+{
+  "id": "l2-whatsapp-ticks",
+  "level": 2,
+  "module": "whatsapp",
+  "order": 6,
+  "type": "guide",
+  "title": {
+    "ml": "ടിക്കുകളുടെ അർത്ഥം",
+    "en": "What the ticks mean"
+  },
+  "summary": {
+    "ml": "{address}, നിങ്ങളുടെ സന്ദേശം എത്തിയോ വായിച്ചോ എന്ന് അറിയാം.",
+    "en": "{address}, see if your message was delivered and read."
+  },
+  "icon": "done_all",
+  "requires": [
+    "l2-whatsapp-groups"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, നിങ്ങൾ സന്ദേശം അയച്ച ഒരു ചാറ്റ് തുറക്കുക.",
+        "en": "{address}, open a chat where you have sent a message."
+      },
+      "image": "images/l2-whatsapp-ticks/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 20.6,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "നിങ്ങളുടെ പച്ച കുമിളയുടെ താഴെ വലത്തെ മൂലയിൽ നോക്കുക.",
+        "en": "Look at the bottom right corner of your green bubble."
+      },
+      "image": "images/l2-whatsapp-ticks/step3.svg",
+      "mark": {
+        "x": 77.5,
+        "y": 26.7,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു ചാരനിറ ടിക്ക് എന്നാൽ സന്ദേശം നിങ്ങളുടെ ഫോണിൽ നിന്ന് പോയി.",
+        "en": "One grey tick means the message has left your phone."
+      },
+      "image": "images/l2-whatsapp-ticks/step4.svg",
+      "mark": {
+        "x": 77.5,
+        "y": 26.7,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "രണ്ട് ചാരനിറ ടിക്കുകൾ എന്നാൽ അവരുടെ ഫോണിൽ എത്തി.",
+        "en": "Two grey ticks mean it reached their phone."
+      },
+      "image": "images/l2-whatsapp-ticks/step5.svg",
+      "mark": {
+        "x": 79.0,
+        "y": 26.7,
+        "r": 13,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "രണ്ട് നീല ടിക്കുകൾ എന്നാൽ അവർ വായിച്ചു.",
+        "en": "Two blue ticks mean they have read it."
+      },
+      "image": "images/l2-whatsapp-ticks/step6.svg",
+      "mark": {
+        "x": 79.0,
+        "y": 26.7,
+        "r": 13,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "മറുപടി വൈകിയാലും കുഴപ്പമില്ല. അവർ തിരക്കിലാകാം.",
+        "en": "No reply yet is fine. They may be busy."
+      }
+    },
+    {
+      "text": {
+        "ml": "ചെറിയ ക്ലോക്ക് എന്നാൽ ഇന്റർനെറ്റ് ഇല്ല. സന്ദേശം കാത്തിരുന്ന് പിന്നീട് പോകും.",
+        "en": "A small clock means no internet. The message waits and goes later."
+      },
+      "image": "images/l2-whatsapp-ticks/step7.svg",
+      "mark": {
+        "x": 77.0,
+        "y": 26.7,
+        "r": 12,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "Wi-Fi അല്ലെങ്കിൽ മൊബൈൽ ഡാറ്റ ഓൺ ആണോ എന്ന് നോക്കുക.",
+        "en": "Check that Wi-Fi or mobile data is on."
+      }
+    }
+  ]
+}

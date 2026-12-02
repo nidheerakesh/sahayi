@@ -1,0 +1,70 @@
+{
+  "id": "l2-gmail-scam",
+  "level": 2,
+  "module": "gmail",
+  "order": 16,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "സമ്മാനത്തെക്കുറിച്ചൊരു ഇമെയിൽ",
+    "en": "An email about a prize"
+  },
+  "summary": {
+    "ml": "{address}, വലിയ സമ്മാനം കിട്ടി എന്നൊരു ഇമെയിൽ വന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, an email says you won a big prize. What do you do?"
+  },
+  "icon": "warning",
+  "requires": [
+    "l2-gmail-reply"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "popup",
+    "from": {
+      "ml": "Lucky Draw <winner@prize-claim.example>",
+      "en": "Lucky Draw <winner@prize-claim.example>"
+    },
+    "message": {
+      "ml": "അഭിനന്ദനങ്ങൾ! നിങ്ങൾ 25 ലക്ഷം രൂപ നേടി. സമ്മാനം കിട്ടാൻ ലിങ്കിൽ അമർത്തി Rs 2000 ഫീസ് അടയ്ക്കുക.",
+      "en": "Congratulations! You have won Rs 25 lakh. Tap the link and pay a Rs 2000 fee to get your prize."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "ലിങ്കിൽ അമർത്തി ഫീസ് അടയ്ക്കും",
+          "en": "Tap the link and pay the fee"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "യഥാർത്ഥ സമ്മാനങ്ങൾക്ക് ഫീസ് വേണ്ട. ദയവായി അടയ്ക്കരുത്. ഇപ്പോൾ നിർത്തിയാൽ ഒന്നും നഷ്ടമാകില്ല.",
+          "en": "Real prizes never need a fee. Please do not pay. Nothing is lost if you stop now."
+        }
+      },
+      {
+        "text": {
+          "ml": "എന്റെ ഫോൺ നമ്പറും വിലാസവും മറുപടിയായി അയയ്ക്കും",
+          "en": "Reply with my phone number and address"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ഇത് തട്ടിപ്പുകാർക്ക് നിങ്ങൾക്കെതിരെ ഉപയോഗിക്കാൻ കൂടുതൽ വിവരം നൽകും. മറുപടി അയയ്ക്കാതിരിക്കുന്നതാണ് നല്ലത്.",
+          "en": "That gives scammers more to use against you. It is better not to reply."
+        }
+      },
+      {
+        "text": {
+          "ml": "തുറക്കില്ല. സ്പാം ആയി അടയാളപ്പെടുത്തുകയോ ഡിലീറ്റ് ചെയ്യുകയോ ചെയ്യും",
+          "en": "Do not open it. Mark it as spam or delete it"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. പങ്കെടുക്കാത്ത ഒരു സമ്മാനം നിങ്ങൾക്ക് കിട്ടില്ല. കുടുംബത്തെ കാണിക്കുന്നതും നല്ലതാണ്.",
+          "en": "Well done. You cannot win a prize you never entered. Showing it to family is a good idea too."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "യഥാർത്ഥ സമ്മാനം ഒരിക്കലും ആദ്യം പണം അടയ്ക്കാൻ പറയില്ല.",
+    "en": "A real prize never asks you to pay first."
+  }
+}

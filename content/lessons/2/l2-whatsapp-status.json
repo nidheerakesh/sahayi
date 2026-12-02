@@ -1,0 +1,114 @@
+{
+  "id": "l2-whatsapp-status",
+  "level": 2,
+  "module": "whatsapp",
+  "order": 8,
+  "type": "guide",
+  "title": {
+    "ml": "സ്റ്റാറ്റസ്",
+    "en": "Status"
+  },
+  "summary": {
+    "ml": "{address}, ഒരു ദിവസം നിൽക്കുന്ന സ്റ്റാറ്റസ് കാണാനും ഇടാനും പഠിക്കാം.",
+    "en": "{address}, see and post a status that lasts a day."
+  },
+  "icon": "circle",
+  "requires": [
+    "l2-whatsapp-forward"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, WhatsApp തുറന്ന് സ്ക്രീനിന്റെ താഴെ നോക്കുക.",
+        "en": "{address}, open WhatsApp and look at the bottom of the screen."
+      },
+      "image": "images/l2-whatsapp-status/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 88.9,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Updates\" അമർത്തുക. ചില ഫോണുകളിൽ ഇതിന് Status എന്നാണ് പേര്.",
+        "en": "Tap \"Updates\". Some phones call it Status."
+      },
+      "image": "images/l2-whatsapp-status/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 88.9,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വട്ടത്തിലുള്ള ചിത്രങ്ങൾ സ്റ്റാറ്റസുകളാണ്. ഒരു ദിവസം കഴിഞ്ഞാൽ അവ മായും.",
+        "en": "Round pictures are statuses. They vanish after one day."
+      },
+      "image": "images/l2-whatsapp-status/step4.svg",
+      "mark": {
+        "x": 45.0,
+        "y": 25.0,
+        "r": 15,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "നിങ്ങളുടെ സ്റ്റാറ്റസ് 24 മണിക്കൂർ നിങ്ങളുടെ കോൺടാക്റ്റുകൾ കാണും.",
+        "en": "Your status is seen by your contacts for 24 hours."
+      }
+    },
+    {
+      "text": {
+        "ml": "കാണാൻ വട്ടത്തിലുള്ള ചിത്രത്തിൽ അമർത്തുക. അടുത്തതിന് വീണ്ടും അമർത്തുക.",
+        "en": "Tap a round picture to watch it. Tap again to go to the next."
+      },
+      "image": "images/l2-whatsapp-status/step5.svg",
+      "mark": {
+        "x": 75.0,
+        "y": 48.6,
+        "r": 24,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "സ്വന്തം സ്റ്റാറ്റസ് ഇടാൻ വട്ടത്തിലുള്ള ക്യാമറ ബട്ടണിൽ അമർത്തുക.",
+        "en": "To post your own, tap the round camera button."
+      },
+      "image": "images/l2-whatsapp-status/step6.svg",
+      "mark": {
+        "x": 80.0,
+        "y": 86.1,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു ചിത്രം എടുക്കുകയോ തിരഞ്ഞെടുക്കുകയോ ചെയ്യുക. ഇടാൻ പച്ച \"Send\" ബട്ടണിൽ അമർത്തുക.",
+        "en": "Take or pick a picture. Tap the green \"Send\" button to post it."
+      },
+      "image": "images/l2-whatsapp-status/step7.svg",
+      "mark": {
+        "x": 84.0,
+        "y": 87.2,
+        "r": 13,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "എപ്പോൾ വേണമെങ്കിലും ഇത് ഒഴിവാക്കാം. ഒന്നും സ്ഥിരമല്ല.",
+        "en": "You can delete it any time. Nothing is permanent."
+      }
+    }
+  ]
+}

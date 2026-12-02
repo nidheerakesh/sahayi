@@ -1,0 +1,97 @@
+{
+  "id": "l2-whatsapp-send-text",
+  "level": 2,
+  "module": "whatsapp",
+  "order": 2,
+  "type": "guide",
+  "title": {
+    "ml": "ഒരു ടെക്സ്റ്റ് സന്ദേശം അയയ്ക്കുക",
+    "en": "Send a text message"
+  },
+  "summary": {
+    "ml": "{address}, ഒരു സന്ദേശം എഴുതി അയയ്ക്കാം.",
+    "en": "{address}, write a message and send it."
+  },
+  "icon": "send",
+  "requires": [
+    "l2-whatsapp-open-chat"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, സന്ദേശം അയയ്ക്കേണ്ട ആളുടെ ചാറ്റ് തുറക്കുക.",
+        "en": "{address}, open the chat of the person you want to write to."
+      },
+      "image": "images/l2-whatsapp-send-text/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 20.6,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Message\" എന്ന് എഴുതിയ വെളുത്ത പെട്ടിയിൽ അമർത്തുക. താഴെ കീബോർഡ് വരും.",
+        "en": "Tap the white box that says \"Message\". The keyboard appears below."
+      },
+      "image": "images/l2-whatsapp-send-text/step3.svg",
+      "mark": {
+        "x": 38.0,
+        "y": 88.3,
+        "r": 18,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "കീബോർഡ് ഉപയോഗിച്ച് വാക്കുകൾ ടൈപ്പ് ചെയ്യുക. അവ പെട്ടിയിൽ കാണാം.",
+        "en": "Type your words with the keyboard. They show in the box."
+      },
+      "image": "images/l2-whatsapp-send-text/step4.svg",
+      "mark": {
+        "x": 38.0,
+        "y": 88.3,
+        "r": 18,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വലതുവശത്തെ പച്ച \"Send\" ബട്ടണിൽ അമർത്തുക.",
+        "en": "Tap the green \"Send\" button on the right."
+      },
+      "image": "images/l2-whatsapp-send-text/step5.svg",
+      "mark": {
+        "x": 86.0,
+        "y": 88.3,
+        "r": 12,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "Send അമർത്തിയാൽ മാത്രമേ സന്ദേശം പോകൂ.",
+        "en": "The message goes only after you tap Send."
+      }
+    },
+    {
+      "text": {
+        "ml": "നിങ്ങളുടെ സന്ദേശം വലതുവശത്ത് പച്ച കുമിളയിൽ വരും.",
+        "en": "Your message appears on the right in a green bubble."
+      },
+      "image": "images/l2-whatsapp-send-text/step6.svg",
+      "mark": {
+        "x": 62.5,
+        "y": 28.1,
+        "r": 24,
+        "kind": "circle"
+      }
+    }
+  ]
+}

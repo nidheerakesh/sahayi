@@ -1,0 +1,110 @@
+{
+  "id": "l2-whatsapp-send-photo",
+  "level": 2,
+  "module": "whatsapp",
+  "order": 4,
+  "type": "guide",
+  "title": {
+    "ml": "ഒരു ഫോട്ടോ അയയ്ക്കുക",
+    "en": "Send a photo"
+  },
+  "summary": {
+    "ml": "{address}, ഫോണിലെ ഒരു ഫോട്ടോ പങ്കിടാം.",
+    "en": "{address}, share a photo from your phone."
+  },
+  "icon": "photo_camera",
+  "requires": [
+    "l2-whatsapp-voice-note"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, ഫോട്ടോ കിട്ടേണ്ട ആളുടെ ചാറ്റ് തുറക്കുക.",
+        "en": "{address}, open the chat of the person who will get the photo."
+      },
+      "image": "images/l2-whatsapp-send-photo/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 32.8,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "സന്ദേശ പെട്ടിയുടെ അടുത്തുള്ള \"+\" ബട്ടണിൽ അമർത്തുക. ഒരു മെനു തുറക്കും.",
+        "en": "Tap the \"+\" button next to the message box. A menu opens."
+      },
+      "image": "images/l2-whatsapp-send-photo/step3.svg",
+      "mark": {
+        "x": 74.0,
+        "y": 88.3,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മെനുവിൽ \"Gallery\" അമർത്തുക. നിങ്ങളുടെ ഫോട്ടോകൾ കാണാം.",
+        "en": "In the menu, tap \"Gallery\". Your photos appear."
+      },
+      "image": "images/l2-whatsapp-send-photo/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 66.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വേണ്ട ഫോട്ടോയിൽ അമർത്തുക. അതിൽ ഒരു ശരി അടയാളം കാണാം.",
+        "en": "Tap the photo you want. A tick shows on it."
+      },
+      "image": "images/l2-whatsapp-send-photo/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 23.3,
+        "r": 19,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "പച്ച \"Send\" ബട്ടണിൽ അമർത്തുക. ഫോട്ടോ ചാറ്റിലേക്ക് പോകും.",
+        "en": "Tap the green \"Send\" button. The photo goes to your chat."
+      },
+      "image": "images/l2-whatsapp-send-photo/step6.svg",
+      "mark": {
+        "x": 86.0,
+        "y": 88.3,
+        "r": 12,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "ആദ്യം ചിത്രം നോക്കുക. പങ്കിടാൻ ഇഷ്ടമുള്ള ഫോട്ടോ മാത്രം അയയ്ക്കുക.",
+        "en": "Check the picture first. Only send photos you are happy to share."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോട്ടോ ചാറ്റിൽ വലതുവശത്ത് വരും.",
+        "en": "The photo appears on the right in your chat."
+      },
+      "image": "images/l2-whatsapp-send-photo/step7.svg",
+      "mark": {
+        "x": 65.0,
+        "y": 37.5,
+        "r": 24,
+        "kind": "circle"
+      }
+    }
+  ]
+}

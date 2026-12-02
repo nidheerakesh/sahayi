@@ -1,0 +1,110 @@
+{
+  "id": "l2-whatsapp-voice-note",
+  "level": 2,
+  "module": "whatsapp",
+  "order": 3,
+  "type": "guide",
+  "title": {
+    "ml": "വോയ്സ് നോട്ട് അയയ്ക്കുക",
+    "en": "Send a voice note"
+  },
+  "summary": {
+    "ml": "{address}, ടൈപ്പ് ചെയ്യാതെ സംസാരിച്ച് സന്ദേശം അയയ്ക്കാം.",
+    "en": "{address}, speak your message instead of typing."
+  },
+  "icon": "mic",
+  "requires": [
+    "l2-whatsapp-send-text"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, സംസാരിക്കേണ്ട ആളുടെ ചാറ്റ് തുറക്കുക.",
+        "en": "{address}, open the chat of the person you want to speak to."
+      },
+      "image": "images/l2-whatsapp-voice-note/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 20.6,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "സന്ദേശ പെട്ടിയുടെ വലതുവശത്തെ മൈക്രോഫോൺ ബട്ടൺ കണ്ടുപിടിക്കുക.",
+        "en": "Find the microphone button on the right of the message box."
+      },
+      "image": "images/l2-whatsapp-voice-note/step3.svg",
+      "mark": {
+        "x": 86.0,
+        "y": 88.3,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മൈക്രോഫോൺ ബട്ടൺ അമർത്തിപ്പിടിച്ച് പതുക്കെ സംസാരിക്കുക.",
+        "en": "Press and hold the microphone button. Speak slowly."
+      },
+      "image": "images/l2-whatsapp-voice-note/step4.svg",
+      "mark": {
+        "x": 86.0,
+        "y": 88.3,
+        "r": 12,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "വിരൽ അമർത്തിയിരിക്കുമ്പോൾ മാത്രമേ റെക്കോർഡ് ചെയ്യൂ.",
+        "en": "It records only while your finger stays down."
+      }
+    },
+    {
+      "text": {
+        "ml": "വിരൽ എടുക്കരുത്. ചുവന്ന പുള്ളിയും സമയവും കാണാം.",
+        "en": "Keep your finger down. A red dot and a timer show."
+      },
+      "image": "images/l2-whatsapp-voice-note/step5.svg",
+      "mark": {
+        "x": 86.0,
+        "y": 88.3,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "അയയ്ക്കാൻ വിരൽ എടുക്കുക. വേണ്ടെങ്കിൽ ആദ്യം ഇടത്തേക്ക് നീക്കുക.",
+        "en": "Lift your finger to send. To cancel, slide it to the left first."
+      },
+      "image": "images/l2-whatsapp-voice-note/step6.svg",
+      "mark": {
+        "x": 30.0,
+        "y": 88.3,
+        "r": 18,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വോയ്സ് നോട്ട് ചാറ്റിൽ വരും. കേൾക്കാൻ അതിലെ പ്ലേ ത്രികോണത്തിൽ അമർത്തുക.",
+        "en": "Your voice note appears. Tap its play triangle to listen."
+      },
+      "image": "images/l2-whatsapp-voice-note/step7.svg",
+      "mark": {
+        "x": 44.0,
+        "y": 29.2,
+        "r": 11,
+        "kind": "circle"
+      }
+    }
+  ]
+}

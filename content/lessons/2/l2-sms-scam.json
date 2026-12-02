@@ -1,0 +1,70 @@
+{
+  "id": "l2-sms-scam",
+  "level": 2,
+  "module": "sms",
+  "order": 13,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "ലിങ്കുള്ള ഒരു ബാങ്ക് സന്ദേശം",
+    "en": "A bank message with a link"
+  },
+  "summary": {
+    "ml": "{address}, ബാങ്ക് അക്കൗണ്ട് ബ്ലോക്ക് ആകും എന്നൊരു SMS വന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a text says your bank account will be blocked. What do you do?"
+  },
+  "icon": "warning",
+  "requires": [
+    "l2-sms-read-reply"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "sms",
+    "from": {
+      "ml": "AX-KYCINFO",
+      "en": "AX-KYCINFO"
+    },
+    "message": {
+      "ml": "പ്രിയ ഉപഭോക്താവേ, നിങ്ങളുടെ ബാങ്ക് KYC കാലഹരണപ്പെട്ടു. ഇന്ന് തന്നെ അക്കൗണ്ട് ബ്ലോക്ക് ആകും. ഇപ്പോൾ പുതുക്കുക: http://kyc-update-now.example/login",
+      "en": "Dear customer, your bank KYC has expired. Your account will be blocked today. Update now: http://kyc-update-now.example/login"
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "ലിങ്കിൽ അമർത്തി വിവരങ്ങൾ പുതുക്കും",
+          "en": "Tap the link and update the details"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ആ ലിങ്ക് വ്യാജമാണ്, നിങ്ങളുടെ വിവരങ്ങൾ മോഷ്ടിക്കും. ഇവിടെ നിർത്തിയാൽ ഒന്നും നഷ്ടമാകില്ല, വിഷമിക്കേണ്ട.",
+          "en": "That link is fake and steals your details. Do not worry, nothing is lost if you stop here."
+        }
+      },
+      {
+        "text": {
+          "ml": "ലിങ്ക് അവഗണിക്കും. കുടുംബത്തോട് ചോദിക്കും, അല്ലെങ്കിൽ പാസ്ബുക്കിലെ നമ്പറിൽ വിളിക്കും",
+          "en": "Ignore the link. Ask family, or call the number on my bank passbook"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "ശരിയാണ്. സന്ദേശത്തിലെ ലിങ്ക് വഴി KYC പുതുക്കാൻ ബാങ്കുകൾ ആവശ്യപ്പെടില്ല.",
+          "en": "Correct. Banks do not ask you to update KYC through a link in a message."
+        }
+      },
+      {
+        "text": {
+          "ml": "സന്ദേശത്തിന് എന്റെ അക്കൗണ്ട് വിവരങ്ങൾ മറുപടിയായി അയയ്ക്കും",
+          "en": "Reply to the message with my account details"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "അയച്ചത് ബാങ്കല്ല, തട്ടിപ്പുകാരനാണ്. അക്കൗണ്ട് വിവരങ്ങൾ ഒരിക്കലും സന്ദേശമായി അയയ്ക്കരുത്.",
+          "en": "The sender is a scammer, not the bank. Never send account details by message."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "SMS-ലെ ലിങ്കിൽ ഒരിക്കലും അമർത്തരുത്. ലിങ്ക് വഴി വിവരങ്ങൾ പുതുക്കാൻ ബാങ്കുകൾ പറയില്ല.",
+    "en": "Never tap a link in a text. Banks never ask you to update details by link."
+  }
+}
