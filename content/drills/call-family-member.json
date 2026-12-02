@@ -1,0 +1,32 @@
+{
+  "id": "call-family-member",
+  "title": { "ml": "കുടുംബാംഗത്തെ വിളിക്കുക", "en": "Call a family member" },
+  "app": "phone",
+  "steps": [
+    {
+      "target": "key-9",
+      "hint": { "ml": "9 അമർത്തുക.", "en": "Tap 9. The number shows at the top." }
+    },
+    {
+      "target": "key-8",
+      "hint": { "ml": "8 അമർത്തുക.", "en": "Tap 8." }
+    },
+    {
+      "target": "key-4",
+      "hint": { "ml": "4 അമർത്തുക.", "en": "Tap 4." }
+    },
+    {
+      "target": "key-7",
+      "hint": { "ml": "7 അമർത്തുക.", "en": "Tap 7." }
+    },
+    {
+      "target": "key-0",
+      "hint": { "ml": "0 അമർത്തുക.", "en": "Tap 0. This practice number is 98470." }
+    },
+    {
+      "target": "call",
+      "hint": { "ml": "\"Call\" അമർത്തുക. വിളിക്കുന്നു എന്ന് കാണിക്കും.", "en": "Tap \"Call\". The screen says Calling." }
+    }
+  ],
+  "todoReview": true
+}
