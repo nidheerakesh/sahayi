@@ -1,0 +1,16 @@
+{
+  "id": "open-messages",
+  "title": { "ml": "മെസേജുകൾ തുറക്കുക", "en": "Open your messages" },
+  "app": "home",
+  "steps": [
+    {
+      "target": "app-messages",
+      "hint": { "ml": "\"Messages\" അമർത്തുക. സന്ദേശങ്ങളുടെ പട്ടിക തുറക്കും.", "en": "Tap \"Messages\". Your message list opens." }
+    },
+    {
+      "target": "thread-ravi",
+      "hint": { "ml": "\"Ravi\" അമർത്തുക. സംഭാഷണം തുറക്കും.", "en": "Tap \"Ravi\". The conversation opens." }
+    }
+  ],
+  "todoReview": true
+}
