@@ -1,52 +1,29 @@
 import { useEffect, useState } from 'react';
 import type { CSSProperties } from 'react';
-import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
+import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import Dots from '../../components/Dots';
 import Icon from '../../components/Icon';
 import LangText from '../../components/LangText';
+import ListenButton from '../../components/ListenButton';
 import Screen from '../../components/Screen';
-import { lessonById } from '../../lib/content';
-import { tr, useT } from '../../lib/i18n';
-import { useSettings, useStore } from '../../store';
-import type { Lesson, LessonType, Mark, Step } from '../../types/content';
-import { speak, stop } from './listen';
+import { lessonById, symbolById, symbols } from '../../lib/content';
+import { speak, stop } from '../../lib/audio';
+import { useT } from '../../lib/i18n';
+import { useStore } from '../../store';
+import type { Lesson, LessonType, Mark, Step, SymbolEntry } from '../../types/content';
+import SafetyScenario from './types/SafetyScenario';
+import SymbolQuiz from './types/SymbolQuiz';
+import ChallengeNote from './types/Challenge';
+import { Btn, Finished, HomeLink, clamp } from './types/shared';
 import './player.css';
 
-const supported: LessonType[] = ['guide', 'review'];
+const supported: LessonType[] = ['guide', 'review', 'challenge'];
 
 const imageUrls = import.meta.glob('../../../content/**/*.{svg,png,jpg,jpeg,webp}', {
   eager: true,
   query: '?url',
   import: 'default',
 }) as Record<string, string>;
-
-const clamp = (n: number, last: number): number => Math.max(0, Math.min(n, last));
-
-type BtnProps = {
-  k: string;
-  icon: string;
-  variant?: 'primary' | 'secondary';
-  testId: string;
-  onClick: () => void;
-};
-
-function Btn({ k, icon, variant = 'secondary', testId, onClick }: BtnProps) {
-  return (
-    <button type="button" className={`big ${variant}`} data-testid={testId} onClick={onClick}>
-      <Icon name={icon} />
-      <LangText className="big-t" k={k} />
-    </button>
-  );
-}
-
-function HomeLink() {
-  return (
-    <Link to="/" className="big primary" data-testid="home">
-      <Icon name="home" />
-      <LangText className="big-t" k="nav.home" />
-    </Link>
-  );
-}
 
 function Pointer({ m }: { m: Mark }) {
   const pos: CSSProperties = { left: `${m.x}%`, top: `${m.y}%` };
@@ -82,16 +59,16 @@ function ComingSoon() {
   );
 }
 
-type GuideProps = { lesson: Lesson; steps: Step[] };
+type GuideProps = { lesson: Lesson; steps: Step[]; challenge?: boolean };
 
-function Guide({ lesson, steps }: GuideProps) {
+function Guide({ lesson, steps, challenge }: GuideProps) {
   const t = useT();
-  const st = useSettings();
   const id = lesson.id;
   const stored = useStore((s) => s.progress.lessons[id]);
   const openLesson = useStore((s) => s.openLesson);
   const setStep = useStore((s) => s.setStep);
   const completeLesson = useStore((s) => s.completeLesson);
+  const setChallenge = useStore((s) => s.setChallenge);
   const last = steps.length - 1;
   const [i, setI] = useState(() => clamp(stored?.step ?? 0, last));
   const [why, setWhy] = useState(false);
@@ -112,6 +89,7 @@ function Guide({ lesson, steps }: GuideProps) {
   const finish = () => {
     stop();
     completeLesson(id, (stored?.stars ?? 0) + 1);
+    if (challenge) setChallenge(id, { done: true });
     setFinished(true);
   };
 
@@ -122,20 +100,16 @@ function Guide({ lesson, steps }: GuideProps) {
 
   const step = steps[i];
   const img = step.image ? imageUrls[`../../../content/${step.image}`] : undefined;
-  const lang = st.lang === 'en' ? 'en' : 'ml';
 
-  const listen = () => speak(tr(step.text, lang, st), lang);
+  const repeat = () => {
+    void speak({ lesson: id, step: i, lang: t.lang, text: step.text });
+  };
 
   if (finished) {
     return (
-      <Screen title={lesson.title}>
-        <LangText as="h2" k="player.finishedTitle" />
-        <LangText as="p" k="player.finishedText" />
-        <div className="player-row">
-          <Btn k="player.again" icon="replay" testId="again" onClick={again} />
-          <HomeLink />
-        </div>
-      </Screen>
+      <Finished lesson={lesson} onAgain={again}>
+        {challenge ? <ChallengeNote id={id} /> : null}
+      </Finished>
     );
   }
 
@@ -155,8 +129,10 @@ function Guide({ lesson, steps }: GuideProps) {
       <LangText as="p" className="player-step" text={step.text} />
 
       <div className="player-row">
-        <Btn k="player.listen" icon="volume_up" testId="listen" onClick={listen} />
-        <Btn k="player.repeat" icon="restart_alt" testId="repeat" onClick={listen} />
+        <div>
+          <ListenButton key={i} lesson={id} step={i} text={step.text} />
+        </div>
+        <Btn k="player.repeat" icon="restart_alt" testId="repeat" onClick={repeat} />
       </div>
 
       {step.why ? (
@@ -171,7 +147,13 @@ function Guide({ lesson, steps }: GuideProps) {
         {i < last ? (
           <Btn k="player.next" icon="arrow_forward" variant="primary" testId="next" onClick={() => go(i + 1)} />
         ) : (
-          <Btn k="player.done" icon="check_circle" variant="primary" testId="done" onClick={finish} />
+          <Btn
+            k={challenge ? 'player.challengeDone' : 'player.done'}
+            icon="check_circle"
+            variant="primary"
+            testId="done"
+            onClick={finish}
+          />
         )}
       </div>
 
@@ -188,7 +170,14 @@ export default function Player() {
   const { id = '' } = useParams();
   const lesson = lessonById(id);
   if (!lesson) return <Missing />;
+  if (lesson.type === 'symbol-quiz') {
+    const items = (lesson.quiz?.symbols ?? []).map((x) => symbolById(x)).filter((x): x is SymbolEntry => !!x);
+    return items.length ? <SymbolQuiz key={lesson.id} lesson={lesson} items={items} pool={symbols} /> : <ComingSoon />;
+  }
+  if (lesson.type === 'safety-scenario') {
+    return lesson.scenario ? <SafetyScenario key={lesson.id} lesson={lesson} sc={lesson.scenario} /> : <ComingSoon />;
+  }
   const steps = lesson.steps ?? [];
   if (!supported.includes(lesson.type) || steps.length === 0) return <ComingSoon />;
-  return <Guide key={lesson.id} lesson={lesson} steps={steps} />;
+  return <Guide key={lesson.id} lesson={lesson} steps={steps} challenge={lesson.type === 'challenge'} />;
 }

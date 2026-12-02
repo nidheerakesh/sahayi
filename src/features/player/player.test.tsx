@@ -47,11 +47,13 @@ const { fx } = vi.hoisted(() => {
 
 vi.mock('../../lib/content', () => ({
   lessonById: (id: string) => fx[id] as Lesson | undefined,
+  symbolById: () => undefined,
+  symbols: [],
 }));
 
-const speak = vi.fn();
-vi.mock('./listen', () => ({
-  speak: (...a: unknown[]) => speak(...a),
+const speak = vi.fn<(req: unknown) => Promise<string>>(async () => 'file');
+vi.mock('../../lib/audio', () => ({
+  speak: (req: unknown) => speak(req),
   stop: vi.fn(),
 }));
 
@@ -142,7 +144,24 @@ describe('lesson player', () => {
   it('listen speaks the current step in the active language', () => {
     renderAt('/lesson/g1');
     fireEvent.click(screen.getByTestId('listen'));
-    expect(speak).toHaveBeenLastCalledWith('First step', 'en');
+    expect(speak).toHaveBeenLastCalledWith({
+      lesson: 'g1',
+      step: 0,
+      lang: 'en',
+      text: { ml: 'First step', en: 'First step' },
+    });
+  });
+
+  it('repeat speaks the current step again', () => {
+    renderAt('/lesson/g1');
+    fireEvent.click(screen.getByTestId('next'));
+    fireEvent.click(screen.getByTestId('repeat'));
+    expect(speak).toHaveBeenLastCalledWith({
+      lesson: 'g1',
+      step: 1,
+      lang: 'en',
+      text: { ml: 'Second step', en: 'Second step' },
+    });
   });
 
   it('shows a calm message and Home for an unknown id', () => {
