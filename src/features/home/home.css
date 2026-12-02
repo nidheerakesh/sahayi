@@ -1,0 +1,49 @@
+.home-continue .big-t {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.home-tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap);
+}
+
+.home-tile {
+  flex-direction: column;
+  min-height: 104px;
+  padding: 12px 4px;
+  overflow-wrap: anywhere;
+}
+
+.home-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: var(--gap);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.home-card h2 {
+  margin: 0;
+}
+
+.home-card-name {
+  margin: 0;
+  font-weight: 700;
+}
+
+.home-card .big {
+  width: auto;
+  align-self: stretch;
+}
+
+.home-reassure {
+  margin: 0;
+  text-align: center;
+  color: var(--muted);
+}

@@ -188,5 +188,18 @@
   "safety.intro": "അഞ്ച് നിയമങ്ങൾ. പതുക്കെ വായിക്കുക. ഇവിടെ ഒന്നും ഫോണിനെ കേടാക്കില്ല.",
   "safety.scenarios": "വ്യാജ മെസേജുകൾ വെച്ച് പരിശീലിക്കുക",
   "safety.none": "പരിശീലന പാഠങ്ങൾ ഉടൻ ഇവിടെ വരും.",
-  "safety.symbols": "അറിയേണ്ട അപകട ചിഹ്നങ്ങൾ"
+  "safety.symbols": "അറിയേണ്ട അപകട ചിഹ്നങ്ങൾ",
+  "home.continue": "തുടരുക",
+  "home.practice": "പരിശീലിക്കുക",
+  "home.refresh": "പുതുക്കുക:",
+  "home.tile.learn": "പഠിക്കാം",
+  "home.tile.symbols": "ചിഹ്നങ്ങൾ",
+  "home.tile.practice": "പരിശീലനം",
+  "home.tile.cheatsheet": "എന്റെ ചുരുക്കക്കുറിപ്പ്",
+  "home.tile.safety": "സുരക്ഷിതരായിരിക്കുക",
+  "home.tile.help": "സഹായം ചോദിക്കുക",
+  "home.tile.settings": "ക്രമീകരണങ്ങൾ",
+  "home.daily": "ഇന്നത്തെ ചിഹ്നം",
+  "home.daily.more": "ഈ ചിഹ്നം കാണുക",
+  "home.reassure": "ഇവിടെ ഒന്നും കേടാകില്ല."
 }

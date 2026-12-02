@@ -188,5 +188,18 @@
   "safety.intro": "Five rules. Read them slowly. Nothing here can hurt your phone.",
   "safety.scenarios": "Practise with fake messages",
   "safety.none": "Practice lessons will appear here soon.",
-  "safety.symbols": "Danger signs to know"
+  "safety.symbols": "Danger signs to know",
+  "home.continue": "Continue",
+  "home.practice": "Practice",
+  "home.refresh": "Refresh:",
+  "home.tile.learn": "Learn",
+  "home.tile.symbols": "Symbols",
+  "home.tile.practice": "Practice",
+  "home.tile.cheatsheet": "My Cheat Sheet",
+  "home.tile.safety": "Stay Safe",
+  "home.tile.help": "Ask for Help",
+  "home.tile.settings": "Settings",
+  "home.daily": "Symbol of the day",
+  "home.daily.more": "See this symbol",
+  "home.reassure": "You can't break anything here."
 }
