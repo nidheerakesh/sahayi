@@ -1,0 +1,119 @@
+{
+  "id": "l5-fix-common-problems",
+  "level": 5,
+  "module": "fix",
+  "order": 15,
+  "type": "guide",
+  "title": {
+    "ml": "സാധാരണ പ്രശ്നങ്ങൾ പരിഹരിക്കാം",
+    "en": "Fix common problems"
+  },
+  "summary": {
+    "ml": "{address}, ശബ്ദമില്ല, ഇന്റർനെറ്റില്ല, സ്ക്രീൻ പ്രതികരിക്കുന്നില്ല എന്നീ പ്രശ്നങ്ങൾക്ക് ഇത് ചെയ്യുക.",
+    "en": "{address}, try these steps when there is no sound, no internet or a frozen screen."
+  },
+  "icon": "build",
+  "requires": [
+    "l5-restart-phone"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! മിക്ക ഫോൺ പ്രശ്നങ്ങൾക്കും ലളിതമായ പരിഹാരമുണ്ട്. ശാന്തമായിരിക്കുക.",
+        "en": "Hello {address}! Most phone problems have a simple fix. Stay calm."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ശബ്ദമില്ലെങ്കിൽ: വശത്തെ വോളിയം അപ്പ് ബട്ടൺ അമർത്തുക.",
+        "en": "No sound: press the volume up button on the side."
+      },
+      "image": "images/l5-fix-common-problems/step3.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 44.3,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "പലപ്പോഴും ഫോൺ സൈലന്റ് ആയിരിക്കും.",
+        "en": "Often the phone was only on silent."
+      }
+    },
+    {
+      "text": {
+        "ml": "ശബ്ദം വന്നില്ലെങ്കിൽ: ക്വിക്ക് ടൈലുകളിലെ മണി ടൈൽ അമർത്തുക.",
+        "en": "Still no sound: tap the bell tile in the quick tiles to turn sound on."
+      },
+      "image": "images/l5-fix-common-problems/step4.svg",
+      "mark": {
+        "x": 37.0,
+        "y": 29.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "ഇന്റർനെറ്റില്ലെങ്കിൽ: താഴേക്ക് വലിച്ച് \"Airplane mode\" ടൈൽ രണ്ട് തവണ അമർത്തുക.",
+        "en": "No internet: swipe down and tap the \"Airplane mode\" tile twice."
+      },
+      "image": "images/l5-fix-common-problems/step5.svg",
+      "mark": {
+        "x": 51.0,
+        "y": 29.3,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "ഓണും ഓഫും ആക്കിയാൽ ഫോൺ വീണ്ടും സിഗ്നൽ തിരയും.",
+        "en": "Turning it on and off makes the phone look for a signal again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഇപ്പോഴും ഇല്ലെങ്കിൽ: വീട്ടിൽ \"Wi-Fi\" ടൈൽ നീലയാണോ എന്ന് നോക്കുക.",
+        "en": "Still no internet: check that the \"Wi-Fi\" tile is blue at home."
+      },
+      "image": "images/l5-fix-common-problems/step6.svg",
+      "mark": {
+        "x": 37.0,
+        "y": 17.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "സ്ക്രീൻ പ്രതികരിക്കുന്നില്ലെങ്കിൽ: Power ബട്ടൺ പത്ത് സെക്കൻഡ് അമർത്തിപ്പിടിക്കുക.",
+        "en": "Frozen screen: press and hold the Power button for ten seconds."
+      },
+      "image": "images/l5-fix-common-problems/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 36.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോൺ തനിയെ റീസ്റ്റാർട്ട് ആകും. പേര് വരുന്നത് വരെ കാത്തിരിക്കുക.",
+        "en": "The phone restarts by itself. Wait for the brand name to show."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഇനിയും ശരിയായില്ലേ? വീട്ടിലുള്ളവരെ വിളിക്കുക. നന്നായി ശ്രമിച്ചു, {address}.",
+        "en": "Still stuck? Call a family member. You did your best, {address}."
+      }
+    }
+  ]
+}
