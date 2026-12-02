@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { CSSProperties } from 'react';
-import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
+import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import Dots from '../../components/Dots';
 import Icon from '../../components/Icon';
 import LangText from '../../components/LangText';
@@ -10,6 +10,7 @@ import { tr, useT } from '../../lib/i18n';
 import { useSettings, useStore } from '../../store';
 import type { Lesson, LessonType, Mark, Step } from '../../types/content';
 import { speak, stop } from './listen';
+import { Btn, HomeLink, clamp } from './types/shared';
 import './player.css';
 
 const supported: LessonType[] = ['guide', 'review'];
@@ -19,34 +20,6 @@ const imageUrls = import.meta.glob('../../../content/**/*.{svg,png,jpg,jpeg,webp
   query: '?url',
   import: 'default',
 }) as Record<string, string>;
-
-const clamp = (n: number, last: number): number => Math.max(0, Math.min(n, last));
-
-type BtnProps = {
-  k: string;
-  icon: string;
-  variant?: 'primary' | 'secondary';
-  testId: string;
-  onClick: () => void;
-};
-
-function Btn({ k, icon, variant = 'secondary', testId, onClick }: BtnProps) {
-  return (
-    <button type="button" className={`big ${variant}`} data-testid={testId} onClick={onClick}>
-      <Icon name={icon} />
-      <LangText className="big-t" k={k} />
-    </button>
-  );
-}
-
-function HomeLink() {
-  return (
-    <Link to="/" className="big primary" data-testid="home">
-      <Icon name="home" />
-      <LangText className="big-t" k="nav.home" />
-    </Link>
-  );
-}
 
 function Pointer({ m }: { m: Mark }) {
   const pos: CSSProperties = { left: `${m.x}%`, top: `${m.y}%` };
