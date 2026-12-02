@@ -16,6 +16,7 @@ const tiles = [
   { name: 'cheatsheet', to: '/cheatsheet', icon: 'sticky_note_2' },
   { name: 'safety', to: '/safety', icon: 'shield' },
   { name: 'help', to: '/help', icon: 'support_agent' },
+  { name: 'challenges', to: '/challenges', icon: 'military_tech' },
   { name: 'settings', to: '/settings', icon: 'settings' },
 ];
 
