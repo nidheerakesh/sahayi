@@ -1,0 +1,109 @@
+{
+  "id": "l5-play-store-update",
+  "level": 5,
+  "module": "apps",
+  "order": 8,
+  "type": "guide",
+  "title": {
+    "ml": "ആപ്പുകൾ അപ്ഡേറ്റ് ചെയ്യുക",
+    "en": "Update your apps"
+  },
+  "summary": {
+    "ml": "{address}, ആപ്പുകൾ പുതിയതും സുരക്ഷിതവുമായി നിലനിർത്താം.",
+    "en": "{address}, keep your apps fresh and safe."
+  },
+  "icon": "system_update",
+  "requires": [
+    "l5-play-store-install"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! അപ്ഡേറ്റുകൾ തകരാറുകൾ മാറ്റി ആപ്പുകൾ സുരക്ഷിതമാക്കും.",
+        "en": "Hello {address}! Updates bring fixes and make apps safer."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Play Store\" ആപ്പ് തുറക്കുക.",
+        "en": "Open the \"Play Store\" app."
+      },
+      "image": "images/l5-play-store-update/step3.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 29.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിൽ വലത് വശത്തെ വൃത്താകൃതിയിലുള്ള പ്രൊഫൈൽ ചിത്രത്തിൽ അമർത്തുക.",
+        "en": "Tap your round profile picture at the top right."
+      },
+      "image": "images/l5-play-store-update/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 12.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Manage apps & device\" അമർത്തുക. പുതിയ പേജ് തുറക്കും.",
+        "en": "Tap \"Manage apps & device\". A new page opens."
+      },
+      "image": "images/l5-play-store-update/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 34.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Updates available\" നോക്കുക. കണ്ടാൽ അതിൽ അമർത്തുക.",
+        "en": "Look for \"Updates available\". Tap it if you see it."
+      },
+      "image": "images/l5-play-store-update/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "പഴയ ആപ്പുകളിൽ തട്ടിപ്പുകാർ ഉപയോഗിക്കുന്ന പഴുതുകൾ ഉണ്ടാകാം. അപ്ഡേറ്റ് അവ അടയ്ക്കും.",
+        "en": "Old apps can have holes that scammers use. Updates close them."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Update all\" അമർത്തുക. ഓരോ ആപ്പിനും പുരോഗതി ബാർ കാണും.",
+        "en": "Tap \"Update all\". Each app shows a progress bar."
+      },
+      "image": "images/l5-play-store-update/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 81.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"All apps up to date\" എന്ന് വരുന്നത് വരെ കാത്തിരിക്കുക. Wi-Fi ൽ ചെയ്യുന്നതാണ് നല്ലത്.",
+        "en": "Wait until it says \"All apps up to date\". It is best on Wi-Fi."
+      }
+    }
+  ]
+}
