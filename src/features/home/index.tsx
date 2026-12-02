@@ -2,7 +2,8 @@ import { Link } from 'react-router-dom';
 import Icon from '../../components/Icon';
 import LangText from '../../components/LangText';
 import Screen from '../../components/Screen';
-import { lessons } from '../../lib/content';
+import { lessonById, lessons } from '../../lib/content';
+import { dueReviews } from '../../lib/review';
 import { nextLesson } from '../../lib/unlock';
 import { useProgress } from '../../store';
 import './home.css';
@@ -20,6 +21,9 @@ const tiles = [
 export default function Home() {
   const progress = useProgress();
   const next = nextLesson(lessons, progress.lessons);
+  const review = dueReviews(progress.lessons, Date.now())
+    .map((id) => lessonById(id))
+    .find((l) => l !== undefined);
 
   return (
     <Screen>
@@ -39,6 +43,15 @@ export default function Home() {
           </span>
         </Link>
       )}
+      {review ? (
+        <Link to={`/lesson/${review.id}`} className="big secondary" data-testid="review-due">
+          <Icon name="refresh" />
+          <span className="big-t">
+            <LangText k="home.refresh" />
+            <LangText text={review.title} />
+          </span>
+        </Link>
+      ) : null}
       <div className="home-tiles">
         {tiles.map((x) => (
           <Link key={x.name} to={x.to} className="big secondary home-tile" data-testid={`tile-${x.name}`}>

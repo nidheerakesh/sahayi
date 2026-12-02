@@ -32,3 +32,21 @@ describe('continue', () => {
     expect(screen.getByTestId('continue')).toHaveAttribute('href', '/practice');
   });
 });
+
+describe('review prompt', () => {
+  const day = 86400000;
+
+  it('is hidden when nothing is due yet', () => {
+    useStore.getState().completeLesson(lessons[0].id, 3, Date.now());
+    renderHome();
+    expect(screen.queryByTestId('review-due')).not.toBeInTheDocument();
+  });
+
+  it('shows a Refresh button for a lesson whose review is due', () => {
+    const id = lessons[0].id;
+    useStore.getState().completeLesson(id, 3, Date.now() - 2 * day);
+    renderHome();
+    expect(screen.getByTestId('review-due')).toHaveAttribute('href', `/lesson/${id}`);
+    expect(screen.getByTestId('review-due')).toHaveTextContent('Refresh:');
+  });
+});
