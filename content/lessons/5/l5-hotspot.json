@@ -1,0 +1,126 @@
+{
+  "id": "l5-hotspot",
+  "level": 5,
+  "module": "connect",
+  "order": 3,
+  "type": "guide",
+  "title": {
+    "ml": "ഹോട്ട്സ്പോട്ട് ഉപയോഗിക്കാം",
+    "en": "Share internet with a hotspot"
+  },
+  "summary": {
+    "ml": "{address}, നിങ്ങളുടെ ഫോണിലെ ഇന്റർനെറ്റ് വീട്ടിലെ ഒരാൾക്ക് നൽകാം.",
+    "en": "{address}, let a family member use your phone's internet."
+  },
+  "icon": "wifi_tethering",
+  "requires": [
+    "l5-connect-wifi"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ഹോട്ട്സ്പോട്ട് വഴി മറ്റൊരു ഫോണിന് നിങ്ങളുടെ ഡാറ്റ ഉപയോഗിക്കാം.",
+        "en": "Hello {address}! A hotspot lets another phone use your mobile data."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Settings\" ആപ്പ് തുറക്കുക.",
+        "en": "Open the \"Settings\" app."
+      },
+      "image": "images/l5-hotspot/step3.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 53.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Network & internet\" അമർത്തുക.",
+        "en": "Tap \"Network & internet\"."
+      },
+      "image": "images/l5-hotspot/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Hotspot & tethering\" അമർത്തുക. ചെറിയ പട്ടിക തുറക്കും.",
+        "en": "Tap \"Hotspot & tethering\". A short list opens."
+      },
+      "image": "images/l5-hotspot/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 45.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Wi-Fi hotspot\" അമർത്തുക. ഹോട്ട്സ്പോട്ട് പേജ് തുറക്കും.",
+        "en": "Tap \"Wi-Fi hotspot\". The hotspot page opens."
+      },
+      "image": "images/l5-hotspot/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "സ്വിച്ച് ഓണാക്കുക. ഇപ്പോൾ ഫോൺ മൊബൈൽ ഡാറ്റ പങ്കിടുന്നു.",
+        "en": "Turn the switch on. Your phone now shares its mobile data."
+      },
+      "image": "images/l5-hotspot/step7.svg",
+      "mark": {
+        "x": 64.5,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "പങ്കിടുമ്പോൾ നിങ്ങളുടെ ഡാറ്റ പ്ലാൻ തീരും. കുറച്ച് സമയം മാത്രം ഉപയോഗിക്കുക.",
+        "en": "Sharing uses your mobile data plan, so use it only for short times."
+      }
+    },
+    {
+      "text": {
+        "ml": "അവർ അവരുടെ ഫോണിൽ നിങ്ങളുടെ ഫോണിന്റെ പേര് തിരഞ്ഞെടുക്കട്ടെ.",
+        "en": "Let your family member pick your phone name on their phone."
+      }
+    },
+    {
+      "text": {
+        "ml": "കഴിഞ്ഞാൽ സ്വിച്ച് ഓഫ് ചെയ്യുക. പങ്കിടൽ നിലയ്ക്കും.",
+        "en": "When done, turn the switch off. The sharing stops."
+      },
+      "image": "images/l5-hotspot/step9.svg",
+      "mark": {
+        "x": 64.5,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "ഓണാക്കി വച്ചാൽ ബാറ്ററിയും ഡാറ്റയും തീരും.",
+        "en": "Leaving it on drains the battery and your data."
+      }
+    }
+  ]
+}
