@@ -5,6 +5,7 @@ import Screen from '../../components/Screen';
 import { lessons } from '../../lib/content';
 import { nextLesson } from '../../lib/unlock';
 import { useProgress } from '../../store';
+import './home.css';
 
 const tiles = [
   { name: 'learn', to: '/learn', icon: 'school' },

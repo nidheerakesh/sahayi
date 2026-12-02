@@ -1,0 +1,18 @@
+.home-continue .big-t {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.home-tiles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
+}
+
+.home-tile {
+  flex-direction: column;
+  min-height: 104px;
+  padding: 12px 8px;
+}
