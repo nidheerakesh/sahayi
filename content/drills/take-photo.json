@@ -1,0 +1,16 @@
+{
+  "id": "take-photo",
+  "title": { "ml": "ഫോട്ടോ എടുക്കുക", "en": "Take a photo" },
+  "app": "home",
+  "steps": [
+    {
+      "target": "app-camera",
+      "hint": { "ml": "\"Camera\" അമർത്തുക.", "en": "Tap \"Camera\". The camera opens." }
+    },
+    {
+      "target": "shutter",
+      "hint": { "ml": "വലിയ വൃത്തം (ഷട്ടർ) അമർത്തുക. ഫോട്ടോ എടുക്കും.", "en": "Tap the big circle (shutter). A photo is taken." }
+    }
+  ],
+  "todoReview": true
+}
