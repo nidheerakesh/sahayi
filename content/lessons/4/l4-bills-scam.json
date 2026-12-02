@@ -1,0 +1,70 @@
+{
+  "id": "l4-bills-scam",
+  "level": 4,
+  "module": "bills",
+  "order": 9,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "ഇന്ന് രാത്രി വൈദ്യുതി വിച്ഛേദിക്കും",
+    "en": "Power will be cut tonight"
+  },
+  "summary": {
+    "ml": "{address}, ഇന്ന് രാത്രി വൈദ്യുതി പോകും എന്ന് ഒരു സന്ദേശം. എന്ത് ചെയ്യും?",
+    "en": "{address}, a message says your power will be cut tonight. What do you do?"
+  },
+  "icon": "warning",
+  "requires": [
+    "l4-bill-mobile-recharge"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "sms",
+    "from": {
+      "ml": "ELEC-ALERT (അറിയാത്ത അയച്ചയാൾ)",
+      "en": "ELEC-ALERT (unknown sender)"
+    },
+    "message": {
+      "ml": "ബിൽ അടയ്ക്കാത്തതിനാൽ ഇന്ന് രാത്രി 9:30 ന് വൈദ്യുതി വിച്ഛേദിക്കും. ഇപ്പോൾ 90000 00000 ൽ വിളിക്കുക.",
+      "en": "Your power will be cut tonight 9:30 pm for unpaid bill. Call 90000 00000 now."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "വൈദ്യുതി പോകാതിരിക്കാൻ ഉടൻ ആ നമ്പറിൽ വിളിക്കും",
+          "en": "Call the number quickly to save the power"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "തട്ടിപ്പുകാർ ഭയവും തിടുക്കവും ഉപയോഗിക്കും. വിളിച്ചാൽ അവരുടെ കൈയിലാകും.",
+          "en": "Scammers use fear and hurry. Calling puts you in their hands."
+        }
+      },
+      {
+        "text": {
+          "ml": "വിളിക്കില്ല. ഔദ്യോഗിക ആപ്പിൽ ബിൽ നോക്കും, അല്ലെങ്കിൽ കുടുംബത്തോട് ചോദിക്കും",
+          "en": "Do not call. Check the bill in the official app, or ask family"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. ഔദ്യോഗിക ആപ്പിലെ ബിൽ സത്യം പറയും. പിന്നെ സന്ദേശം ഡിലീറ്റ് ചെയ്യാം.",
+          "en": "Well done. Your bill in the official app tells the truth. Then you can delete the message."
+        }
+      },
+      {
+        "text": {
+          "ml": "കൺസ്യൂമർ നമ്പറും ബാങ്ക് വിവരങ്ങളും മറുപടി അയയ്ക്കും",
+          "en": "Reply with my consumer number and bank details"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ബാങ്ക് വിവരങ്ങൾ സന്ദേശത്തിൽ അയയ്ക്കരുത്. ഇത് തട്ടിപ്പുകാരനെയാണ് സഹായിക്കുക.",
+          "en": "Never send bank details in a message. This helps the scammer, not you."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "ഇന്ന് രാത്രി വൈദ്യുതി പോകും എന്ന സന്ദേശം തട്ടിപ്പാണ്. ഔദ്യോഗിക ആപ്പിൽ മാത്രം നോക്കുക.",
+    "en": "A message saying power is cut tonight is a trick. Check only in the official app."
+  }
+}
