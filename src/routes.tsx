@@ -28,6 +28,7 @@ export const routes: RouteObject[] = [
   { path: '/help', element: <Help /> },
   { path: '/settings', element: <Settings /> },
   { path: '/certificate/:level', element: <Challenges /> },
+  { path: '/challenges', element: <Challenges /> },
   { path: '/family', element: <Family /> },
   ...(Author ? [{ path: '/author', element: <Suspense><Author /></Suspense> }] : []),
   { path: '*', element: <Home /> },
