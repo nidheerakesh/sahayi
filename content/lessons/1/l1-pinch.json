@@ -32,12 +32,12 @@
     },
     {
       "text": {
-        "ml": "\"Photos\" അല്ലെങ്കിൽ \"Gallery\" ആപ്പ് തുറക്കുക. ചെറിയ ചിത്രങ്ങൾ കാണാം.",
-        "en": "Open the \"Photos\" or \"Gallery\" app. You will see small pictures."
+        "ml": "\"Gallery\" ആപ്പ് തുറക്കുക. ചെറിയ ചിത്രങ്ങൾ കാണാം.",
+        "en": "Open the \"Gallery\" app. You will see small pictures."
       },
       "why": {
-        "ml": "ചിത്രങ്ങൾ ഇല്ലെങ്കിൽ ആദ്യം വീട്ടിലുള്ളവരോട് ഒരെണ്ണം എടുക്കാൻ പറയുക.",
-        "en": "If there are no pictures, ask family to take one for you first."
+        "ml": "ചില ഫോണുകളിൽ ഇതിന്റെ പേര് \"Photos\" എന്നാണ്. ചിത്രമില്ലെങ്കിൽ വീട്ടിലുള്ളവരോട് ഒന്നെടുക്കാൻ പറയുക.",
+        "en": "Some phones call it \"Photos\". With no pictures, ask family to take one first."
       }
     },
     {
