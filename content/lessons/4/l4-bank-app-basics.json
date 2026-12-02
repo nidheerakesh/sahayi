@@ -1,0 +1,127 @@
+{
+  "id": "l4-bank-app-basics",
+  "level": 4,
+  "module": "bank",
+  "order": 10,
+  "type": "guide",
+  "title": {
+    "ml": "ബാങ്ക് ആപ്പ് അടിസ്ഥാനങ്ങൾ",
+    "en": "Bank app basics"
+  },
+  "summary": {
+    "ml": "{address}, ബാലൻസും അവസാന പേയ്മെന്റുകളും നോക്കി ലോഗൗട്ട് ചെയ്യാം.",
+    "en": "{address}, see your balance and last payments, then log out."
+  },
+  "icon": "account_balance",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ബാലൻസ് നോക്കി സുരക്ഷിതമായി ലോഗൗട്ട് ചെയ്യാം.",
+        "en": "Hello {address}! We will look at your balance and log out safely."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "നിങ്ങളുടെ ബാങ്ക് ആപ്പ് തുറക്കുക. ഏതാണെന്ന് കുടുംബം കാണിച്ചുതരും.",
+        "en": "Open your bank app. Family can show you which one."
+      },
+      "image": "images/l4-bank-app-basics/step3.svg",
+      "mark": {
+        "x": 52,
+        "y": 29,
+        "r": 8,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "സൈൻ ഇൻ ചോദിച്ചാൽ കുടുംബത്തോട് സഹായം ചോദിക്കുക. രഹസ്യ കോഡ് ഒരിക്കലും പങ്കുവയ്ക്കരുത്.",
+        "en": "If the app asks to sign in, ask family to help. Never share your secret code."
+      },
+      "why": {
+        "ml": "രഹസ്യ കോഡ് നിങ്ങൾക്ക് മാത്രമുള്ളതാണ്. ബാങ്ക് ജീവനക്കാർക്ക് അത് വേണ്ട.",
+        "en": "Your secret code is only for you. Bank staff never need it."
+      }
+    },
+    {
+      "text": {
+        "ml": "ചെറിയ കണ്ണ് ചിഹ്നത്തിൽ തൊടുക. ബാലൻസ് കാണും.",
+        "en": "Tap the small eye icon. Your balance appears."
+      },
+      "image": "images/l4-bank-app-basics/step5.svg",
+      "mark": {
+        "x": 62,
+        "y": 23.3,
+        "r": 8,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "ഇപ്പോൾ ബാങ്കിൽ നിങ്ങൾക്കുള്ള പണമാണ് ബാലൻസ്.",
+        "en": "Balance is the money you have in the bank right now."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Mini statement\" അമർത്തുക. അവസാനത്തെ കുറച്ച് പേയ്മെന്റുകൾ കാണും.",
+        "en": "Tap \"Mini statement\". Your last few payments appear."
+      },
+      "image": "images/l4-bank-app-basics/step6.svg",
+      "mark": {
+        "x": 50,
+        "y": 68.3,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "പട്ടിക വായിക്കുക. ഓരോ വരിയിലും തീയതിയും തുകയും കാണും.",
+        "en": "Read the list. Each line shows a date and an amount."
+      },
+      "image": "images/l4-bank-app-basics/step7.svg",
+      "mark": {
+        "x": 50,
+        "y": 24,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലെ മൂന്ന് വരയുള്ള മെനുവിൽ തൊടുക. ഒരു പട്ടിക തുറക്കും.",
+        "en": "Tap the three-line menu at the top. A list opens."
+      },
+      "image": "images/l4-bank-app-basics/step8.svg",
+      "mark": {
+        "x": 34,
+        "y": 11.7,
+        "r": 7,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Log out\" അമർത്തുക. കഴിയുമ്പോഴെല്ലാം ഇത് ചെയ്യുക.",
+        "en": "Tap \"Log out\". Do this every time you finish."
+      },
+      "image": "images/l4-bank-app-basics/step9.svg",
+      "mark": {
+        "x": 51.5,
+        "y": 58.3,
+        "r": 11,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "ലോഗൗട്ട് ചെയ്താൽ ഫോൺ മറ്റൊരാളുടെ കൈയിലായാലും ബാങ്ക് സുരക്ഷിതമാണ്.",
+        "en": "Logging out keeps your bank safe if someone else holds the phone."
+      }
+    }
+  ]
+}
