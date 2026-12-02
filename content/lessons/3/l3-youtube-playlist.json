@@ -1,0 +1,95 @@
+{
+  "id": "l3-youtube-playlist",
+  "level": 3,
+  "module": "youtube",
+  "order": 10,
+  "type": "guide",
+  "title": {
+    "ml": "വീഡിയോ പിന്നീട് കാണാൻ സേവ് ചെയ്യുക",
+    "en": "Save a video for later"
+  },
+  "summary": {
+    "ml": "{address}, ഒരു വീഡിയോ ലിസ്റ്റിൽ സൂക്ഷിച്ച് വീണ്ടും കാണാം.",
+    "en": "{address}, keep a video in a list so you can watch it again."
+  },
+  "icon": "playlist_add",
+  "requires": [
+    "l3-youtube-subscribe"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, പിന്നീട് വീണ്ടും കാണേണ്ട ഒരു വീഡിയോ പ്ലേ ചെയ്യുക.",
+        "en": "{address}, play a video you want to watch again later."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "വീഡിയോയ്ക്ക് താഴെ \"Save\" ബട്ടൺ കണ്ടുപിടിക്കുക.",
+        "en": "Find the \"Save\" button below the video."
+      },
+      "image": "images/l3-youtube-playlist/step3.svg",
+      "mark": {
+        "x": 65.0,
+        "y": 34.0,
+        "r": 11,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Save\" അമർത്തുക. താഴെ നിന്ന് പ്ലേലിസ്റ്റുകളുടെ ലിസ്റ്റ് തുറക്കും.",
+        "en": "Tap \"Save\". A list of playlists opens from the bottom."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Watch later\" അമർത്തി അതിന്റെ പെട്ടിയിൽ ശരി ചിഹ്നം ഇടുക.",
+        "en": "Tap \"Watch later\" to put a tick in its box."
+      },
+      "image": "images/l3-youtube-playlist/step5.svg",
+      "mark": {
+        "x": 34.5,
+        "y": 60.3,
+        "r": 10,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "സേവ് ചെയ്യാൻ \"Done\" അമർത്തുക.",
+        "en": "Tap \"Done\" to save it."
+      }
+    },
+    {
+      "text": {
+        "ml": "പിന്നീട് സ്ക്രീനിന്റെ താഴെ വലതുവശത്തെ \"Library\" അമർത്തുക.",
+        "en": "Later, tap \"Library\" at the bottom right of the screen."
+      },
+      "image": "images/l3-youtube-playlist/step7.svg",
+      "mark": {
+        "x": 64.0,
+        "y": 88.7,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "സേവ് ചെയ്ത എല്ലാ വീഡിയോകളും കാണാൻ \"Watch later\" അമർത്തുക.",
+        "en": "Tap \"Watch later\" to see all your saved videos."
+      },
+      "why": {
+        "ml": "സേവ് ചെയ്ത വീഡിയോകൾ ഇവിടെ കാത്തിരിക്കും, ഒന്നും നഷ്ടപ്പെടില്ല.",
+        "en": "Saved videos wait here, so you never lose them."
+      }
+    }
+  ]
+}
