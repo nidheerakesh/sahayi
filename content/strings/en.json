@@ -77,5 +77,20 @@
   "symbols.missing": "This symbol is not in the picture dictionary.",
   "audio.listen": "Listen",
   "audio.noVoice": "This phone has no Malayalam voice. The text is shown here.",
-  "audio.unsupported": "This phone cannot read text aloud. The text is shown here."
+  "audio.unsupported": "This phone cannot read text aloud. The text is shown here.",
+  "challenges.title": "Challenges and badges",
+  "challenges.list.empty": "No challenges yet.",
+  "challenges.state.confirmed": "Family confirmed",
+  "challenges.state.waiting": "Waiting for family",
+  "challenges.state.notyet": "Not yet",
+  "challenges.badges.title": "Badges",
+  "challenges.levels.title": "Certificates",
+  "challenges.level.btn": "Certificate for Level {n}",
+  "challenges.level.locked": "Finish every lesson in this level to open its certificate.",
+  "challenges.cert.level": "Level {n}",
+  "challenges.cert.body": "{name} has finished every lesson of Level {n}.",
+  "challenges.cert.date": "Completed on {date}",
+  "challenges.cert.print": "Print",
+  "challenges.cert.locked": "This certificate opens when every lesson in Level {n} is finished. Nothing is lost, you can keep going at your own pace.",
+  "challenges.cert.learn": "Go to Learn"
 }
