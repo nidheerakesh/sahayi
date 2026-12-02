@@ -1,0 +1,103 @@
+{
+  "id": "l3-google-search",
+  "level": 3,
+  "module": "search",
+  "order": 1,
+  "type": "guide",
+  "title": {
+    "ml": "Google-ൽ തിരയുക",
+    "en": "Search on Google"
+  },
+  "summary": {
+    "ml": "{address}, കുറച്ച് വാക്കുകൾ ടൈപ്പ് ചെയ്ത് എന്തും ചോദിക്കാം.",
+    "en": "{address}, ask the phone anything by typing a few words."
+  },
+  "icon": "search",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, ഹോം സ്ക്രീനിലെ Google സെർച്ച് ബാർ കണ്ടുപിടിക്കുക.",
+        "en": "{address}, find the Google search bar on the home screen."
+      },
+      "image": "images/l3-google-search/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 78.7,
+        "r": 30,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "സെർച്ച് ബാറിൽ അമർത്തുക. താഴെ കീബോർഡ് തുറക്കും.",
+        "en": "Tap the search bar. The keyboard opens at the bottom."
+      },
+      "image": "images/l3-google-search/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 16.0,
+        "r": 30,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"weather today\" പോലെ കുറച്ച് വാക്കുകൾ ടൈപ്പ് ചെയ്യുക.",
+        "en": "Type a few words, for example \"weather today\"."
+      },
+      "why": {
+        "ml": "ചെറിയ, വ്യക്തമായ വാക്കുകൾക്ക് നല്ല ഉത്തരം കിട്ടും.",
+        "en": "Short, clear words give the best answers."
+      }
+    },
+    {
+      "text": {
+        "ml": "കീബോർഡിലെ ഭൂതക്കണ്ണാടി കീ അമർത്തുക. ഫലങ്ങളുടെ ലിസ്റ്റ് വരും.",
+        "en": "Tap the magnifying glass key on the keyboard. A list of results appears."
+      },
+      "image": "images/l3-google-search/step5.svg",
+      "mark": {
+        "x": 66.5,
+        "y": 85.3,
+        "r": 9,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Sponsored\" എന്ന് എഴുതിയ ഫലങ്ങൾ പരസ്യങ്ങളാണ്. അവ ഒഴിവാക്കി നോക്കുക.",
+        "en": "Results marked \"Sponsored\" are paid adverts. Look past them."
+      },
+      "image": "images/l3-google-search/step6.svg",
+      "mark": {
+        "x": 35.0,
+        "y": 20.0,
+        "r": 12,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "പണം കൊടുത്താൽ ആർക്കും മുകളിൽ വരാം.",
+        "en": "Anyone can pay to appear at the top."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു ഫലത്തിൽ അമർത്തി അതിന്റെ പേജ് തുറക്കുക.",
+        "en": "Tap one result to open its page."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫലങ്ങളുടെ ലിസ്റ്റിലേക്ക് മടങ്ങാൻ Back അമർത്തുക.",
+        "en": "Press Back to return to the list of results."
+      }
+    }
+  ]
+}
