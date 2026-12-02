@@ -1,0 +1,120 @@
+{
+  "id": "l2-whatsapp-share-screen",
+  "level": 2,
+  "module": "whatsapp",
+  "order": 10,
+  "type": "guide",
+  "title": {
+    "ml": "വീഡിയോ കോളിൽ സ്ക്രീൻ പങ്കിടുക",
+    "en": "Share your screen on a video call"
+  },
+  "summary": {
+    "ml": "{address}, കുടുംബത്തിന് സഹായിക്കാൻ നിങ്ങളുടെ സ്ക്രീൻ കാണിച്ചുകൊടുക്കാം.",
+    "en": "{address}, let your family see your screen so they can help."
+  },
+  "icon": "screen_share",
+  "requires": [
+    "l2-whatsapp-video-call"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, അറിയാവുന്ന ഒരു കുടുംബാംഗത്തെ വീഡിയോ കോൾ ചെയ്യുക.",
+        "en": "{address}, start a video call with a family member you know."
+      },
+      "image": "images/l2-whatsapp-share-screen/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 33.3,
+        "r": 24,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "അവർ എടുത്താൽ താഴത്തെ ബട്ടണുകളുടെ നിര നോക്കുക.",
+        "en": "When they answer, look at the row of buttons at the bottom."
+      },
+      "image": "images/l2-whatsapp-share-screen/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 82.5,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു ഫോണും അമ്പടയാളവും പോലുള്ള \"Share\" ബട്ടണിൽ അമർത്തുക.",
+        "en": "Tap the \"Share\" button. It looks like a phone with an arrow."
+      },
+      "image": "images/l2-whatsapp-share-screen/step4.svg",
+      "mark": {
+        "x": 60.0,
+        "y": 82.5,
+        "r": 13,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "എന്ത് സംഭവിക്കും എന്ന് ഒരു പെട്ടി പറയും. \"Start now\" അമർത്തുക.",
+        "en": "A box explains what will happen. Tap \"Start now\"."
+      },
+      "image": "images/l2-whatsapp-share-screen/step5.svg",
+      "mark": {
+        "x": 66.5,
+        "y": 54.2,
+        "r": 16,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "അപ്പോൾ നിങ്ങൾ കാണുന്നത് കുടുംബവും കാണും, അവർക്ക് വഴി പറഞ്ഞുതരാം.",
+        "en": "Your family then sees what you see, so they can guide you."
+      }
+    },
+    {
+      "text": {
+        "ml": "സഹായം വേണ്ട സ്ക്രീൻ തുറക്കുക. കുടുംബത്തിന് അത് കാണാം.",
+        "en": "Open the screen where you need help. Your family can see it."
+      },
+      "image": "images/l2-whatsapp-share-screen/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 7.5,
+        "r": 19,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "നിർത്താൻ മുകളിലെ ചുവന്ന \"Stop sharing\" ബാറിൽ അമർത്തുക.",
+        "en": "To stop, tap the red \"Stop sharing\" bar at the top."
+      },
+      "image": "images/l2-whatsapp-share-screen/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 8.6,
+        "r": 19,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വിളിച്ച അപരിചിതനുമായി ഒരിക്കലും സ്ക്രീൻ പങ്കിടരുത്.",
+        "en": "Never share your screen with a stranger who phoned you."
+      },
+      "why": {
+        "ml": "തട്ടിപ്പുകാർ മോഷ്ടിക്കാൻ സ്ക്രീൻ കാണാൻ ചോദിക്കും. കുടുംബത്തോട് മാത്രം പങ്കിടുക.",
+        "en": "Scammers ask to see screens to steal. Share only with family."
+      }
+    }
+  ]
+}
