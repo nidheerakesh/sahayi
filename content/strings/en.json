@@ -28,5 +28,17 @@
   "learn.locked": "Locked",
   "learn.locked.hint": "It opens when the lessons before it are finished.",
   "learn.level.locked": "This level opens when the previous level is finished.",
-  "learn.empty": "Lessons are coming soon."
+  "learn.empty": "Lessons are coming soon.",
+  "player.notFound": "This lesson could not be found. Nothing is broken.",
+  "player.comingSoon": "This kind of lesson is coming soon.",
+  "player.prev": "Previous",
+  "player.next": "Next",
+  "player.listen": "Listen",
+  "player.repeat": "Repeat step",
+  "player.why": "Why?",
+  "player.done": "I did it on my phone",
+  "player.again": "Show me again",
+  "player.finishedTitle": "Well done.",
+  "player.finishedText": "You finished this lesson. Go Home, or see it again.",
+  "player.picture": "Picture for this step"
 }

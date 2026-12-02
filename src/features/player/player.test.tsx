@@ -1,0 +1,167 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { MemoryRouter, Route, Routes } from 'react-router-dom';
+import type { Lesson } from '../../types/content';
+import { defaultProgress, defaultSettings, useStore } from '../../store';
+import Player from './index';
+
+const { fx } = vi.hoisted(() => {
+  const step = (en: string) => ({ text: { ml: en, en }, why: { ml: `why ${en}`, en: `why ${en}` } });
+  const fx: Record<string, unknown> = {
+    g1: {
+      id: 'g1',
+      level: 1,
+      module: 'basics',
+      order: 1,
+      type: 'guide',
+      title: { ml: 'പാഠം', en: 'Guide one' },
+      summary: { ml: 's', en: 's' },
+      icon: 'home',
+      steps: [step('First step'), step('Second step'), step('Third step')],
+    },
+    r1: {
+      id: 'r1',
+      level: 1,
+      module: 'basics',
+      order: 2,
+      type: 'review',
+      title: { ml: 'r', en: 'Review one' },
+      summary: { ml: 's', en: 's' },
+      icon: 'home',
+      steps: [step('Review only step')],
+    },
+    q1: {
+      id: 'q1',
+      level: 1,
+      module: 'basics',
+      order: 3,
+      type: 'symbol-quiz',
+      title: { ml: 'q', en: 'Quiz one' },
+      summary: { ml: 's', en: 's' },
+      icon: 'home',
+      quiz: { symbols: [] },
+    },
+  };
+  return { fx };
+});
+
+vi.mock('../../lib/content', () => ({
+  lessonById: (id: string) => fx[id] as Lesson | undefined,
+}));
+
+const speak = vi.fn();
+vi.mock('./listen', () => ({
+  speak: (...a: unknown[]) => speak(...a),
+  stop: vi.fn(),
+}));
+
+const renderAt = (path: string) =>
+  render(
+    <MemoryRouter initialEntries={[path]}>
+      <Routes>
+        <Route path="/lesson/:id" element={<Player />} />
+        <Route path="/" element={<p>HOME PAGE</p>} />
+      </Routes>
+    </MemoryRouter>,
+  );
+
+const heading = (text: string) => screen.getByText(text);
+
+describe('lesson player', () => {
+  afterEach(cleanup);
+
+  beforeEach(() => {
+    speak.mockClear();
+    useStore.setState({ settings: { ...defaultSettings, lang: 'en' }, progress: defaultProgress });
+  });
+
+  it('moves next and back through steps', () => {
+    renderAt('/lesson/g1');
+    expect(heading('First step')).toBeInTheDocument();
+    expect(screen.queryByTestId('prev')).not.toBeInTheDocument();
+
+    fireEvent.click(screen.getByTestId('next'));
+    expect(heading('Second step')).toBeInTheDocument();
+    expect(useStore.getState().progress.lessons.g1.step).toBe(1);
+
+    fireEvent.click(screen.getByTestId('prev'));
+    expect(heading('First step')).toBeInTheDocument();
+    expect(useStore.getState().progress.lessons.g1.step).toBe(0);
+  });
+
+  it('shows the done button instead of next on the last step', () => {
+    renderAt('/lesson/g1');
+    fireEvent.click(screen.getByTestId('next'));
+    fireEvent.click(screen.getByTestId('next'));
+    expect(heading('Third step')).toBeInTheDocument();
+    expect(screen.queryByTestId('next')).not.toBeInTheDocument();
+    expect(screen.getByTestId('done')).toBeInTheDocument();
+    expect(screen.getByTestId('again')).toBeInTheDocument();
+  });
+
+  it('resumes at the stored step', () => {
+    useStore.setState({
+      progress: { ...defaultProgress, lessons: { g1: { opened: 1, done: false, stars: 0, step: 2, reviews: [] } } },
+    });
+    renderAt('/lesson/g1');
+    expect(heading('Third step')).toBeInTheDocument();
+    expect(useStore.getState().progress.lessons.g1.opened).toBeGreaterThan(1);
+  });
+
+  it('clamps a stored step that is past the end', () => {
+    useStore.setState({
+      progress: { ...defaultProgress, lessons: { g1: { opened: 1, done: false, stars: 0, step: 9, reviews: [] } } },
+    });
+    renderAt('/lesson/g1');
+    expect(heading('Third step')).toBeInTheDocument();
+  });
+
+  it('marks the lesson done on the last step', () => {
+    renderAt('/lesson/g1');
+    fireEvent.click(screen.getByTestId('next'));
+    fireEvent.click(screen.getByTestId('next'));
+    fireEvent.click(screen.getByTestId('done'));
+    const l = useStore.getState().progress.lessons.g1;
+    expect(l.done).toBe(true);
+    expect(l.stars).toBe(1);
+    expect(l.doneAt).toBeTypeOf('number');
+    expect(screen.getByText('Well done.')).toBeInTheDocument();
+    expect(screen.getByTestId('home')).toBeInTheDocument();
+  });
+
+  it('show me again returns to the first step', () => {
+    renderAt('/lesson/g1');
+    fireEvent.click(screen.getByTestId('next'));
+    fireEvent.click(screen.getByTestId('next'));
+    fireEvent.click(screen.getByTestId('done'));
+    fireEvent.click(screen.getByTestId('again'));
+    expect(heading('First step')).toBeInTheDocument();
+    expect(useStore.getState().progress.lessons.g1.step).toBe(0);
+  });
+
+  it('listen speaks the current step in the active language', () => {
+    renderAt('/lesson/g1');
+    fireEvent.click(screen.getByTestId('listen'));
+    expect(speak).toHaveBeenLastCalledWith('First step', 'en');
+  });
+
+  it('shows a calm message and Home for an unknown id', () => {
+    renderAt('/lesson/nope');
+    expect(screen.getByText('This lesson could not be found. Nothing is broken.')).toBeInTheDocument();
+    fireEvent.click(screen.getByTestId('home'));
+    expect(screen.getByText('HOME PAGE')).toBeInTheDocument();
+  });
+
+  it('shows coming soon for other lesson types', () => {
+    renderAt('/lesson/q1');
+    expect(screen.getByText('This kind of lesson is coming soon.')).toBeInTheDocument();
+    expect(screen.getByTestId('home')).toBeInTheDocument();
+    expect(screen.getByTestId('back')).toBeInTheDocument();
+  });
+
+  it('review lessons use the same step flow', () => {
+    renderAt('/lesson/r1');
+    expect(heading('Review only step')).toBeInTheDocument();
+    expect(screen.getByTestId('done')).toBeInTheDocument();
+  });
+});
