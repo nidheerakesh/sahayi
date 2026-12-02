@@ -20,5 +20,11 @@
   "route.settings": "ക്രമീകരണങ്ങൾ",
   "route.certificate": "സർട്ടിഫിക്കറ്റ്",
   "route.family": "കുടുംബം",
-  "route.author": "എഴുത്ത്"
+  "route.author": "എഴുത്ത്",
+  "learn.level": "ലെവൽ {n}",
+  "learn.done": "പൂർത്തിയായി",
+  "learn.locked": "പൂട്ടിയിരിക്കുന്നു",
+  "learn.locked.hint": "മുൻപുള്ള പാഠങ്ങൾ പൂർത്തിയാക്കിയാൽ ഇത് തുറക്കും.",
+  "learn.level.locked": "മുൻപുള്ള ലെവൽ പൂർത്തിയാക്കിയാൽ ഈ ലെവൽ തുറക്കും.",
+  "learn.empty": "പാഠങ്ങൾ ഉടൻ വരുന്നു."
 }
