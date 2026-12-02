@@ -35,3 +35,12 @@ To turn an idea into a lesson, run `npm run new-lesson` to create the JSON skele
 - `l3-google-keep-list`: **Shopping list with voice**: Make a shopping list in Google Keep by typing or speaking each item.
 - `l3-ksrtc-bus-timings`: **KSRTC bus timings**: Check bus timings and route numbers on the official KSRTC app without booking a seat.
 - `l3-password-manager`: **Save a password safely**: Let Google Password Manager save and fill a login for you, so you never write a password down.
+
+## Level 4
+
+- `l4-ksrtc-booking`: **Book a KSRTC ticket**: Book a bus seat for a family member on the official KSRTC site and save the e-ticket.
+- `l4-grocery-order`: **Order groceries online**: Add items to a grocery cart, pay with a family member's help, and track the delivery without sharing any code.
+- `l4-pharmacy-order`: **Order medicines online**: Upload a prescription photo to an online pharmacy and check the order status.
+- `l4-gas-cylinder-booking`: **Book a gas cylinder**: Book an LPG refill through the gas agency app and track when it arrives.
+- `l4-movie-tickets`: **Book movie tickets**: Pick seats on a movie app and show the QR ticket at the theatre entrance.
+- `l4-hotel-booking`: **Book a hotel room**: Compare room options for a family trip and read the cancellation rules before confirming.
