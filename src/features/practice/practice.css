@@ -266,3 +266,64 @@
   text-align: left;
   cursor: pointer;
 }
+
+.sim-thread-box {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sim-bubble {
+  align-self: flex-end;
+  max-width: 85%;
+  padding: 10px 12px;
+  border-radius: 16px 16px 4px 16px;
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.sim-note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.sim-composer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.sim-compose-text {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  min-height: var(--target);
+  padding: 0 12px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.sim-round {
+  display: inline-flex;
+  flex: 0 0 56px;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+  background: var(--bg);
+  cursor: pointer;
+}
+
+.sim-round.primary,
+.sim-round.on {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--on-primary);
+}

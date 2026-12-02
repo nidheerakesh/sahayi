@@ -45,6 +45,25 @@ describe('mock apps', () => {
     });
   });
 
+  describe('chat', () => {
+    it('opens the tapped thread and records a voice note on mic taps', () => {
+      const { container } = render(<Frame start="messages" hl={null} onTap={() => {}} />);
+      fireEvent.click(el(container, 'thread-ravi'));
+      expect(screen.getByRole('heading', { name: 'Ravi' })).toBeInTheDocument();
+      fireEvent.click(el(container, 'chat-mic'));
+      expect(screen.getByText(/Recording/)).toBeInTheDocument();
+      fireEvent.click(el(container, 'chat-mic'));
+      expect(screen.getByText('Voice note sent.')).toBeInTheDocument();
+      expect(screen.queryByText(/Recording/)).toBeNull();
+    });
+
+    it('sends the text in the composer', () => {
+      const { container } = render(<Frame start="chat" hl={null} onTap={() => {}} />);
+      fireEvent.click(el(container, 'chat-send'));
+      expect(screen.getByText('Message sent.')).toBeInTheDocument();
+    });
+  });
+
   describe('contacts', () => {
     it('adds a contact from preset taps, with no typing', () => {
       const { container } = render(<Frame start="contacts" hl={null} onTap={() => {}} />);
