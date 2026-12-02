@@ -1,0 +1,105 @@
+{
+  "id": "l1-flashlight",
+  "level": 1,
+  "module": "settings",
+  "order": 10,
+  "type": "guide",
+  "title": {
+    "ml": "ടോർച്ച് ഉപയോഗിക്കുക",
+    "en": "Use the flashlight"
+  },
+  "summary": {
+    "ml": "{address}, ഇരുട്ടുള്ള സ്ഥലത്ത് ഫോൺ വെളിച്ചം തരും.",
+    "en": "{address}, your phone can light up a dark place."
+  },
+  "icon": "flashlight_on",
+  "requires": [
+    "l1-brightness"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, സ്ക്രീനിന്റെ ഏറ്റവും മുകളിൽ നിന്ന് താഴേക്ക് വിരൽ നീക്കുക.",
+        "en": "{address}, swipe down from the very top of the screen."
+      },
+      "image": "images/l1-flashlight/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 34.7,
+        "kind": "arrow"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരിക്കൽ കൂടി താഴേക്ക് നീക്കുക. ചെറിയ വട്ടബട്ടണുകൾ കാണാം.",
+        "en": "Swipe down once more. Small round buttons appear."
+      },
+      "image": "images/l1-flashlight/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 70.8,
+        "kind": "arrow"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Flashlight\" എന്ന പേരുള്ള ബട്ടൺ കണ്ടെത്തുക.",
+        "en": "Find the button named \"Flashlight\"."
+      },
+      "image": "images/l1-flashlight/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 21.1,
+        "r": 22,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "ചില ഫോണുകളിൽ ഇതിന്റെ പേര് Torch എന്നാണ്.",
+        "en": "On some phones it is called Torch."
+      }
+    },
+    {
+      "text": {
+        "ml": "അതിൽ അമർത്തുക. ബട്ടൺ നീലനിറമാകും.",
+        "en": "Tap it. The button turns blue."
+      },
+      "image": "images/l1-flashlight/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 21.1,
+        "r": 22,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോണിന്റെ പിൻഭാഗം നോക്കുക. വെളുത്ത വെളിച്ചം കത്തിയിരിക്കും.",
+        "en": "Look at the back of the phone. A white light is on."
+      },
+      "why": {
+        "ml": "ആരുടെയും കണ്ണിലേക്ക് വെളിച്ചം അടിക്കരുത്.",
+        "en": "Never shine it into anyone's eyes."
+      }
+    },
+    {
+      "text": {
+        "ml": "അതേ ബട്ടണിൽ വീണ്ടും അമർത്തുക. വെളിച്ചം അണയും.",
+        "en": "Tap the same button again. The light goes off."
+      },
+      "image": "images/l1-flashlight/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 21.1,
+        "r": 22,
+        "kind": "circle"
+      }
+    }
+  ]
+}
