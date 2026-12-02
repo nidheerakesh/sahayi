@@ -151,5 +151,20 @@
   "author.import.file": "Choose a lesson JSON file",
   "author.import.bad": "This file is not a valid lesson. Nothing was loaded.",
   "author.import.ok": "Lesson loaded for editing.",
-  "author.todo": "Malayalam text is marked for proofreading (todoReview)."
+  "author.todo": "Malayalam text is marked for proofreading (todoReview).",
+  "challenges.title": "വെല്ലുവിളികളും മെഡലുകളും",
+  "challenges.list.empty": "ഇതുവരെ വെല്ലുവിളികൾ ഇല്ല.",
+  "challenges.state.confirmed": "കുടുംബം സ്ഥിരീകരിച്ചു",
+  "challenges.state.waiting": "കുടുംബത്തിന്റെ സ്ഥിരീകരണം കാത്തിരിക്കുന്നു",
+  "challenges.state.notyet": "ഇതുവരെ ആയില്ല",
+  "challenges.badges.title": "മെഡലുകൾ",
+  "challenges.levels.title": "സർട്ടിഫിക്കറ്റുകൾ",
+  "challenges.level.btn": "ലെവൽ {n} സർട്ടിഫിക്കറ്റ്",
+  "challenges.level.locked": "ഈ ലെവലിലെ എല്ലാ പാഠങ്ങളും പൂർത്തിയാക്കിയാൽ സർട്ടിഫിക്കറ്റ് തുറക്കും.",
+  "challenges.cert.level": "ലെവൽ {n}",
+  "challenges.cert.body": "{name} ലെവൽ {n} ലെ എല്ലാ പാഠങ്ങളും പൂർത്തിയാക്കി.",
+  "challenges.cert.date": "{date} ന് പൂർത്തിയാക്കി",
+  "challenges.cert.print": "പ്രിന്റ് ചെയ്യുക",
+  "challenges.cert.locked": "ലെവൽ {n} ലെ എല്ലാ പാഠങ്ങളും പൂർത്തിയാക്കിയാൽ ഈ സർട്ടിഫിക്കറ്റ് തുറക്കും. ഒന്നും നഷ്ടമാകില്ല, സൗകര്യം പോലെ തുടരാം.",
+  "challenges.cert.learn": "പഠിക്കാൻ പോകാം"
 }
