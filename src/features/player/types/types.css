@@ -47,6 +47,16 @@
   font-weight: 700;
 }
 
+.scn-from {
+  margin: 0;
+  font-weight: 700;
+}
+
+.scn-rule {
+  font-size: var(--fs-h);
+  font-weight: 700;
+}
+
 .scn-bubble {
   margin: 0;
   padding: var(--gap);
