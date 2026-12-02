@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { intervals, nextDue } from './review';
+import { dueReviews, intervals, nextDue } from './review';
 import type { LessonProgress } from '../store/progress';
 
 const day = 86400000;
@@ -37,5 +37,28 @@ describe('nextDue', () => {
   it('is undefined for lessons not done or without doneAt', () => {
     expect(nextDue(mk({ done: false }))).toBeUndefined();
     expect(nextDue(mk({ doneAt: undefined }))).toBeUndefined();
+  });
+});
+
+describe('dueReviews', () => {
+  it('is empty before day 1 and includes the lesson on day 1', () => {
+    const l = { a: mk() };
+    expect(dueReviews(l, t0 + day - 1)).toEqual([]);
+    expect(dueReviews(l, t0 + day)).toEqual(['a']);
+  });
+
+  it('orders due lessons by most overdue first', () => {
+    const l = { a: mk({ doneAt: t0 }), b: mk({ doneAt: t0 - 5 * day }), c: mk({ doneAt: t0 - 1 * day }) };
+    expect(dueReviews(l, t0 + 10 * day)).toEqual(['b', 'c', 'a']);
+  });
+
+  it('ignores not-done lessons, lessons without doneAt and fully reviewed lessons', () => {
+    const l = {
+      a: mk({ done: false }),
+      b: mk({ doneAt: undefined }),
+      c: mk({ reviews: [1, 2, 3, 4] }),
+      d: mk(),
+    };
+    expect(dueReviews(l, t0 + 100 * day)).toEqual(['d']);
   });
 });

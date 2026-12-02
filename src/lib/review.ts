@@ -9,3 +9,12 @@ export const nextDue = (lp: LessonProgress): number | undefined => {
   if (!lp.done || lp.doneAt === undefined || k >= intervals.length) return undefined;
   return lp.doneAt + intervals[k] * day;
 };
+
+export const dueReviews = (lessons: Record<string, LessonProgress>, now: number): string[] => {
+  const due: [string, number][] = [];
+  for (const id of Object.keys(lessons)) {
+    const d = nextDue(lessons[id]);
+    if (d !== undefined && d <= now) due.push([id, d]);
+  }
+  return due.sort((a, b) => a[1] - b[1]).map((x) => x[0]);
+};
