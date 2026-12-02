@@ -1,0 +1,20 @@
+{
+  "id": "fix-wrong-digit",
+  "title": { "ml": "തെറ്റായ അക്കം തിരുത്തുക", "en": "Fix a wrong digit" },
+  "app": "phone",
+  "steps": [
+    {
+      "target": "key-5",
+      "hint": { "ml": "5 അമർത്തുക. ഇത് തെറ്റായ അക്കമാണ്.", "en": "Tap 5. Pretend this is a mistake." }
+    },
+    {
+      "target": "key-delete",
+      "hint": { "ml": "മായ്ക്കുന്ന ബട്ടൺ (ബാക്ക്സ്പേസ്) അമർത്തുക. അവസാന അക്കം പോകും.", "en": "Tap the delete key (backspace). The last digit goes away." }
+    },
+    {
+      "target": "key-6",
+      "hint": { "ml": "ശരിയായ അക്കം 6 അമർത്തുക.", "en": "Tap 6, the right digit." }
+    }
+  ],
+  "todoReview": true
+}

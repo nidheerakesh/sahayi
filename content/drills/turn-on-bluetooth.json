@@ -1,0 +1,16 @@
+{
+  "id": "turn-on-bluetooth",
+  "title": { "ml": "Bluetooth ഓൺ ചെയ്യുക", "en": "Turn on Bluetooth" },
+  "app": "home",
+  "steps": [
+    {
+      "target": "app-settings",
+      "hint": { "ml": "\"Settings\" അമർത്തുക.", "en": "Tap \"Settings\"." }
+    },
+    {
+      "target": "toggle-bluetooth",
+      "hint": { "ml": "\"Bluetooth\" അമർത്തുക. അത് ഓൺ ആകും.", "en": "Tap \"Bluetooth\". It changes to On." }
+    }
+  ],
+  "todoReview": true
+}

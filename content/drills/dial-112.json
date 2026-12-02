@@ -1,0 +1,24 @@
+{
+  "id": "dial-112",
+  "title": { "ml": "112 ഡയൽ ചെയ്യുക (പരിശീലനം)", "en": "Dial 112 (practice)" },
+  "app": "phone",
+  "steps": [
+    {
+      "target": "key-1",
+      "hint": { "ml": "1 അമർത്തുക.", "en": "Tap 1." }
+    },
+    {
+      "target": "key-1",
+      "hint": { "ml": "വീണ്ടും 1 അമർത്തുക.", "en": "Tap 1 again." }
+    },
+    {
+      "target": "key-2",
+      "hint": { "ml": "2 അമർത്തുക.", "en": "Tap 2." }
+    },
+    {
+      "target": "call",
+      "hint": { "ml": "\"Call\" അമർത്തുക. ഇത് പരിശീലനം മാത്രം.", "en": "Tap \"Call\". This is only practice, nobody is called." }
+    }
+  ],
+  "todoReview": true
+}

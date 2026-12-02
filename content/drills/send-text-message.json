@@ -1,0 +1,16 @@
+{
+  "id": "send-text-message",
+  "title": { "ml": "ടെക്സ്റ്റ് മെസേജ് അയയ്ക്കുക", "en": "Send a text message" },
+  "app": "messages",
+  "steps": [
+    {
+      "target": "thread-amma",
+      "hint": { "ml": "\"Amma\" അമർത്തുക.", "en": "Tap \"Amma\". The chat opens." }
+    },
+    {
+      "target": "chat-send",
+      "hint": { "ml": "\"Send\" (അമ്പ് ചിഹ്നം) അമർത്തുക. മെസേജ് അയയ്ക്കും.", "en": "Tap \"Send\" (the arrow). The message is sent." }
+    }
+  ],
+  "todoReview": true
+}

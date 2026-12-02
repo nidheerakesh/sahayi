@@ -1,0 +1,20 @@
+{
+  "id": "pay-one-rupee",
+  "title": { "ml": "Amma ക്ക് Rs 1 അയയ്ക്കുക", "en": "Pay Rs 1 to Amma" },
+  "app": "home",
+  "steps": [
+    {
+      "target": "app-pay",
+      "hint": { "ml": "\"Pay\" അമർത്തുക.", "en": "Tap \"Pay\"." }
+    },
+    {
+      "target": "pay-contact",
+      "hint": { "ml": "\"Pay contact\" അമർത്തുക.", "en": "Tap \"Pay contact\". A check screen opens." }
+    },
+    {
+      "target": "pay-confirm",
+      "hint": { "ml": "\"Yes, pay Rs 1\" അമർത്തുക. ഇത് പരിശീലനം, പണം പോകില്ല.", "en": "Tap \"Yes, pay Rs 1\". This is practice, no money moves." }
+    }
+  ],
+  "todoReview": true
+}

@@ -1,0 +1,20 @@
+{
+  "id": "cancel-payment",
+  "title": { "ml": "പേയ്മെന്റ് റദ്ദാക്കുക", "en": "Cancel a payment" },
+  "app": "home",
+  "steps": [
+    {
+      "target": "app-pay",
+      "hint": { "ml": "\"Pay\" അമർത്തുക.", "en": "Tap \"Pay\"." }
+    },
+    {
+      "target": "pay-contact",
+      "hint": { "ml": "\"Pay contact\" അമർത്തുക.", "en": "Tap \"Pay contact\"." }
+    },
+    {
+      "target": "pay-cancel",
+      "hint": { "ml": "\"Cancel\" അമർത്തുക. ഒന്നും അയയ്ക്കില്ല.", "en": "Tap \"Cancel\". Nothing is sent." }
+    }
+  ],
+  "todoReview": true
+}

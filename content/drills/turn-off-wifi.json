@@ -1,0 +1,16 @@
+{
+  "id": "turn-off-wifi",
+  "title": { "ml": "Wi-Fi ഓഫ് ചെയ്യുക", "en": "Turn Wi-Fi off" },
+  "app": "settings",
+  "steps": [
+    {
+      "target": "toggle-wifi",
+      "hint": { "ml": "\"Wi-Fi\" അമർത്തുക. അത് ഓൺ ആകും.", "en": "Tap \"Wi-Fi\". It is now On." }
+    },
+    {
+      "target": "toggle-wifi",
+      "hint": { "ml": "\"Wi-Fi\" വീണ്ടും അമർത്തുക. അത് ഓഫ് ആകും.", "en": "Tap \"Wi-Fi\" again. It changes to Off." }
+    }
+  ],
+  "todoReview": true
+}

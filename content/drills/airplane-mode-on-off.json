@@ -1,0 +1,20 @@
+{
+  "id": "airplane-mode-on-off",
+  "title": { "ml": "Airplane mode ഓൺ ചെയ്ത് ഓഫ് ചെയ്യുക", "en": "Airplane mode on, then off" },
+  "app": "home",
+  "steps": [
+    {
+      "target": "app-settings",
+      "hint": { "ml": "\"Settings\" അമർത്തുക.", "en": "Tap \"Settings\"." }
+    },
+    {
+      "target": "toggle-airplane",
+      "hint": { "ml": "\"Airplane mode\" അമർത്തുക. അത് ഓൺ ആകും.", "en": "Tap \"Airplane mode\". It changes to On." }
+    },
+    {
+      "target": "toggle-airplane",
+      "hint": { "ml": "\"Airplane mode\" വീണ്ടും അമർത്തുക. അത് ഓഫ് ആകും.", "en": "Tap \"Airplane mode\" again. It changes to Off." }
+    }
+  ],
+  "todoReview": true
+}
