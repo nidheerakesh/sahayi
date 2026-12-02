@@ -62,7 +62,7 @@ describe('help message', () => {
 
 describe('last lesson', () => {
   const all = [mk('a'), mk('b'), mk('c')];
-  const p = (opened: number, done = false) => ({ ...emptyLesson(), opened, done });
+  const p = (lastOpened: number, done = false) => ({ ...emptyLesson(), opened: 1, lastOpened, done });
 
   it('is undefined when nothing was opened', () => {
     expect(lastLesson({}, all)).toBeUndefined();

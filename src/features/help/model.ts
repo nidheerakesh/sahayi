@@ -3,10 +3,10 @@ import type { LessonProgress } from '../../store/progress';
 import type { Lang, Lesson } from '../../types/content';
 
 export const lastLesson = (prog: Record<string, LessonProgress>, all: Lesson[]): Lesson | undefined => {
-  const seen = all.filter((l) => (prog[l.id]?.opened ?? 0) > 0);
+  const seen = all.filter((l) => (prog[l.id]?.lastOpened ?? 0) > 0);
   if (!seen.length) return undefined;
-  const mx = Math.max(...seen.map((l) => prog[l.id].opened));
-  const top = seen.filter((l) => prog[l.id].opened === mx);
+  const mx = Math.max(...seen.map((l) => prog[l.id].lastOpened ?? 0));
+  const top = seen.filter((l) => prog[l.id].lastOpened === mx);
   return top.find((l) => !prog[l.id].done) ?? top[0];
 };
 
