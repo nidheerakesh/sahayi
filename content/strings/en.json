@@ -22,5 +22,11 @@
   "route.family": "Family",
   "route.author": "Author",
   "pwa.update.msg": "New lessons are ready. Tap to update.",
-  "pwa.update.btn": "Update now"
+  "pwa.update.btn": "Update now",
+  "learn.level": "Level {n}",
+  "learn.done": "Done",
+  "learn.locked": "Locked",
+  "learn.locked.hint": "It opens when the lessons before it are finished.",
+  "learn.level.locked": "This level opens when the previous level is finished.",
+  "learn.empty": "Lessons are coming soon."
 }
