@@ -1,0 +1,119 @@
+{
+  "id": "l5-play-store-install",
+  "level": 5,
+  "module": "apps",
+  "order": 7,
+  "type": "guide",
+  "title": {
+    "ml": "Play Store ൽ നിന്ന് ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യാം",
+    "en": "Install an app from Play Store"
+  },
+  "summary": {
+    "ml": "{address}, പുതിയ ആപ്പ് സുരക്ഷിതമായി എടുക്കാം.",
+    "en": "{address}, get a new app the safe way."
+  },
+  "icon": "shop",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ഔദ്യോഗിക സ്റ്റോറിൽ നിന്ന് ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യാം.",
+        "en": "Hello {address}! Let us install an app from the official store."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Play Store\" ആപ്പ് തുറക്കുക. നിറമുള്ള ത്രികോണ ചിഹ്നമാണ്.",
+        "en": "Open the \"Play Store\" app. It has a colourful triangle icon."
+      },
+      "image": "images/l5-play-store-install/step3.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 29.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലെ സെർച്ച് ബാറിൽ അമർത്തുക. കീബോർഡ് തുറക്കും.",
+        "en": "Tap the search bar at the top. The keyboard opens."
+      },
+      "image": "images/l5-play-store-install/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 12.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "ആപ്പിന്റെ പേര് ടൈപ്പ് ചെയ്യുക. ഉദാഹരണം: മാപ്പ് ആപ്പ്.",
+        "en": "Type the app name, for example a map app."
+      },
+      "image": "images/l5-play-store-install/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 12.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Install\" ബട്ടണുള്ള ആദ്യ ഫലം തിരഞ്ഞെടുക്കുക.",
+        "en": "Choose the first result with a small \"Install\" button."
+      },
+      "image": "images/l5-play-store-install/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "യഥാർത്ഥ ആപ്പുകളിൽ നിർമ്മാതാവിന്റെ പേരും ലക്ഷക്കണക്കിന് ഡൗൺലോഡുകളും കാണും.",
+        "en": "Real apps show the maker name and millions of downloads."
+      }
+    },
+    {
+      "text": {
+        "ml": "പച്ച \"Install\" ബട്ടൺ അമർത്തുക. പുരോഗതി ബാർ കാണും.",
+        "en": "Tap the green \"Install\" button. A bar shows the progress."
+      },
+      "image": "images/l5-play-store-install/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 81.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "ബട്ടണിൽ \"Open\" എന്ന് വരുന്നത് വരെ കാത്തിരിക്കുക.",
+        "en": "Wait until the button says \"Open\"."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Open\" അമർത്തുക. പുതിയ ആപ്പ് തുറക്കും, ഹോം സ്ക്രീനിലും വരും.",
+        "en": "Tap \"Open\". The new app starts and also appears on your Home screen."
+      },
+      "image": "images/l5-play-store-install/step9.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 81.3,
+        "kind": "circle",
+        "r": 8
+      }
+    }
+  ]
+}

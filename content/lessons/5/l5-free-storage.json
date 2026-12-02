@@ -1,0 +1,122 @@
+{
+  "id": "l5-free-storage",
+  "level": 5,
+  "module": "care",
+  "order": 5,
+  "type": "guide",
+  "title": {
+    "ml": "ഫോണിലെ സ്ഥലം ഒഴിവാക്കാം",
+    "en": "Free up storage space"
+  },
+  "summary": {
+    "ml": "{address}, സ്റ്റോറേജ് നിറഞ്ഞു എന്ന് കണ്ടാൽ സ്ഥലം ഒഴിവാക്കാം.",
+    "en": "{address}, clear space when the phone says storage is full."
+  },
+  "icon": "storage",
+  "requires": [
+    "l5-battery-saver"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ഫോണിൽ സ്ഥലം ഉണ്ടാക്കാം. ഫോട്ടോകൾ കളയില്ല.",
+        "en": "Hello {address}! Let us make room on your phone. We will keep your photos."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Settings\" ആപ്പ് തുറക്കുക.",
+        "en": "Open the \"Settings\" app."
+      },
+      "image": "images/l5-free-storage/step3.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 53.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Storage\" അമർത്തുക. ഫോൺ എത്ര നിറഞ്ഞു എന്ന് ബാർ കാണിക്കും.",
+        "en": "Tap \"Storage\". A bar shows how full the phone is."
+      },
+      "image": "images/l5-free-storage/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 34.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Free up space\" അമർത്തുക. ഒഴിവാക്കാവുന്ന കാര്യങ്ങളുടെ പട്ടിക വരും.",
+        "en": "Tap \"Free up space\". A list of safe things to remove appears."
+      },
+      "image": "images/l5-free-storage/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 81.3,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "ഫോൺ നീക്കാൻ സുരക്ഷിതമായവ മാത്രമാണ് കാണിക്കുന്നത്.",
+        "en": "The phone suggests only items it is safe to remove."
+      }
+    },
+    {
+      "text": {
+        "ml": "പഴയ ഡൗൺലോഡുകളുടെയോ മങ്ങിയ ഫോട്ടോകളുടെയോ അടുത്തുള്ള ബോക്സിൽ ടിക്ക് ഇടുക.",
+        "en": "Tick the box next to old downloads or blurry photos."
+      },
+      "image": "images/l5-free-storage/step6.svg",
+      "mark": {
+        "x": 64.5,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "പട്ടിക ഒന്നുകൂടി നോക്കുക. സൂക്ഷിക്കേണ്ടവയിലെ ടിക്ക് മാറ്റുക.",
+        "en": "Read the list once more. Untick anything you want to keep."
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴെയുള്ള നീല \"Free up\" ബട്ടൺ അമർത്തുക. ഉറപ്പിക്കാൻ ഒരു ബോക്സ് വരും.",
+        "en": "Tap the blue \"Free up\" button at the bottom. A box asks you to confirm."
+      },
+      "image": "images/l5-free-storage/step8.svg",
+      "mark": {
+        "x": 58.0,
+        "y": 53.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "ബോക്സിൽ \"Free up\" അമർത്തുക. ബാർ കുറച്ച് ഒഴിയും.",
+        "en": "Tap \"Free up\" in the box. The bar becomes less full."
+      },
+      "image": "images/l5-free-storage/step9.svg",
+      "mark": {
+        "x": 58.0,
+        "y": 53.3,
+        "kind": "circle",
+        "r": 8
+      }
+    }
+  ]
+}

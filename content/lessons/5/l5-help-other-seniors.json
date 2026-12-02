@@ -1,0 +1,108 @@
+{
+  "id": "l5-help-other-seniors",
+  "level": 5,
+  "module": "mentor",
+  "order": 17,
+  "type": "challenge",
+  "title": {
+    "ml": "മറ്റൊരു മുതിർന്നയാളെ സഹായിക്കാം",
+    "en": "Help another senior"
+  },
+  "summary": {
+    "ml": "{address}, പഠിച്ച ഒരു പാഠം ഒരു കൂട്ടുകാരനെ പഠിപ്പിക്കാം.",
+    "en": "{address}, teach one friend one lesson you have learned."
+  },
+  "icon": "volunteer_activism",
+  "requires": [
+    "l5-new-phone-setup"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! നിങ്ങൾ ഒരുപാട് പഠിച്ചു. ഇനി ഒരു കൂട്ടുകാരനെ പഠിപ്പിക്കാം.",
+        "en": "Hello {address}! You have learned a lot. Now you can teach a friend."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോൺ പഠിക്കാൻ ആഗ്രഹമുള്ള ഒരു കൂട്ടുകാരനെയോ അയൽക്കാരനെയോ തിരഞ്ഞെടുക്കുക.",
+        "en": "Pick one friend or neighbour who wants to learn the phone."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു ചെറിയ പാഠം തിരഞ്ഞെടുക്കുക. ഉദാഹരണം: ഫോട്ടോ എടുക്കൽ.",
+        "en": "Choose one small lesson, like taking a photo or making a call."
+      },
+      "image": "images/l5-help-other-seniors/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "കൂട്ടുകാരന്റെ അടുത്തിരിക്കുക. നിങ്ങളുടെ ഫോണിൽ പാഠം തുറക്കുക.",
+        "en": "Sit beside your friend. Open the lesson on your own phone."
+      },
+      "image": "images/l5-help-other-seniors/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 53.3,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "പഠിച്ചത് ഓർമ്മിക്കാനുള്ള ഏറ്റവും നല്ല വഴി പഠിപ്പിക്കലാണ്.",
+        "en": "Teaching is the best way to remember what you learned."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു ഘട്ടം ഉറക്കെ വായിക്കുക. കൂട്ടുകാരൻ സ്വന്തം ഫോണിൽ ചെയ്യട്ടെ.",
+        "en": "Read one step aloud. Let your friend try it on their phone."
+      },
+      "image": "images/l5-help-other-seniors/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "ക്ഷമയോടെ ഇരിക്കുക. ഒന്നും കേടാകില്ലെന്നും Back എപ്പോഴും ഉപയോഗിക്കാമെന്നും പറയുക.",
+        "en": "Be patient. Say that nothing can break and Back always works."
+      }
+    },
+    {
+      "text": {
+        "ml": "അവരുടെ രഹസ്യ നമ്പറുകൾ ഒരിക്കലും ചോദിക്കരുത്. അവ രഹസ്യമായി വയ്ക്കാൻ പഠിപ്പിക്കുക.",
+        "en": "Never ask for or share their secret numbers. Teach them to keep those private."
+      }
+    },
+    {
+      "text": {
+        "ml": "കൂട്ടുകാരൻ ഒരു തവണ ചെയ്തു കഴിഞ്ഞാൽ \"Done\" അമർത്തുക.",
+        "en": "When your friend has done it once, tap \"Done\"."
+      },
+      "image": "images/l5-help-other-seniors/step9.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 81.3,
+        "kind": "circle",
+        "r": 8
+      }
+    }
+  ]
+}
