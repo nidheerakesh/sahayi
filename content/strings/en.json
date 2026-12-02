@@ -77,5 +77,18 @@
   "symbols.missing": "This symbol is not in the picture dictionary.",
   "audio.listen": "Listen",
   "audio.noVoice": "This phone has no Malayalam voice. The text is shown here.",
-  "audio.unsupported": "This phone cannot read text aloud. The text is shown here."
+  "audio.unsupported": "This phone cannot read text aloud. The text is shown here.",
+  "symbols.quiz.title": "Quiz me",
+  "symbols.quiz.ask": "What does this sign mean?",
+  "symbols.quiz.correct": "Correct",
+  "symbols.quiz.retry": "Try again",
+  "symbols.quiz.next": "Next",
+  "symbols.quiz.count": "{n} / {total}",
+  "symbols.quiz.end": "You have seen all the symbols here. You can start again any time.",
+  "symbols.quiz.again": "Start again",
+  "symbols.find.title": "Find it on your phone",
+  "symbols.find.ask": "Look for these three on your own phone.",
+  "symbols.find.link": "Find it on your phone",
+  "symbols.find.done_btn": "Done",
+  "symbols.find.done": "Well done. You found them on your phone."
 }

@@ -62,6 +62,18 @@ export default function List({ items }: Props) {
               <LangText k="symbols.all" />
             </span>
           </Link>
+          <Link to={`/symbols/quiz?cat=${cat}`} className="big secondary" data-testid="quiz-cat">
+            <Icon name="quiz" />
+            <span className="big-t">
+              <LangText k="symbols.quiz.title" />
+            </span>
+          </Link>
+          <Link to={`/symbols/quiz?find=${cat}`} className="big secondary" data-testid="find-cat">
+            <Icon name="search" />
+            <span className="big-t">
+              <LangText k="symbols.find.link" />
+            </span>
+          </Link>
         </>
       ) : (
         <>
@@ -79,6 +91,12 @@ export default function List({ items }: Props) {
               </Link>
             ))}
           </div>
+          <Link to="/symbols/quiz" className="big secondary" data-testid="quiz-me">
+            <Icon name="quiz" />
+            <span className="big-t">
+              <LangText k="symbols.quiz.title" />
+            </span>
+          </Link>
         </>
       )}
     </Screen>
