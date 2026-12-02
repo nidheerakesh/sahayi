@@ -1,0 +1,119 @@
+{
+  "id": "l4-irctc-basics",
+  "level": 4,
+  "module": "services",
+  "order": 12,
+  "type": "guide",
+  "title": {
+    "ml": "ട്രെയിൻ തിരയാം",
+    "en": "Look up a train"
+  },
+  "summary": {
+    "ml": "{address}, രണ്ട് സ്റ്റേഷനുകൾക്കിടയിലെ ട്രെയിനുകൾ നോക്കാം. ഇവിടെ ബുക്ക് ചെയ്യില്ല.",
+    "en": "{address}, find trains between two stations. We do not book here."
+  },
+  "icon": "train",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ട്രെയിനുകൾ നോക്കാം. ഒന്നും ബുക്ക് ചെയ്യില്ല.",
+        "en": "Hello {address}! We will look up trains. We will not book anything."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "റെയിൽവേ ആപ്പ് തുറക്കുക. ഏതാണെന്ന് കുടുംബം കാണിച്ചുതരും.",
+        "en": "Open the railway app. Family can show you which one."
+      },
+      "image": "images/l4-irctc-basics/step3.svg",
+      "mark": {
+        "x": 52,
+        "y": 29,
+        "r": 8,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "From ബോക്സിൽ തൊടുക. നിങ്ങളുടെ സ്റ്റേഷന്റെ ആദ്യ അക്ഷരങ്ങൾ എഴുതുക.",
+        "en": "Tap the From box. Write the first letters of your station."
+      },
+      "image": "images/l4-irctc-basics/step4.svg",
+      "mark": {
+        "x": 50,
+        "y": 21.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "To ബോക്സിൽ തൊടുക. മറ്റേ സ്റ്റേഷനും അതേ രീതിയിൽ എഴുതുക.",
+        "en": "Tap the To box. Write your other station in the same way."
+      },
+      "image": "images/l4-irctc-basics/step5.svg",
+      "mark": {
+        "x": 50,
+        "y": 31.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "തീയതി ബോക്സിൽ തൊടുക. നിങ്ങൾക്ക് വേണ്ട ദിവസം തിരഞ്ഞെടുക്കുക.",
+        "en": "Tap the date box. Choose the day you want."
+      },
+      "image": "images/l4-irctc-basics/step6.svg",
+      "mark": {
+        "x": 50,
+        "y": 41.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Search\" അമർത്തുക. ട്രെയിനുകളുടെ പട്ടിക കാണും.",
+        "en": "Tap \"Search\". A list of trains appears."
+      },
+      "image": "images/l4-irctc-basics/step7.svg",
+      "mark": {
+        "x": 50,
+        "y": 53.3,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു കാർഡ് വായിക്കുക. ട്രെയിൻ പേര്, സമയം, സീറ്റുകൾ എന്നിവ കാണും.",
+        "en": "Read one card. It shows the train name, the times and the seats."
+      },
+      "image": "images/l4-irctc-basics/step8.svg",
+      "mark": {
+        "x": 50,
+        "y": 26.3,
+        "r": 14,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "ആദ്യ സമയം പുറപ്പെടുന്നത്. രണ്ടാമത്തേത് എത്തുന്നത്.",
+        "en": "The time on the left is when it leaves. The time on the right is when it arrives."
+      }
+    },
+    {
+      "text": {
+        "ml": "പുറത്തിറങ്ങാൻ Back അമർത്തുക. ടിക്കറ്റ് കുടുംബത്തിനൊപ്പം ഇരുന്ന് മാത്രം ബുക്ക് ചെയ്യുക.",
+        "en": "Press Back to leave. Book tickets only with family beside you."
+      }
+    }
+  ]
+}
