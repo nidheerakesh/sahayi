@@ -9,7 +9,7 @@ export * from './settings';
 export * from './progress';
 
 export const storeKey = 'sahayi';
-export const storeVersion = 1;
+export const storeVersion = 2;
 
 export type Store = SettingsSlice & ProgressSlice;
 
@@ -22,6 +22,14 @@ export const migrate = (persisted: unknown, version: number): Data => {
     progress: { ...defaultProgress, ...p.progress },
   };
   if (version < 1) s = { ...s, progress: { ...s.progress, badges: s.progress.badges ?? [] } };
+  if (version < 2) {
+    const ls = Object.fromEntries(
+      Object.entries(s.progress.lessons ?? {}).map(([id, l]) =>
+        l.opened > 1e9 ? [id, { ...l, opened: 1, lastOpened: l.opened }] : [id, l],
+      ),
+    );
+    s = { ...s, progress: { ...s.progress, lessons: ls } };
+  }
   return s;
 };
 

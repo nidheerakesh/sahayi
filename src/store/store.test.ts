@@ -16,6 +16,14 @@ describe('migrate', () => {
     expect(r.progress.badges).toEqual([]);
     expect(r.progress.challenges).toEqual({});
   });
+
+  it('turns an old opened timestamp into a count and lastOpened', () => {
+    const l = { opened: 1700000000000, done: false, stars: 0, step: 2, reviews: [] };
+    const r = migrate({ progress: { lessons: { a: l, b: { ...l, opened: 3 } } } }, 1);
+    expect(r.progress.lessons.a.opened).toBe(1);
+    expect(r.progress.lessons.a.lastOpened).toBe(1700000000000);
+    expect(r.progress.lessons.b.opened).toBe(3);
+  });
 });
 
 describe('store', () => {

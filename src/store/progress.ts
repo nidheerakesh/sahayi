@@ -2,6 +2,7 @@ import type { StateCreator } from 'zustand';
 
 export type LessonProgress = {
   opened: number;
+  lastOpened?: number;
   done: boolean;
   stars: number;
   step: number;
@@ -43,7 +44,7 @@ const upd =
 
 export const createProgressSlice: StateCreator<ProgressSlice, [], [], ProgressSlice> = (set) => ({
   progress: defaultProgress,
-  openLesson: (id) => set(upd(id, (l) => ({ ...l, opened: Date.now() }))),
+  openLesson: (id) => set(upd(id, (l) => ({ ...l, opened: l.opened + 1, lastOpened: Date.now() }))),
   setStep: (id, step) => set(upd(id, (l) => ({ ...l, step }))),
   completeLesson: (id, stars, now = Date.now()) =>
     set(upd(id, (l) => ({ ...l, done: true, stars: Math.max(l.stars, stars), step: 0, doneAt: l.doneAt ?? now }))),
