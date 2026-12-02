@@ -14,3 +14,14 @@ To turn an idea into a lesson, run `npm run new-lesson` to create the JSON skele
 - `l1-copy-paste`: **Copy and paste text**: Select a message, copy it, and paste it into another app.
 - `l1-screenshot`: **Take a screenshot**: Capture the screen and find the picture in the gallery to show a family member.
 - `l1-calculator`: **Use the calculator**: Add up bill amounts and shop prices step by step on the phone calculator.
+
+## Level 2
+
+- `l2-medicine-reminder`: **Medicine reminders**: Set a repeating alarm for each dose time and mark a dose as taken.
+- `l2-calendar-birthday`: **Calendar events**: Find a date in Google Calendar and add a birthday or hospital visit with a reminder.
+- `l2-weather`: **Check the weather**: Read tomorrow's rain forecast in a weather app before going out.
+- `l2-news-malayalam`: **Read news in Malayalam**: Open a Malayalam news app or site and save an article to read later.
+- `l2-google-meet-group`: **Family group video call**: Join a group video call from a shared Google Meet link.
+- `l2-scan-documents`: **Scan a document**: Scan a paper with the phone camera and save it as a PDF.
+- `l2-print-from-phone`: **Print from the phone**: Send a photo or ticket to a Wi-Fi printer from the share menu.
+- `l2-download-pdf`: **Open a PDF**: Open and save a PDF that a family member sent on WhatsApp.
