@@ -1,0 +1,16 @@
+{
+  "id": "turn-on-wifi",
+  "title": { "ml": "Wi-Fi ഓൺ ചെയ്യുക", "en": "Turn on Wi-Fi" },
+  "app": "home",
+  "steps": [
+    {
+      "target": "app-settings",
+      "hint": { "ml": "\"Settings\" അമർത്തുക.", "en": "Tap \"Settings\". Your settings open." }
+    },
+    {
+      "target": "toggle-wifi",
+      "hint": { "ml": "\"Wi-Fi\" അമർത്തുക. അത് ഓൺ ആകും.", "en": "Tap \"Wi-Fi\". It changes to On." }
+    }
+  ],
+  "todoReview": true
+}
