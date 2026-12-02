@@ -1,0 +1,90 @@
+.sym-search {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sym-search input {
+  width: 100%;
+  min-height: var(--target);
+  padding: 12px 16px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+  font-size: var(--fs-body);
+}
+
+.sym-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: var(--gap);
+}
+
+.sym-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 140px;
+  padding: var(--gap);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--fg);
+  text-align: center;
+  text-decoration: none;
+}
+
+.sym-tn {
+  font-size: var(--fs-body);
+  font-weight: 700;
+}
+
+.sym {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+.sym-big {
+  display: flex;
+  justify-content: center;
+}
+
+.sym-shot {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  height: auto;
+  margin: 0 auto;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.sym-sec p {
+  margin: 0;
+}
+
+.sym-danger {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: var(--gap);
+  border: 3px solid var(--danger);
+  border-radius: var(--radius);
+  background: var(--bg);
+}
+
+.sym-danger-h {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--danger);
+}
+
+.sym-danger-h strong {
+  font-size: var(--fs-h);
+}
