@@ -10,6 +10,7 @@ import { tr, useT } from '../../lib/i18n';
 import { useSettings, useStore } from '../../store';
 import type { Lesson, LessonType, Mark, Step, SymbolEntry } from '../../types/content';
 import { speak, stop } from './listen';
+import SafetyScenario from './types/SafetyScenario';
 import SymbolQuiz from './types/SymbolQuiz';
 import ChallengeNote from './types/Challenge';
 import { Btn, Finished, HomeLink, clamp } from './types/shared';
@@ -169,6 +170,9 @@ export default function Player() {
   if (lesson.type === 'symbol-quiz') {
     const items = (lesson.quiz?.symbols ?? []).map((x) => symbolById(x)).filter((x): x is SymbolEntry => !!x);
     return items.length ? <SymbolQuiz key={lesson.id} lesson={lesson} items={items} pool={symbols} /> : <ComingSoon />;
+  }
+  if (lesson.type === 'safety-scenario') {
+    return lesson.scenario ? <SafetyScenario key={lesson.id} lesson={lesson} sc={lesson.scenario} /> : <ComingSoon />;
   }
   const steps = lesson.steps ?? [];
   if (!supported.includes(lesson.type) || steps.length === 0) return <ComingSoon />;
