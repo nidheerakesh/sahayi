@@ -37,6 +37,14 @@ describe('mock apps', () => {
     });
   });
 
+  describe('messages', () => {
+    it('lists both threads as sim targets', () => {
+      const { container } = render(<Frame start="messages" hl={null} onTap={() => {}} />);
+      expect(sims(container)).toEqual(expect.arrayContaining(['thread-amma', 'thread-ravi']));
+      expect(screen.getByText('Did you reach home?')).toBeInTheDocument();
+    });
+  });
+
   describe('contacts', () => {
     it('adds a contact from preset taps, with no typing', () => {
       const { container } = render(<Frame start="contacts" hl={null} onTap={() => {}} />);

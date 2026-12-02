@@ -8,6 +8,7 @@ export type SimState = {
   bluetooth: boolean;
   airplane: boolean;
   contacts: Contact[];
+  thread: string;
 };
 
 export const initSim: SimState = {
@@ -15,6 +16,7 @@ export const initSim: SimState = {
   bluetooth: false,
   airplane: false,
   contacts: [{ id: 'ravi', nameKey: 'practice.name.ravi', number: '98470 12345' }],
+  thread: 'practice.name.amma',
 };
 
 export type Sim = {

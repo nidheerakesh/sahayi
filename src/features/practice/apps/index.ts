@@ -4,10 +4,12 @@ import ContactForm from './ContactForm';
 import Contacts from './Contacts';
 import Dialer from './Dialer';
 import Home from './Home';
+import Messages from './Messages';
 
 export const apps: Partial<Record<SimScreen, ComponentType>> = {
   home: Home,
   phone: Dialer,
   contacts: Contacts,
   'contact-form': ContactForm,
+  messages: Messages,
 };

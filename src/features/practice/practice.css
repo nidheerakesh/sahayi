@@ -258,3 +258,11 @@
   background: var(--primary);
   color: var(--on-primary);
 }
+
+.sim-thread {
+  width: 100%;
+  background: var(--bg);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
