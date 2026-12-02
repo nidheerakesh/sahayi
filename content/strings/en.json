@@ -20,5 +20,11 @@
   "route.settings": "Settings",
   "route.certificate": "Certificate",
   "route.family": "Family",
-  "route.author": "Author"
+  "route.author": "Author",
+  "learn.level": "Level {n}",
+  "learn.done": "Done",
+  "learn.locked": "Locked",
+  "learn.locked.hint": "It opens when the lessons before it are finished.",
+  "learn.level.locked": "This level opens when the previous level is finished.",
+  "learn.empty": "Lessons are coming soon."
 }
