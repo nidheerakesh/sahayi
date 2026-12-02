@@ -1,10 +1,51 @@
-import Screen from '../../components/Screen';
+import { Link } from 'react-router-dom';
+import Icon from '../../components/Icon';
 import LangText from '../../components/LangText';
+import Screen from '../../components/Screen';
+import { lessons } from '../../lib/content';
+import { nextLesson } from '../../lib/unlock';
+import { useProgress } from '../../store';
 
-export default function Feature() {
+const tiles = [
+  { name: 'learn', to: '/learn', icon: 'school' },
+  { name: 'symbols', to: '/symbols', icon: 'pictograms' },
+  { name: 'practice', to: '/practice', icon: 'touch_app' },
+  { name: 'cheatsheet', to: '/cheatsheet', icon: 'sticky_note_2' },
+  { name: 'safety', to: '/safety', icon: 'shield' },
+  { name: 'help', to: '/help', icon: 'support_agent' },
+  { name: 'settings', to: '/settings', icon: 'settings' },
+];
+
+export default function Home() {
+  const progress = useProgress();
+  const next = nextLesson(lessons, progress.lessons);
+
   return (
-    <Screen titleKey="route.home">
-      <LangText as="p" k="stub.soon" />
+    <Screen>
+      {next ? (
+        <Link to={`/lesson/${next.id}`} className="big primary home-continue" data-testid="continue">
+          <Icon name="play_arrow" />
+          <span className="big-t">
+            <LangText k="home.continue" />
+            <LangText text={next.title} />
+          </span>
+        </Link>
+      ) : (
+        <Link to="/practice" className="big primary home-continue" data-testid="continue">
+          <Icon name="touch_app" />
+          <span className="big-t">
+            <LangText k="home.practice" />
+          </span>
+        </Link>
+      )}
+      <div className="home-tiles">
+        {tiles.map((x) => (
+          <Link key={x.name} to={x.to} className="big secondary home-tile" data-testid={`tile-${x.name}`}>
+            <Icon name={x.icon} size={40} />
+            <LangText k={`home.tile.${x.name}`} />
+          </Link>
+        ))}
+      </div>
     </Screen>
   );
 }
