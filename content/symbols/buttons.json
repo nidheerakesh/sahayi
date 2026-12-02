@@ -1,0 +1,850 @@
+[
+  {
+    "id": "add",
+    "category": "buttons",
+    "icon": "add",
+    "name": {
+      "ml": "ചേർക്കുക",
+      "en": "Add"
+    },
+    "meaning": {
+      "ml": "ഒരു കൂട്ടൽ അടയാളം. പുതിയ ഒന്ന് ചേർക്കും.",
+      "en": "A plus sign. Adds something new."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "പുതിയത് ചേർക്കാൻ + അമർത്തുക.",
+      "en": "Tap + to add a new item."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "settings",
+    "category": "buttons",
+    "icon": "settings",
+    "name": {
+      "ml": "സെറ്റിംഗ്സ്",
+      "en": "Settings"
+    },
+    "meaning": {
+      "ml": "ഗിയർ അടയാളം. സെറ്റിംഗ്സ് തുറക്കും.",
+      "en": "A gear. Opens the settings."
+    },
+    "where": {
+      "ml": "ഹോം സ്ക്രീനിലോ ആപ്പ് ലിസ്റ്റിലോ.",
+      "en": "On the home screen or in the app list."
+    },
+    "todo": {
+      "ml": "എന്ത് മാറ്റണമെന്ന് അറിയുമ്പോൾ മാത്രം തുറക്കുക.",
+      "en": "Open it only when you know what to change."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "send",
+    "category": "buttons",
+    "icon": "send",
+    "name": {
+      "ml": "സെൻഡ്",
+      "en": "Send"
+    },
+    "meaning": {
+      "ml": "പേപ്പർ വിമാനം. മെസേജ് അയയ്ക്കും.",
+      "en": "A paper plane. Sends the message."
+    },
+    "where": {
+      "ml": "ചാറ്റിന്റെ ഉള്ളിൽ.",
+      "en": "Inside a chat."
+    },
+    "todo": {
+      "ml": "മെസേജ് നോക്കിയിട്ട് \"Send\" അമർത്തുക.",
+      "en": "Check the message, then tap \"Send\"."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "share",
+    "category": "buttons",
+    "icon": "share",
+    "name": {
+      "ml": "ഷെയർ",
+      "en": "Share"
+    },
+    "meaning": {
+      "ml": "മൂന്ന് കുത്തുകൾ ചേർത്തത്. ഫോട്ടോയോ ലിങ്കോ മറ്റുള്ളവർക്ക് അയയ്ക്കും.",
+      "en": "Three dots joined. Sends a photo or link to others."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "അറിയുന്ന ആളെ തിരഞ്ഞെടുത്ത് ഉറപ്പിക്കുക.",
+      "en": "Choose a person you know, then confirm."
+    },
+    "danger": {
+      "ml": "അപരിചിതർക്ക് സ്വകാര്യ വിവരം കൊടുക്കരുത്.",
+      "en": "Never share personal details with strangers."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "delete",
+    "category": "buttons",
+    "icon": "delete",
+    "name": {
+      "ml": "ഡിലീറ്റ്",
+      "en": "Delete"
+    },
+    "meaning": {
+      "ml": "ചവറ്റുകുട്ട. ഇത് നീക്കം ചെയ്യും.",
+      "en": "A dustbin. Removes the item."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "അമർത്തുന്നതിന് മുമ്പ് ഉറപ്പാക്കുക. ചിലത് തിരിച്ചു കിട്ടില്ല.",
+      "en": "Be sure before you tap. Some things cannot come back."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "edit",
+    "category": "buttons",
+    "icon": "edit",
+    "name": {
+      "ml": "എഡിറ്റ്",
+      "en": "Edit"
+    },
+    "meaning": {
+      "ml": "പെൻസിൽ. എഴുത്തോ വിവരമോ മാറ്റാം.",
+      "en": "A pencil. Lets you change the text or details."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "അമർത്തി മാറ്റി സേവ് ചെയ്യുക.",
+      "en": "Tap it, make the change, then save."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "save",
+    "category": "buttons",
+    "icon": "save",
+    "name": {
+      "ml": "സേവ്",
+      "en": "Save"
+    },
+    "meaning": {
+      "ml": "മാറ്റങ്ങൾ സൂക്ഷിച്ചുവെക്കും.",
+      "en": "Keeps your changes."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "പോകുന്നതിന് മുമ്പ് \"Save\" അമർത്തുക.",
+      "en": "Tap \"Save\" before you leave."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "download",
+    "category": "buttons",
+    "icon": "download",
+    "name": {
+      "ml": "ഡൗൺലോഡ്",
+      "en": "Download"
+    },
+    "meaning": {
+      "ml": "താഴേക്കുള്ള അമ്പ്. ഫയൽ ഫോണിൽ സൂക്ഷിക്കും.",
+      "en": "An arrow pointing down. Saves a file on the phone."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "വിശ്വാസമുള്ളത് മാത്രം ഡൗൺലോഡ് ചെയ്യുക.",
+      "en": "Download only what you trust."
+    },
+    "danger": {
+      "ml": "അറിയാത്തവരുടെ ഫയൽ തുറക്കരുത്.",
+      "en": "Never open files from unknown people."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "upload",
+    "category": "buttons",
+    "icon": "upload",
+    "name": {
+      "ml": "അപ്‌ലോഡ്",
+      "en": "Upload"
+    },
+    "meaning": {
+      "ml": "മുകളിലേക്കുള്ള അമ്പ്. ഫോണിലെ ഫയൽ ഇന്റർനെറ്റിലേക്ക് അയയ്ക്കും.",
+      "en": "An arrow pointing up. Sends a file from the phone to the internet."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "ഏത് ഫയലാണ് എന്ന് ആദ്യം നോക്കുക.",
+      "en": "Check which file you chose first."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "copy",
+    "category": "buttons",
+    "icon": "content_copy",
+    "name": {
+      "ml": "കോപ്പി",
+      "en": "Copy"
+    },
+    "meaning": {
+      "ml": "എഴുത്ത് കോപ്പി ചെയ്യും. മറ്റൊരിടത്ത് പേസ്റ്റ് ചെയ്യാം.",
+      "en": "Copies the text so you can paste it elsewhere."
+    },
+    "where": {
+      "ml": "കീബോർഡിൽ.",
+      "en": "On the keyboard."
+    },
+    "todo": {
+      "ml": "എഴുത്തിൽ അമർത്തിപ്പിടിച്ച് \"Copy\" അമർത്തുക.",
+      "en": "Press and hold text, then tap \"Copy\"."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "paste",
+    "category": "buttons",
+    "icon": "content_paste",
+    "name": {
+      "ml": "പേസ്റ്റ്",
+      "en": "Paste"
+    },
+    "meaning": {
+      "ml": "കോപ്പി ചെയ്ത എഴുത്ത് ഇവിടെ വെക്കും.",
+      "en": "Puts the copied text here."
+    },
+    "where": {
+      "ml": "കീബോർഡിൽ.",
+      "en": "On the keyboard."
+    },
+    "todo": {
+      "ml": "ബോക്സിൽ അമർത്തിപ്പിടിച്ച് \"Paste\" അമർത്തുക.",
+      "en": "Press and hold the box, then tap \"Paste\"."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "undo",
+    "category": "buttons",
+    "icon": "undo",
+    "name": {
+      "ml": "അൺഡു",
+      "en": "Undo"
+    },
+    "meaning": {
+      "ml": "അവസാനം ചെയ്തത് തിരിച്ചെടുക്കും.",
+      "en": "Takes back the last change."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "തെറ്റ് പറ്റിയാൽ അമർത്തുക.",
+      "en": "Tap it if you made a mistake."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "refresh",
+    "category": "buttons",
+    "icon": "refresh",
+    "name": {
+      "ml": "റിഫ്രഷ്",
+      "en": "Refresh"
+    },
+    "meaning": {
+      "ml": "വട്ടത്തിൽ രണ്ട് അമ്പ്. പേജ് വീണ്ടും ലോഡ് ചെയ്യും.",
+      "en": "Two arrows in a circle. Loads the page again."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "പേജ് പഴയതോ ഉറച്ചതോ ആണെങ്കിൽ അമർത്തുക.",
+      "en": "Tap it if the page looks old or stuck."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "info",
+    "category": "buttons",
+    "icon": "info",
+    "name": {
+      "ml": "വിവരം",
+      "en": "Info"
+    },
+    "meaning": {
+      "ml": "വട്ടത്തിൽ i. കൂടുതൽ വിവരം കാണിക്കും.",
+      "en": "The letter i in a circle. Shows more details."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "കൂടുതൽ വായിക്കാൻ അമർത്തുക.",
+      "en": "Tap it to read more."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "help",
+    "category": "buttons",
+    "icon": "help",
+    "name": {
+      "ml": "സഹായം",
+      "en": "Help"
+    },
+    "meaning": {
+      "ml": "ചോദ്യചിഹ്നം. സഹായം തുറക്കും.",
+      "en": "A question mark. Opens help."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "കുടുങ്ങിയാൽ അമർത്തുക.",
+      "en": "Tap it when you are stuck."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "favorite",
+    "category": "buttons",
+    "icon": "star",
+    "name": {
+      "ml": "ഇഷ്ടം",
+      "en": "Favourite"
+    },
+    "meaning": {
+      "ml": "നക്ഷത്രം. പ്രധാനമെന്ന് അടയാളപ്പെടുത്തും.",
+      "en": "A star. Marks something as important."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "നക്ഷത്രം അമർത്തി അടയാളപ്പെടുത്തുക, വീണ്ടും അമർത്തി മാറ്റുക.",
+      "en": "Tap the star to mark it, tap again to remove."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "like",
+    "category": "buttons",
+    "icon": "favorite",
+    "name": {
+      "ml": "ലൈക്ക്",
+      "en": "Like"
+    },
+    "meaning": {
+      "ml": "ഹൃദയം. നിങ്ങൾക്ക് ഇഷ്ടമായി എന്ന് കാണിക്കും.",
+      "en": "A heart. Shows you liked it."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "ലൈക്ക് ചെയ്യാൻ ഹൃദയം അമർത്തുക.",
+      "en": "Tap the heart to like."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "confirm-tick",
+    "category": "buttons",
+    "icon": "check",
+    "name": {
+      "ml": "ശരി അടയാളം",
+      "en": "Tick"
+    },
+    "meaning": {
+      "ml": "ശരി അടയാളം. കഴിഞ്ഞു അല്ലെങ്കിൽ ഉറപ്പിക്കുക എന്നർത്ഥം.",
+      "en": "A tick mark. Means done or confirm."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "തിരഞ്ഞെടുപ്പ് ഉറപ്പിക്കാൻ അമർത്തുക.",
+      "en": "Tap it to confirm your choice."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "play",
+    "category": "buttons",
+    "icon": "play_arrow",
+    "name": {
+      "ml": "പ്ലേ",
+      "en": "Play"
+    },
+    "meaning": {
+      "ml": "ത്രികോണം. വീഡിയോയോ പാട്ടോ തുടങ്ങും.",
+      "en": "A triangle. Starts a video or song."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "തുടങ്ങാൻ അമർത്തുക.",
+      "en": "Tap it to start."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "pause",
+    "category": "buttons",
+    "icon": "pause",
+    "name": {
+      "ml": "പോസ്",
+      "en": "Pause"
+    },
+    "meaning": {
+      "ml": "രണ്ട് വരകൾ. കുറച്ചുനേരം നിർത്തും.",
+      "en": "Two lines. Stops for a while."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "നിർത്താൻ അമർത്തുക. തുടരാൻ പ്ലേ അമർത്തുക.",
+      "en": "Tap it to stop. Tap play to go on."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "next",
+    "category": "buttons",
+    "icon": "skip_next",
+    "name": {
+      "ml": "അടുത്തത്",
+      "en": "Next"
+    },
+    "meaning": {
+      "ml": "അടുത്ത വീഡിയോയിലേക്കോ പാട്ടിലേക്കോ പോകും.",
+      "en": "Goes to the next video or song."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "ഒന്നും ചെയ്യേണ്ടതില്ല. എല്ലാം ശരിയാണ്.",
+      "en": "Nothing to do. All is well."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "mic",
+    "category": "buttons",
+    "icon": "mic",
+    "name": {
+      "ml": "മൈക്ക്",
+      "en": "Microphone"
+    },
+    "meaning": {
+      "ml": "ടൈപ്പ് ചെയ്യാതെ സംസാരിക്കാം.",
+      "en": "Lets you speak instead of typing."
+    },
+    "where": {
+      "ml": "കീബോർഡിൽ.",
+      "en": "On the keyboard."
+    },
+    "todo": {
+      "ml": "അമർത്തി വ്യക്തമായി പറയുക, എന്നിട്ട് വാക്കുകൾ നോക്കുക.",
+      "en": "Tap it, speak clearly, then check the words."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "camera",
+    "category": "buttons",
+    "icon": "photo_camera",
+    "name": {
+      "ml": "ക്യാമറ",
+      "en": "Camera"
+    },
+    "meaning": {
+      "ml": "ഫോട്ടോ എടുക്കും.",
+      "en": "Takes a photo."
+    },
+    "where": {
+      "ml": "ക്യാമറ ആപ്പിൽ.",
+      "en": "In the Camera app."
+    },
+    "todo": {
+      "ml": "ഫോട്ടോ എടുക്കാൻ വട്ട ബട്ടൺ അമർത്തുക.",
+      "en": "Tap the round button to take a photo."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "camera-switch",
+    "category": "buttons",
+    "icon": "flip_camera_android",
+    "name": {
+      "ml": "ക്യാമറ മാറ്റുക",
+      "en": "Flip camera"
+    },
+    "meaning": {
+      "ml": "മുന്നിലെയും പിന്നിലെയും ക്യാമറ മാറ്റും.",
+      "en": "Switches between the front and back camera."
+    },
+    "where": {
+      "ml": "ക്യാമറ ആപ്പിൽ.",
+      "en": "In the Camera app."
+    },
+    "todo": {
+      "ml": "നിങ്ങളെ കാണാനോ മുന്നിലെ ദൃശ്യം കാണാനോ അമർത്തുക.",
+      "en": "Tap it to see yourself or the view ahead."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "gallery",
+    "category": "buttons",
+    "icon": "photo_library",
+    "name": {
+      "ml": "ഗാലറി",
+      "en": "Gallery"
+    },
+    "meaning": {
+      "ml": "നിങ്ങളുടെ ഫോട്ടോയും വീഡിയോയും കാണിക്കും.",
+      "en": "Shows your photos and videos."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "തുറക്കാൻ ഫോട്ടോ അമർത്തുക.",
+      "en": "Tap a photo to open it."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "flash",
+    "category": "buttons",
+    "icon": "flash_on",
+    "name": {
+      "ml": "ഫ്ലാഷ്",
+      "en": "Flash"
+    },
+    "meaning": {
+      "ml": "മിന്നൽ അടയാളം. ക്യാമറയുടെ ലൈറ്റ് ഓണാക്കും.",
+      "en": "A lightning bolt. Turns the camera light on."
+    },
+    "where": {
+      "ml": "ക്യാമറ ആപ്പിൽ.",
+      "en": "In the Camera app."
+    },
+    "todo": {
+      "ml": "ഓൺ, ഓഫ്, ഓട്ടോ എന്നിവ മാറ്റാൻ അമർത്തുക.",
+      "en": "Tap to switch between on, off and auto."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "call-button",
+    "category": "buttons",
+    "icon": "call",
+    "name": {
+      "ml": "കോൾ",
+      "en": "Call"
+    },
+    "meaning": {
+      "ml": "പച്ച ഫോൺ. കോൾ ചെയ്യും.",
+      "en": "A green phone. Starts a call."
+    },
+    "where": {
+      "ml": "ഫോൺ ആപ്പിലും കോൺടാക്റ്റിലും.",
+      "en": "On the Phone app and in contacts."
+    },
+    "todo": {
+      "ml": "അമർത്തുന്നതിന് മുമ്പ് പേര് നോക്കുക.",
+      "en": "Check the name before you tap."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "end-call",
+    "category": "buttons",
+    "icon": "call_end",
+    "name": {
+      "ml": "കോൾ അവസാനിപ്പിക്കുക",
+      "en": "End call"
+    },
+    "meaning": {
+      "ml": "ചുവന്ന ഫോൺ. കോൾ അവസാനിപ്പിക്കും.",
+      "en": "A red phone. Ends the call."
+    },
+    "where": {
+      "ml": "ഫോൺ വിളിക്കുന്ന സ്ക്രീനിൽ.",
+      "en": "On the call screen."
+    },
+    "todo": {
+      "ml": "കട്ട് ചെയ്യാൻ അമർത്തുക.",
+      "en": "Tap it to hang up."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "speaker",
+    "category": "buttons",
+    "icon": "volume_up",
+    "name": {
+      "ml": "സ്പീക്കർ",
+      "en": "Speaker"
+    },
+    "meaning": {
+      "ml": "കോളിന്റെ ശബ്ദം ഉറക്കെ എല്ലാവർക്കും കേൾക്കാം.",
+      "en": "Plays the call sound loudly for everyone to hear."
+    },
+    "where": {
+      "ml": "ഫോൺ വിളിക്കുന്ന സ്ക്രീനിൽ.",
+      "en": "On the call screen."
+    },
+    "todo": {
+      "ml": "ഓൺ ആക്കാനോ ഓഫ് ആക്കാനോ അമർത്തുക.",
+      "en": "Tap it to turn it on or off."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "mute-call",
+    "category": "buttons",
+    "icon": "mic_off",
+    "name": {
+      "ml": "മ്യൂട്ട്",
+      "en": "Mute"
+    },
+    "meaning": {
+      "ml": "മറ്റേയാൾക്ക് നിങ്ങളെ കേൾക്കാൻ പറ്റില്ല.",
+      "en": "Stops the other person from hearing you."
+    },
+    "where": {
+      "ml": "ഫോൺ വിളിക്കുന്ന സ്ക്രീനിൽ.",
+      "en": "On the call screen."
+    },
+    "todo": {
+      "ml": "സംസാരിക്കാൻ വീണ്ടും അമർത്തുക.",
+      "en": "Tap it again to speak."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "keypad",
+    "category": "buttons",
+    "icon": "dialpad",
+    "name": {
+      "ml": "കീപാഡ്",
+      "en": "Keypad"
+    },
+    "meaning": {
+      "ml": "നമ്പർ ബട്ടണുകൾ കാണിക്കും.",
+      "en": "Shows the number buttons."
+    },
+    "where": {
+      "ml": "ഫോൺ വിളിക്കുന്ന സ്ക്രീനിൽ.",
+      "en": "On the call screen."
+    },
+    "todo": {
+      "ml": "നമ്പർ ഡയൽ ചെയ്യാൻ ഉപയോഗിക്കുക.",
+      "en": "Use it to dial a number."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "contacts",
+    "category": "buttons",
+    "icon": "contacts",
+    "name": {
+      "ml": "കോൺടാക്റ്റുകൾ",
+      "en": "Contacts"
+    },
+    "meaning": {
+      "ml": "സേവ് ചെയ്ത ഫോൺ നമ്പറുകൾ.",
+      "en": "Your saved phone numbers."
+    },
+    "where": {
+      "ml": "ഫോൺ ആപ്പിൽ.",
+      "en": "In the Phone app."
+    },
+    "todo": {
+      "ml": "വിളിക്കാനോ മെസേജ് അയയ്ക്കാനോ പേര് അമർത്തുക.",
+      "en": "Tap a name to call or message."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "video-call",
+    "category": "buttons",
+    "icon": "videocam",
+    "name": {
+      "ml": "വീഡിയോ കോൾ",
+      "en": "Video call"
+    },
+    "meaning": {
+      "ml": "ക്യാമറ അടയാളം. പരസ്പരം കണ്ട് സംസാരിക്കാം.",
+      "en": "A camera sign. Starts a call where you see each other."
+    },
+    "where": {
+      "ml": "ചാറ്റിന്റെ ഉള്ളിൽ.",
+      "en": "Inside a chat."
+    },
+    "todo": {
+      "ml": "അറിയുന്നവരെ മാത്രം വിളിക്കുക.",
+      "en": "Call only people you know."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "show-password",
+    "category": "buttons",
+    "icon": "visibility",
+    "name": {
+      "ml": "കാണിക്കുക",
+      "en": "Show text"
+    },
+    "meaning": {
+      "ml": "കണ്ണ്. ടൈപ്പ് ചെയ്ത മറഞ്ഞ അക്ഷരങ്ങൾ കാണിക്കും.",
+      "en": "An eye. Shows hidden letters you typed."
+    },
+    "where": {
+      "ml": "പാസ്‌വേഡ് ബോക്സിൽ.",
+      "en": "Inside password boxes."
+    },
+    "todo": {
+      "ml": "ആരും നോക്കുന്നില്ലെങ്കിൽ മാത്രം അമർത്തുക.",
+      "en": "Tap it only when nobody is watching."
+    },
+    "danger": {
+      "ml": "പാസ്‌വേഡ് ആരോടും പറയരുത്.",
+      "en": "Never tell a password to anyone."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "lock",
+    "category": "buttons",
+    "icon": "lock",
+    "name": {
+      "ml": "ലോക്ക്",
+      "en": "Lock"
+    },
+    "meaning": {
+      "ml": "പൂട്ട്. സ്ക്രീനോ മറ്റെന്തെങ്കിലുമോ സുരക്ഷിതമാക്കും.",
+      "en": "A padlock. Locks the screen or protects something."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "സ്ക്രീൻ ലോക്ക് ഓൺ ആക്കി വെക്കുക.",
+      "en": "Keep your screen lock on."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "bookmark",
+    "category": "buttons",
+    "icon": "bookmark",
+    "name": {
+      "ml": "ബുക്ക്മാർക്ക്",
+      "en": "Bookmark"
+    },
+    "meaning": {
+      "ml": "പേജ് പിന്നീട് കണ്ടെത്താൻ സൂക്ഷിക്കും.",
+      "en": "Saves a page so you can find it later."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "സൂക്ഷിക്കാൻ അമർത്തുക, മാറ്റാൻ വീണ്ടും അമർത്തുക.",
+      "en": "Tap it to save, tap again to remove."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "zoom",
+    "category": "buttons",
+    "icon": "zoom_in",
+    "name": {
+      "ml": "സൂം",
+      "en": "Zoom"
+    },
+    "meaning": {
+      "ml": "വലുതാക്കും. രണ്ട് വിരൽ അകറ്റിയും വലുതാക്കാം.",
+      "en": "Makes things bigger. You can also spread two fingers."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "സ്ക്രീനിൽ രണ്ട് വിരൽ അകറ്റുക.",
+      "en": "Spread two fingers on the screen."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "power",
+    "category": "buttons",
+    "icon": "power_settings_new",
+    "name": {
+      "ml": "പവർ",
+      "en": "Power"
+    },
+    "meaning": {
+      "ml": "ഫോൺ ഓൺ അല്ലെങ്കിൽ ഓഫ് ചെയ്യും.",
+      "en": "Switches the phone on or off."
+    },
+    "where": {
+      "ml": "ഫോണിന്റെ വശത്തെ ബട്ടൺ.",
+      "en": "Button on the side of the phone."
+    },
+    "todo": {
+      "ml": "\"Power off\", \"Restart\" കാണാൻ അമർത്തിപ്പിടിക്കുക.",
+      "en": "Press and hold to see \"Power off\" and \"Restart\"."
+    },
+    "todoReview": true
+  }
+]

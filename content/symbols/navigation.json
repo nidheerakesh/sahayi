@@ -1,0 +1,178 @@
+[
+  {
+    "id": "back",
+    "category": "navigation",
+    "icon": "arrow_back",
+    "name": {
+      "ml": "ബാക്ക്",
+      "en": "Back"
+    },
+    "meaning": {
+      "ml": "മുമ്പത്തെ സ്ക്രീനിലേക്ക് പോകും. ഒന്നും കേടാകില്ല.",
+      "en": "Goes back to the previous screen. It never breaks anything."
+    },
+    "where": {
+      "ml": "താഴെ ഇടത്ത്, അല്ലെങ്കിൽ വശത്ത് നിന്ന് വിരൽ നീക്കുക.",
+      "en": "Bottom left, or swipe in from the side edge."
+    },
+    "todo": {
+      "ml": "സംശയം തോന്നിയാൽ ബാക്ക് അമർത്തുക.",
+      "en": "Press Back if you are lost or unsure."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "home",
+    "category": "navigation",
+    "icon": "home",
+    "name": {
+      "ml": "ഹോം",
+      "en": "Home"
+    },
+    "meaning": {
+      "ml": "ആപ്പുകൾ ഉള്ള പ്രധാന സ്ക്രീനിലേക്ക് പോകും.",
+      "en": "Goes to the main screen with your apps."
+    },
+    "where": {
+      "ml": "താഴെ നടുവിൽ, വട്ട ബട്ടൺ അല്ലെങ്കിൽ ഒരു വര.",
+      "en": "Bottom middle, a round button or a line."
+    },
+    "todo": {
+      "ml": "പുതുതായി തുടങ്ങാൻ ഹോം അമർത്തുക. ആപ്പുകൾ സുരക്ഷിതമാണ്.",
+      "en": "Press Home to start fresh. Apps stay safe."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "recents",
+    "category": "navigation",
+    "icon": "crop_square",
+    "name": {
+      "ml": "അടുത്തിടെ തുറന്ന ആപ്പുകൾ",
+      "en": "Recent apps"
+    },
+    "meaning": {
+      "ml": "അടുത്തിടെ തുറന്ന ആപ്പുകൾ കാണിക്കും.",
+      "en": "Shows the apps you opened recently."
+    },
+    "where": {
+      "ml": "താഴെ വലത്ത്, ചതുര ബട്ടൺ, അല്ലെങ്കിൽ മുകളിലേക്ക് വലിച്ച് പിടിക്കുക.",
+      "en": "Bottom right, a square button, or swipe up and hold."
+    },
+    "todo": {
+      "ml": "ആപ്പ് അമർത്തി തുറക്കുക. വശത്തേക്ക് നീക്കി അടയ്ക്കുക.",
+      "en": "Tap an app to open it. Swipe it away to close it."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "more-options",
+    "category": "navigation",
+    "icon": "more_vert",
+    "name": {
+      "ml": "കൂടുതൽ ഓപ്ഷനുകൾ",
+      "en": "More options"
+    },
+    "meaning": {
+      "ml": "മൂന്ന് കുത്തുകൾ. കൂടുതൽ ഓപ്ഷനുകളുടെ പട്ടിക തുറക്കും.",
+      "en": "Three dots in a line. Opens a list of more choices."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളുടെയും മുകളിൽ വലത്തേ മൂല.",
+      "en": "Top right corner of many apps."
+    },
+    "todo": {
+      "ml": "കൂടുതൽ ഓപ്ഷൻ കാണാൻ അമർത്തുക.",
+      "en": "Tap it to see more choices."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "hamburger-menu",
+    "category": "navigation",
+    "icon": "menu",
+    "name": {
+      "ml": "മെനു",
+      "en": "Menu"
+    },
+    "meaning": {
+      "ml": "മൂന്ന് വരകൾ. ആപ്പിന്റെ വശത്തെ മെനു തുറക്കും.",
+      "en": "Three lines. Opens the side menu of the app."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളുടെയും മുകളിൽ ഇടത്തേ മൂല.",
+      "en": "Top left corner of many apps."
+    },
+    "todo": {
+      "ml": "അമർത്തിയിട്ട് വേണ്ടത് തിരഞ്ഞെടുക്കുക.",
+      "en": "Tap it, then choose what you want."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "close",
+    "category": "navigation",
+    "icon": "close",
+    "name": {
+      "ml": "ക്ലോസ്",
+      "en": "Close"
+    },
+    "meaning": {
+      "ml": "X അടയാളം. ഈ വിൻഡോ അല്ലെങ്കിൽ സ്ക്രീൻ അടയ്ക്കും.",
+      "en": "An X mark. Closes this window or screen."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "X അമർത്തി അടയ്ക്കുക.",
+      "en": "Tap X to close it."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "search",
+    "category": "navigation",
+    "icon": "search",
+    "name": {
+      "ml": "സെർച്ച്",
+      "en": "Search"
+    },
+    "meaning": {
+      "ml": "ഭൂതക്കണ്ണാടി. ടൈപ്പ് ചെയ്ത് എന്തെങ്കിലും തിരയാം.",
+      "en": "A magnifying glass. Lets you type to find something."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "അമർത്തിയിട്ട് പേരോ വാക്കോ ടൈപ്പ് ചെയ്യുക.",
+      "en": "Tap it, then type a name or word."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "swipe-up-home",
+    "category": "navigation",
+    "icon": "keyboard_arrow_up",
+    "name": {
+      "ml": "മുകളിലേക്ക് വലിക്കുക",
+      "en": "Swipe up"
+    },
+    "meaning": {
+      "ml": "താഴെ നിന്ന് മുകളിലേക്ക് വലിച്ചാൽ എല്ലാ ആപ്പുകളും കാണാം.",
+      "en": "Swiping up from the bottom shows all your apps."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ താഴെ.",
+      "en": "At the bottom of the screen."
+    },
+    "todo": {
+      "ml": "ഒരു വിരൽ പതുക്കെ മുകളിലേക്ക് നീക്കുക.",
+      "en": "Slide one finger up slowly."
+    },
+    "todoReview": true
+  }
+]

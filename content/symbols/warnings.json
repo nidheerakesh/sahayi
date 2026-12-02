@@ -1,0 +1,354 @@
+[
+  {
+    "id": "camera-mic-dot",
+    "category": "warnings",
+    "icon": "fiber_manual_record",
+    "name": {
+      "ml": "പച്ച കുത്ത്",
+      "en": "Green dot"
+    },
+    "meaning": {
+      "ml": "ചെറിയ പച്ച കുത്ത്. ക്യാമറയോ മൈക്കോ ഇപ്പോൾ ഉപയോഗത്തിലാണ്.",
+      "en": "A small green dot. Camera or microphone is in use now."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ഏത് ആപ്പ് എന്ന് നോക്കുക. അറിയില്ലെങ്കിൽ അടയ്ക്കുക.",
+      "en": "Check which app is using it. Close it if unknown."
+    },
+    "danger": {
+      "ml": "പച്ച കുത്ത് എന്നാൽ ആരോ കാണുന്നു, കേൾക്കുന്നു. നോക്കുക.",
+      "en": "Green dot, someone sees or hears. Check."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "screen-sharing",
+    "category": "warnings",
+    "icon": "screen_share",
+    "name": {
+      "ml": "സ്ക്രീൻ ഷെയറിംഗ്",
+      "en": "Screen sharing"
+    },
+    "meaning": {
+      "ml": "നിങ്ങളുടെ സ്ക്രീനിലെ എല്ലാം ഇപ്പോൾ ആർക്കോ കാണാം.",
+      "en": "Someone can see everything on your screen right now."
+    },
+    "where": {
+      "ml": "മുകളിൽ, അല്ലെങ്കിൽ സ്ക്രീനിലെ ബാനറിൽ.",
+      "en": "At the top, or a banner on the screen."
+    },
+    "todo": {
+      "ml": "ഉടനെ \"Stop sharing\" അമർത്തുക. എന്നിട്ട് കുടുംബത്തോട് പറയുക.",
+      "en": "Tap \"Stop sharing\" now. Then tell family."
+    },
+    "danger": {
+      "ml": "സ്ക്രീൻ ഷെയർ എന്നാൽ പിനും OTP യും കാണും. നിർത്തുക.",
+      "en": "Screen shared means PIN and OTP seen. Stop."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "permission-dialog",
+    "category": "warnings",
+    "icon": "shield_question",
+    "name": {
+      "ml": "അനുമതി ബോക്സ്",
+      "en": "Permission box"
+    },
+    "meaning": {
+      "ml": "ആപ്പ് ക്യാമറ, കോൺടാക്റ്റ്, ലൊക്കേഷൻ തുടങ്ങിയവ ഉപയോഗിക്കാൻ അനുമതി ചോദിക്കുന്നു.",
+      "en": "An app asks to use your camera, contacts, location or more."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ നടുവിൽ ഒരു ബോക്സ്.",
+      "en": "A box in the middle of the screen."
+    },
+    "todo": {
+      "ml": "ചോദിക്കുക: ആപ്പിന് ഇത് വേണോ? വേണ്ടെങ്കിൽ \"Don't allow\" അമർത്തുക.",
+      "en": "Ask: does this app need it? If not, tap \"Don't allow\"."
+    },
+    "danger": {
+      "ml": "ഉറപ്പില്ലെങ്കിൽ \"Don't allow\" അമർത്തുക.",
+      "en": "Not sure? Tap \"Don't allow\"."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "unknown-apk",
+    "category": "warnings",
+    "icon": "android",
+    "name": {
+      "ml": "അറിയാത്ത ആപ്പ് ഇൻസ്റ്റാൾ",
+      "en": "Install unknown app"
+    },
+    "meaning": {
+      "ml": "പ്ലേ സ്റ്റോറിൽ നിന്നല്ലാത്ത ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യാൻ ഫോൺ ചോദിക്കുന്നു.",
+      "en": "The phone asks to install an app that did not come from Play Store."
+    },
+    "where": {
+      "ml": "ഫയലോ ലിങ്കോ തുറന്നശേഷം വരുന്ന ബോക്സ്.",
+      "en": "A box after opening a file or link."
+    },
+    "todo": {
+      "ml": "\"Cancel\" അമർത്തുക. കുടുംബത്തെ കാണിക്കുക.",
+      "en": "Tap \"Cancel\". Show it to family."
+    },
+    "danger": {
+      "ml": "ആപ്പ് പ്ലേ സ്റ്റോറിൽ നിന്ന് മാത്രം. ലിങ്കിൽ നിന്ന് വേണ്ട.",
+      "en": "Apps only from Play Store. Never from links."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "accessibility-access",
+    "category": "warnings",
+    "icon": "accessibility_new",
+    "name": {
+      "ml": "ആക്സസിബിലിറ്റി ആക്സസ്",
+      "en": "Accessibility access"
+    },
+    "meaning": {
+      "ml": "ആപ്പ് നിങ്ങളുടെ സ്ക്രീൻ വായിക്കാനോ നിയന്ത്രിക്കാനോ ചോദിക്കുന്നു.",
+      "en": "An app asks to control or read your screen."
+    },
+    "where": {
+      "ml": "സെറ്റിംഗ്സിൽ, ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്തശേഷം.",
+      "en": "In Settings, after installing an app."
+    },
+    "todo": {
+      "ml": "ബാക്ക് അമർത്തുക. ഓൺ ആക്കരുത്.",
+      "en": "Tap Back. Do not turn it on."
+    },
+    "danger": {
+      "ml": "തട്ടിപ്പ് ആപ്പുകൾ മോഷ്ടിക്കാൻ ഇത് ചോദിക്കും. വേണ്ട എന്ന് പറയുക.",
+      "en": "Scam apps ask for this to steal. Say no."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "draw-over-apps",
+    "category": "warnings",
+    "icon": "layers",
+    "name": {
+      "ml": "മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ കാണിക്കുക",
+      "en": "Display over other apps"
+    },
+    "meaning": {
+      "ml": "ആപ്പ് മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ കാണിക്കാൻ ആഗ്രഹിക്കുന്നു.",
+      "en": "An app wants to draw on top of other apps."
+    },
+    "where": {
+      "ml": "സെറ്റിംഗ്സിലോ പോപ്പ്അപ്പ് ബോക്സിലോ.",
+      "en": "In Settings or a pop-up box."
+    },
+    "todo": {
+      "ml": "കുടുംബം പറയാതെ അനുവദിക്കരുത്.",
+      "en": "Do not allow unless family says so."
+    },
+    "danger": {
+      "ml": "വ്യാജ സ്ക്രീനുകൾ ഇവിടെ ഒളിക്കും. അനുവദിക്കരുത്.",
+      "en": "Fake screens hide here. Do not allow."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "play-protect",
+    "category": "warnings",
+    "icon": "security",
+    "name": {
+      "ml": "പ്ലേ പ്രൊട്ടക്റ്റ്",
+      "en": "Play Protect"
+    },
+    "meaning": {
+      "ml": "ഗൂഗിൾ നിങ്ങളുടെ ആപ്പുകൾ അപകടമുണ്ടോ എന്ന് പരിശോധിക്കുന്നു.",
+      "en": "Google checks your apps for harm."
+    },
+    "where": {
+      "ml": "പ്ലേ സ്റ്റോറിലും മുന്നറിയിപ്പിലും.",
+      "en": "In the Play Store and in warnings."
+    },
+    "todo": {
+      "ml": "ആപ്പിനെക്കുറിച്ച് മുന്നറിയിപ്പ് തന്നാൽ ആ ആപ്പ് നീക്കുക.",
+      "en": "If it warns about an app, remove that app."
+    },
+    "danger": {
+      "ml": "പ്ലേ പ്രൊട്ടക്റ്റ് പറഞ്ഞാൽ കേൾക്കുക.",
+      "en": "Play Protect warns, so listen."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "warning-triangle",
+    "category": "warnings",
+    "icon": "warning",
+    "name": {
+      "ml": "മുന്നറിയിപ്പ്",
+      "en": "Warning"
+    },
+    "meaning": {
+      "ml": "അടയാളമുള്ള ത്രികോണം. ശ്രദ്ധിക്കേണ്ട കാര്യമുണ്ട്.",
+      "en": "A triangle with a mark. Something needs your care."
+    },
+    "where": {
+      "ml": "പല ആപ്പുകളിലും.",
+      "en": "Inside many apps."
+    },
+    "todo": {
+      "ml": "നിർത്തി എഴുത്ത് വായിക്കുക. സംശയമുണ്ടെങ്കിൽ കുടുംബത്തോട് ചോദിക്കുക.",
+      "en": "Stop and read the words. Ask family if unsure."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "storage-full",
+    "category": "warnings",
+    "icon": "storage",
+    "name": {
+      "ml": "സ്റ്റോറേജ് നിറഞ്ഞു",
+      "en": "Storage full"
+    },
+    "meaning": {
+      "ml": "ഫോട്ടോയ്ക്കും ആപ്പിനും സ്ഥലം ബാക്കിയില്ല.",
+      "en": "The phone has no space left for photos and apps."
+    },
+    "where": {
+      "ml": "നോട്ടിഫിക്കേഷനിൽ.",
+      "en": "In a notification."
+    },
+    "todo": {
+      "ml": "ഫോട്ടോകൾ മാറ്റാൻ കുടുംബത്തോട് സഹായം ചോദിക്കുക.",
+      "en": "Ask family to help move photos away."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "software-update",
+    "category": "warnings",
+    "icon": "system_update_alt",
+    "name": {
+      "ml": "സോഫ്റ്റ്‌വെയർ അപ്ഡേറ്റ്",
+      "en": "Software update"
+    },
+    "meaning": {
+      "ml": "ഫോൺ സിസ്റ്റത്തിന്റെ പുതിയ പതിപ്പ് തയ്യാറാണ്.",
+      "en": "A new version of the phone system is ready."
+    },
+    "where": {
+      "ml": "നോട്ടിഫിക്കേഷനിലോ സെറ്റിംഗ്സിലോ.",
+      "en": "In a notification or in Settings."
+    },
+    "todo": {
+      "ml": "വൈഫൈയിലും ചാർജിലും ഇരിക്കുമ്പോൾ ഇൻസ്റ്റാൾ ചെയ്യുക.",
+      "en": "Install when on Wi-Fi and the phone is charging."
+    },
+    "danger": {
+      "ml": "അപ്ഡേറ്റ് സെറ്റിംഗ്സിൽ നിന്ന് മാത്രം, ലിങ്കിൽ നിന്ന് വേണ്ട.",
+      "en": "Update from Settings only, not from a link."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "app-not-responding",
+    "category": "warnings",
+    "icon": "hourglass_empty",
+    "name": {
+      "ml": "ആപ്പ് പ്രതികരിക്കുന്നില്ല",
+      "en": "App not responding"
+    },
+    "meaning": {
+      "ml": "ആപ്പ് ഉറച്ചുപോയി. കാത്തിരിക്കണോ അടയ്ക്കണോ എന്ന് ചോദിക്കും.",
+      "en": "The app is stuck. A box asks to wait or close."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ നടുവിൽ ഒരു ബോക്സ്.",
+      "en": "A box in the middle of the screen."
+    },
+    "todo": {
+      "ml": "ആദ്യം \"Wait\" അമർത്തുക. പിന്നെയും ഉറച്ചാൽ \"Close app\" അമർത്തുക.",
+      "en": "Tap \"Wait\" first. If still stuck, tap \"Close app\"."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "unknown-caller",
+    "category": "warnings",
+    "icon": "phone_in_talk",
+    "name": {
+      "ml": "അറിയാത്ത വിളി",
+      "en": "Unknown caller"
+    },
+    "meaning": {
+      "ml": "കോൺടാക്റ്റിൽ ഇല്ലാത്ത നമ്പറിൽ നിന്നുള്ള വിളി.",
+      "en": "A call from a number not in your contacts."
+    },
+    "where": {
+      "ml": "ഫോൺ വിളിക്കുന്ന സ്ക്രീനിൽ.",
+      "en": "On the call screen."
+    },
+    "todo": {
+      "ml": "ഉറപ്പില്ലെങ്കിൽ എടുക്കരുത്. കുടുംബത്തെ വിളിക്കുക.",
+      "en": "If unsure, do not answer. Call family."
+    },
+    "danger": {
+      "ml": "പോലീസ് വീഡിയോ കോളിൽ അറസ്റ്റ് ചെയ്യില്ല. കട്ട് ചെയ്യുക.",
+      "en": "Police never arrest on video call. Hang up."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "spam-call",
+    "category": "warnings",
+    "icon": "report",
+    "name": {
+      "ml": "സ്പാം കോൾ",
+      "en": "Spam call"
+    },
+    "meaning": {
+      "ml": "ഈ കോൾ തട്ടിപ്പായിരിക്കാം എന്ന് ഫോൺ കരുതുന്നു.",
+      "en": "The phone thinks this call may be a scam."
+    },
+    "where": {
+      "ml": "ഫോൺ വിളിക്കുന്ന സ്ക്രീനിൽ.",
+      "en": "On the call screen."
+    },
+    "todo": {
+      "ml": "എടുക്കരുത്. വേണമെങ്കിൽ \"Block\" അമർത്തുക.",
+      "en": "Do not answer. Tap \"Block\" if you want."
+    },
+    "danger": {
+      "ml": "ബാങ്ക് ഒരിക്കലും കോളിൽ OTP യോ പിനോ ചോദിക്കില്ല.",
+      "en": "Banks never ask for OTP or PIN on a call."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "unsafe-link",
+    "category": "warnings",
+    "icon": "link_off",
+    "name": {
+      "ml": "സുരക്ഷിതമല്ലാത്ത ലിങ്ക്",
+      "en": "Unsafe link"
+    },
+    "meaning": {
+      "ml": "വ്യാജ സൈറ്റിലേക്ക് കൊണ്ടുപോകാവുന്ന ലിങ്ക്.",
+      "en": "A link that may take you to a fake site."
+    },
+    "where": {
+      "ml": "മെസേജിലും ഇമെയിലിലും.",
+      "en": "In messages and emails."
+    },
+    "todo": {
+      "ml": "പ്രതീക്ഷിക്കാത്ത ലിങ്കുകൾ അമർത്തരുത്.",
+      "en": "Do not tap links you did not expect."
+    },
+    "danger": {
+      "ml": "പ്രതീക്ഷിക്കാത്ത ലിങ്കോ? അമർത്തരുത്.",
+      "en": "Unexpected link? Do not tap."
+    },
+    "todoReview": true
+  }
+]

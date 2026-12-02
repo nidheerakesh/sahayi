@@ -1,0 +1,286 @@
+[
+  {
+    "id": "qr-code",
+    "category": "payments",
+    "icon": "qr_code_scanner",
+    "name": {
+      "ml": "QR കോഡ്",
+      "en": "QR code"
+    },
+    "meaning": {
+      "ml": "ചെറിയ കട്ടകളുള്ള ചതുരം. സ്കാൻ ചെയ്താൽ പണം പോകാം.",
+      "en": "A square of small blocks. Scanning it can send money out."
+    },
+    "where": {
+      "ml": "Google Pay പോലുള്ള പേയ്മെന്റ് ആപ്പുകളിൽ.",
+      "en": "In payment apps like Google Pay."
+    },
+    "todo": {
+      "ml": "കടയിൽ പണം കൊടുക്കാൻ മാത്രം സ്കാൻ ചെയ്യുക. പേരും തുകയും നോക്കുക.",
+      "en": "Scan only at a shop to pay. Check the name and amount."
+    },
+    "danger": {
+      "ml": "പണം കൊടുക്കാൻ മാത്രം സ്കാൻ. വാങ്ങാൻ സ്കാൻ വേണ്ട.",
+      "en": "Scan to pay only. Never scan to receive money."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "collect-request",
+    "category": "payments",
+    "icon": "request_quote",
+    "name": {
+      "ml": "കളക്ട് റിക്വസ്റ്റ്",
+      "en": "Collect request"
+    },
+    "meaning": {
+      "ml": "ആരോ നിങ്ങളോട് പണം അയയ്ക്കാൻ ആവശ്യപ്പെടുന്നു.",
+      "en": "Someone is asking you to send money to them."
+    },
+    "where": {
+      "ml": "Google Pay പോലുള്ള പേയ്മെന്റ് ആപ്പുകളിൽ.",
+      "en": "In payment apps like Google Pay."
+    },
+    "todo": {
+      "ml": "പ്രതീക്ഷിച്ചതല്ലെങ്കിൽ അംഗീകരിക്കരുത്. \"Decline\" അമർത്തുക.",
+      "en": "Do not approve if you did not expect it. Tap \"Decline\"."
+    },
+    "danger": {
+      "ml": "റിക്വസ്റ്റ് പണം എടുക്കും. അപരിചിതരുടേത് അംഗീകരിക്കരുത്.",
+      "en": "A request takes money. Never approve it from strangers."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "upi-pin",
+    "category": "payments",
+    "icon": "password",
+    "name": {
+      "ml": "UPI പിൻ",
+      "en": "UPI PIN"
+    },
+    "meaning": {
+      "ml": "അക്കൗണ്ടിൽ നിന്ന് പണം പോകാൻ വേണ്ട രഹസ്യ നമ്പർ.",
+      "en": "A secret number that lets money leave your account."
+    },
+    "where": {
+      "ml": "പണം അയയ്ക്കുമ്പോൾ.",
+      "en": "When you send money."
+    },
+    "todo": {
+      "ml": "നിങ്ങൾ തന്നെ പണം കൊടുക്കുമ്പോൾ മാത്രം അടിക്കുക.",
+      "en": "Type it only when you pay someone yourself."
+    },
+    "danger": {
+      "ml": "പിൻ പണം കൊടുക്കാൻ മാത്രം. വാങ്ങാൻ വേണ്ട.",
+      "en": "PIN is for paying only. Never to receive."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "otp",
+    "category": "payments",
+    "icon": "sms",
+    "name": {
+      "ml": "OTP",
+      "en": "OTP"
+    },
+    "meaning": {
+      "ml": "എന്തെങ്കിലും ഉറപ്പിക്കാൻ SMS ആയി വരുന്ന ഒരു തവണ കോഡ്.",
+      "en": "A one time code sent by SMS to confirm something."
+    },
+    "where": {
+      "ml": "ടെക്സ്റ്റ് മെസേജിൽ.",
+      "en": "In a text message."
+    },
+    "todo": {
+      "ml": "നിങ്ങൾ തുടങ്ങിയ സ്ക്രീനിൽ മാത്രം ഉപയോഗിക്കുക.",
+      "en": "Use it only on the screen you started yourself."
+    },
+    "danger": {
+      "ml": "OTP നിങ്ങളുടേതാണ്. ആരോടും പറയരുത്.",
+      "en": "OTP is yours. Never tell anyone."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "rupee",
+    "category": "payments",
+    "icon": "currency_rupee",
+    "name": {
+      "ml": "രൂപ",
+      "en": "Rupee"
+    },
+    "meaning": {
+      "ml": "പണത്തിന്റെ അടയാളം. തുക കാണിക്കും.",
+      "en": "The money sign. Shows an amount of money."
+    },
+    "where": {
+      "ml": "Google Pay പോലുള്ള പേയ്മെന്റ് ആപ്പുകളിൽ.",
+      "en": "In payment apps like Google Pay."
+    },
+    "todo": {
+      "ml": "പണം കൊടുക്കുന്നതിന് മുമ്പ് തുക രണ്ടുതവണ വായിക്കുക.",
+      "en": "Read the amount twice before you pay."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "payment-success",
+    "category": "payments",
+    "icon": "check_circle",
+    "name": {
+      "ml": "പണം കൊടുത്തു",
+      "en": "Payment done"
+    },
+    "meaning": {
+      "ml": "പച്ച ശരി അടയാളം. പണം അയച്ചു കഴിഞ്ഞു.",
+      "en": "A green tick. The money was sent."
+    },
+    "where": {
+      "ml": "Google Pay പോലുള്ള പേയ്മെന്റ് ആപ്പുകളിൽ.",
+      "en": "In payment apps like Google Pay."
+    },
+    "todo": {
+      "ml": "കടക്കാരൻ ചോദിച്ചാൽ കാണിക്കുക.",
+      "en": "Show it to the shop if asked."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "payment-pending",
+    "category": "payments",
+    "icon": "pending",
+    "name": {
+      "ml": "പണം പാതിവഴിയിൽ",
+      "en": "Payment pending"
+    },
+    "meaning": {
+      "ml": "പണം ഇപ്പോഴും പോയിക്കൊണ്ടിരിക്കുന്നു.",
+      "en": "The payment is still on its way."
+    },
+    "where": {
+      "ml": "Google Pay പോലുള്ള പേയ്മെന്റ് ആപ്പുകളിൽ.",
+      "en": "In payment apps like Google Pay."
+    },
+    "todo": {
+      "ml": "കുറച്ച് മിനിറ്റ് കാത്തിരിക്കുക. വീണ്ടും അയയ്ക്കരുത്.",
+      "en": "Wait a few minutes. Do not pay again."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "payment-failed",
+    "category": "payments",
+    "icon": "error",
+    "name": {
+      "ml": "പണം പോയില്ല",
+      "en": "Payment failed"
+    },
+    "meaning": {
+      "ml": "ചുവന്ന അടയാളം. പണം പോയില്ല.",
+      "en": "A red mark. The payment did not go through."
+    },
+    "where": {
+      "ml": "Google Pay പോലുള്ള പേയ്മെന്റ് ആപ്പുകളിൽ.",
+      "en": "In payment apps like Google Pay."
+    },
+    "todo": {
+      "ml": "ബാലൻസ് നോക്കി ഒരു തവണ വീണ്ടും ശ്രമിക്കുക.",
+      "en": "Check your balance, then try again once."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "bank-account",
+    "category": "payments",
+    "icon": "account_balance",
+    "name": {
+      "ml": "ബാങ്ക് അക്കൗണ്ട്",
+      "en": "Bank account"
+    },
+    "meaning": {
+      "ml": "ബാങ്ക് കെട്ടിടം. നിങ്ങളുടെ ബാങ്ക് അക്കൗണ്ട് കാണിക്കും.",
+      "en": "A bank building. Shows your bank account."
+    },
+    "where": {
+      "ml": "Google Pay പോലുള്ള പേയ്മെന്റ് ആപ്പുകളിൽ.",
+      "en": "In payment apps like Google Pay."
+    },
+    "todo": {
+      "ml": "സ്വന്തം ബാങ്ക് അക്കൗണ്ട് മാത്രം ചേർക്കുക.",
+      "en": "Link only your own bank account."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "verified-name",
+    "category": "payments",
+    "icon": "verified",
+    "name": {
+      "ml": "സ്ഥിരീകരിച്ച പേര്",
+      "en": "Verified name"
+    },
+    "meaning": {
+      "ml": "പേരിന് അടുത്ത് ബാഡ്ജ്. ആപ്പ് ഈ അക്കൗണ്ട് പരിശോധിച്ചു.",
+      "en": "A badge near a name. The app checked this account."
+    },
+    "where": {
+      "ml": "Google Pay പോലുള്ള പേയ്മെന്റ് ആപ്പുകളിൽ.",
+      "en": "In payment apps like Google Pay."
+    },
+    "todo": {
+      "ml": "പണം കൊടുക്കേണ്ട ആളുടെ പേരുമായി ഒത്തുനോക്കുക.",
+      "en": "Match the name with the person you want to pay."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "wallet",
+    "category": "payments",
+    "icon": "account_balance_wallet",
+    "name": {
+      "ml": "വാലറ്റ്",
+      "en": "Wallet"
+    },
+    "meaning": {
+      "ml": "ആപ്പിനുള്ളിൽ സൂക്ഷിച്ച പണം.",
+      "en": "Money stored inside an app."
+    },
+    "where": {
+      "ml": "Google Pay പോലുള്ള പേയ്മെന്റ് ആപ്പുകളിൽ.",
+      "en": "In payment apps like Google Pay."
+    },
+    "todo": {
+      "ml": "കുറച്ച് പണം മാത്രം ഇടുക.",
+      "en": "Keep only a small amount in it."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "send-money",
+    "category": "payments",
+    "icon": "send_money",
+    "name": {
+      "ml": "പണം അയയ്ക്കുക",
+      "en": "Send money"
+    },
+    "meaning": {
+      "ml": "ഒരാൾക്ക് പണം കൊടുക്കാനുള്ള സ്ക്രീൻ തുറക്കും.",
+      "en": "Opens the screen to pay a person."
+    },
+    "where": {
+      "ml": "Google Pay പോലുള്ള പേയ്മെന്റ് ആപ്പുകളിൽ.",
+      "en": "In payment apps like Google Pay."
+    },
+    "todo": {
+      "ml": "ആളെ തിരഞ്ഞെടുത്ത് പേര് നോക്കി പണം കൊടുക്കുക.",
+      "en": "Choose the person, check the name, then pay."
+    },
+    "danger": {
+      "ml": "അയച്ച പണം തിരിച്ചുവിളിക്കാൻ പറ്റില്ല.",
+      "en": "Money sent cannot be called back."
+    },
+    "todoReview": true
+  }
+]
