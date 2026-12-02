@@ -1,0 +1,133 @@
+{
+  "id": "l2-sms-read-reply",
+  "level": 2,
+  "module": "sms",
+  "order": 12,
+  "type": "guide",
+  "title": {
+    "ml": "SMS വായിക്കുകയും മറുപടി അയയ്ക്കുകയും ചെയ്യുക",
+    "en": "Read and reply to a text message"
+  },
+  "summary": {
+    "ml": "{address}, ഒരു സാധാരണ SMS വായിച്ച് മറുപടി അയയ്ക്കാം.",
+    "en": "{address}, read a normal text message and reply to it."
+  },
+  "icon": "sms",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, ഹോം സ്ക്രീനിൽ \"Messages\" എന്ന ആപ്പ് കണ്ടുപിടിക്കുക.",
+        "en": "{address}, find the app called \"Messages\" on the home screen."
+      },
+      "image": "images/l2-sms-read-reply/step1.svg",
+      "mark": {
+        "x": 24.0,
+        "y": 41.7,
+        "r": 15,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "അതിൽ അമർത്തുക. സന്ദേശങ്ങളുടെ പട്ടിക തുറക്കും. പുതിയവ കട്ടിയിൽ കാണാം.",
+        "en": "Tap it. A list of messages opens. New ones are in bold."
+      },
+      "image": "images/l2-sms-read-reply/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 20.6,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വായിക്കാൻ ഒരു വരിയിൽ അമർത്തുക. സന്ദേശം മുഴുവൻ തുറക്കും.",
+        "en": "Tap a row to read it. The message opens in full."
+      },
+      "image": "images/l2-sms-read-reply/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 20.6,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "പതുക്കെ വായിക്കുക. അതിലെ ഒരു ലിങ്കിലും അമർത്തരുത്.",
+        "en": "Read it slowly. Do not tap any link inside it."
+      },
+      "image": "images/l2-sms-read-reply/step5.svg",
+      "mark": {
+        "x": 35.0,
+        "y": 20.3,
+        "r": 24,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "അപരിചിതരുടെ സന്ദേശങ്ങളിലെ ലിങ്കുകൾ വ്യാജമാകാം.",
+        "en": "Links in messages from strangers can be fake."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറുപടി അയയ്ക്കാൻ താഴത്തെ \"Text message\" എന്ന പെട്ടിയിൽ അമർത്തുക.",
+        "en": "To reply, tap the box at the bottom that says \"Text message\"."
+      },
+      "image": "images/l2-sms-read-reply/step6.svg",
+      "mark": {
+        "x": 38.0,
+        "y": 88.3,
+        "r": 18,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "കീബോർഡ് ഉപയോഗിച്ച് മറുപടി ടൈപ്പ് ചെയ്യുക.",
+        "en": "Type your reply with the keyboard."
+      },
+      "image": "images/l2-sms-read-reply/step7.svg",
+      "mark": {
+        "x": 38.0,
+        "y": 88.3,
+        "r": 18,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വലതുവശത്തെ \"Send\" അമ്പടയാള ബട്ടണിൽ അമർത്തുക.",
+        "en": "Tap the \"Send\" arrow button on the right."
+      },
+      "image": "images/l2-sms-read-reply/step8.svg",
+      "mark": {
+        "x": 86.0,
+        "y": 88.3,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "നിങ്ങളുടെ മറുപടി വലതുവശത്ത് വരും.",
+        "en": "Your reply appears on the right side."
+      },
+      "image": "images/l2-sms-read-reply/step9.svg",
+      "mark": {
+        "x": 62.5,
+        "y": 28.1,
+        "r": 24,
+        "kind": "circle"
+      }
+    }
+  ]
+}
