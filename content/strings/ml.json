@@ -77,5 +77,22 @@
   "symbols.missing": "ഈ ചിഹ്നം ചിത്രനിഘണ്ടുവിൽ ഇല്ല.",
   "audio.listen": "കേൾക്കുക",
   "audio.noVoice": "ഈ ഫോണിൽ മലയാളം ശബ്ദം ഇല്ല. വാചകം ഇവിടെ കാണാം.",
-  "audio.unsupported": "ഈ ഫോണിൽ ഉറക്കെ വായിക്കാൻ കഴിയില്ല. വാചകം ഇവിടെ കാണാം."
+  "audio.unsupported": "ഈ ഫോണിൽ ഉറക്കെ വായിക്കാൻ കഴിയില്ല. വാചകം ഇവിടെ കാണാം.",
+  "player.challengeDone": "പൂർത്തിയായി",
+  "player.waitFamily": "കുടുംബം സ്ഥിരീകരിക്കാൻ കാത്തിരിക്കുന്നു",
+  "player.familyConfirmed": "കുടുംബം ഇത് സ്ഥിരീകരിച്ചു.",
+  "player.quiz.ask": "ഈ ചിഹ്നത്തിന്റെ അർത്ഥം എന്താണ്?",
+  "player.quiz.right": "അതെ, ഇത് ശരിയാണ്.",
+  "player.quiz.retry": "അല്ല. ഒന്നുകൂടി നോക്കി മറ്റൊരു ഉത്തരം ശ്രമിക്കുക. ഒന്നും കേടായിട്ടില്ല.",
+  "player.scenario.sms": "എസ്എംഎസ് സന്ദേശം",
+  "player.scenario.whatsapp": "വാട്സ്ആപ്പ് സന്ദേശം",
+  "player.scenario.call": "ഫോൺ വിളി",
+  "player.scenario.popup": "സ്ക്രീനിലെ പോപ്പ്-അപ്പ്",
+  "player.scenario.pick": "നിങ്ങൾ എന്ത് ചെയ്യും?",
+  "player.scenario.right": "ശരി",
+  "player.scenario.wrong": "സുരക്ഷിതമല്ല",
+  "player.scenario.continue": "തുടരുക",
+  "player.rule.title": "ഇത് ഓർക്കുക",
+  "player.rule.shield": "സുരക്ഷാ നിയമം",
+  "player.iDidIt": "ഞാൻ ചെയ്തു"
 }

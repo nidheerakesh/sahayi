@@ -77,5 +77,22 @@
   "symbols.missing": "This symbol is not in the picture dictionary.",
   "audio.listen": "Listen",
   "audio.noVoice": "This phone has no Malayalam voice. The text is shown here.",
-  "audio.unsupported": "This phone cannot read text aloud. The text is shown here."
+  "audio.unsupported": "This phone cannot read text aloud. The text is shown here.",
+  "player.challengeDone": "Done",
+  "player.waitFamily": "Waiting for family to confirm",
+  "player.familyConfirmed": "Your family has confirmed this.",
+  "player.quiz.ask": "What does this sign mean?",
+  "player.quiz.right": "Yes, that is right.",
+  "player.quiz.retry": "Not this one. Look again and try another answer. Nothing is broken.",
+  "player.scenario.sms": "Text message",
+  "player.scenario.whatsapp": "WhatsApp message",
+  "player.scenario.call": "Phone call",
+  "player.scenario.popup": "Pop-up on the screen",
+  "player.scenario.pick": "What would you do?",
+  "player.scenario.right": "Right",
+  "player.scenario.wrong": "Not safe",
+  "player.scenario.continue": "Continue",
+  "player.rule.title": "Remember this",
+  "player.rule.shield": "Safety rule",
+  "player.iDidIt": "I did it"
 }
