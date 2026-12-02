@@ -1,0 +1,20 @@
+{
+  "id": "read-message-amma",
+  "title": { "ml": "Amma യുടെ മെസേജ് വായിക്കുക", "en": "Read a message from Amma" },
+  "app": "home",
+  "steps": [
+    {
+      "target": "app-messages",
+      "hint": { "ml": "\"Messages\" അമർത്തുക.", "en": "Tap \"Messages\"." }
+    },
+    {
+      "target": "thread-amma",
+      "hint": { "ml": "\"Amma\" അമർത്തുക. മെസേജ് തുറക്കും.", "en": "Tap \"Amma\". The conversation opens." }
+    },
+    {
+      "target": "nav-back",
+      "hint": { "ml": "താഴെയുള്ള ബാക്ക് അമ്പ് അമർത്തുക. പട്ടികയിലേക്ക് തിരിച്ചു പോകും.", "en": "Tap the Back arrow at the bottom. You return to the list." }
+    }
+  ],
+  "todoReview": true
+}
