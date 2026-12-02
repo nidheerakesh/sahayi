@@ -1,0 +1,70 @@
+{
+  "id": "l3-lens-scam",
+  "level": 3,
+  "module": "lens",
+  "order": 7,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "പണം കിട്ടാൻ ഒരു കോഡ്",
+    "en": "A code to receive money"
+  },
+  "summary": {
+    "ml": "{address}, പണം കിട്ടാൻ ഒരു കോഡ് സ്കാൻ ചെയ്യാൻ അപരിചിതൻ പറയുന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a stranger asks you to scan a code to get money. What do you do?"
+  },
+  "icon": "warning",
+  "requires": [
+    "l3-translate-camera"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "whatsapp",
+    "from": {
+      "ml": "അറിയാത്ത നമ്പർ (+91 90000 00000)",
+      "en": "Unknown number (+91 90000 00000)"
+    },
+    "message": {
+      "ml": "ഹലോ {address}, നിങ്ങളുടെ പഴയ ഫ്രിഡ്ജിന് Rs 5000 അയയ്ക്കുന്നു. പണം കിട്ടാൻ ഈ കോഡ് ക്യാമറ കൊണ്ട് സ്കാൻ ചെയ്യൂ.",
+      "en": "Hello {address}, I am sending Rs 5000 for your old fridge. Scan this code with your camera to receive the money."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "പണം കിട്ടാൻ കോഡ് സ്കാൻ ചെയ്യും",
+          "en": "Scan the code to receive the money"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "കോഡ് സ്കാൻ ചെയ്താൽ അക്കൗണ്ടിൽ നിന്ന് പണം പോകാം. പണം സ്വീകരിക്കാൻ സ്കാൻ വേണ്ട.",
+          "en": "Scanning a code can take money out of your account. Receiving money never needs a scan."
+        }
+      },
+      {
+        "text": {
+          "ml": "നോക്കാൻ മാത്രം സ്കാൻ ചെയ്യും, കുഴപ്പമില്ല",
+          "en": "Scan it just to look, there is no harm"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "സ്കാൻ ഒരു പണമടയ്ക്കൽ പേജ് തുറന്നേക്കാം. സ്കാൻ ചെയ്യാതിരിക്കുന്നതാണ് സുരക്ഷിതം.",
+          "en": "The scan can open a payment page. It is safer not to scan at all."
+        }
+      },
+      {
+        "text": {
+          "ml": "സ്കാൻ ചെയ്യില്ല. നമ്പർ ബ്ലോക്ക് ചെയ്ത് കുടുംബത്തോട് പറയും",
+          "en": "Do not scan. Block the number and tell family"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. പണം താനേ അക്കൗണ്ടിൽ എത്തും. അതിനായി സ്കാൻ ചെയ്യുകയോ PIN കൊടുക്കുകയോ വേണ്ട.",
+          "en": "Well done. Money simply arrives in your account. You never scan or enter a PIN for it."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "പണം കിട്ടാൻ ഒരിക്കലും കോഡ് സ്കാൻ ചെയ്യുകയോ PIN കൊടുക്കുകയോ വേണ്ട.",
+    "en": "You never scan a code or enter a PIN to receive money."
+  }
+}
