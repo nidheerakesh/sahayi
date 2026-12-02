@@ -1,0 +1,87 @@
+.sim-phone {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 360px;
+  height: 640px;
+  margin: 0 auto;
+  border: 6px solid var(--line);
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--fg);
+  font-size: 20px;
+}
+
+.sim-phone button {
+  font: inherit;
+  color: inherit;
+}
+
+.sim-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 36px;
+  padding: 0 16px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--line);
+}
+
+.sim-icons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sim-screen {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+}
+
+.sim-nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 64px;
+  border-top: 2px solid var(--line);
+}
+
+.sim-navbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--target);
+  min-height: var(--target);
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.sim-hl {
+  outline: 4px solid var(--focus);
+  outline-offset: 3px;
+  animation: sim-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes sim-pulse {
+  0%,
+  100% {
+    outline-offset: 2px;
+  }
+  50% {
+    outline-offset: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sim-hl {
+    animation: none;
+  }
+}
