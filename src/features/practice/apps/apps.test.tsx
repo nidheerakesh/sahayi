@@ -37,6 +37,29 @@ describe('mock apps', () => {
     });
   });
 
+  describe('contacts', () => {
+    it('adds a contact from preset taps, with no typing', () => {
+      const { container } = render(<Frame start="contacts" hl={null} onTap={() => {}} />);
+      fireEvent.click(el(container, 'contact-add'));
+      expect(el(container, 'contact-save')).toBeDisabled();
+      fireEvent.click(el(container, 'preset-name-amma'));
+      expect(el(container, 'contact-save')).toBeDisabled();
+      fireEvent.click(el(container, 'preset-number-1'));
+      expect(el(container, 'contact-save')).not.toBeDisabled();
+      fireEvent.click(el(container, 'contact-save'));
+      expect(screen.getByText('Amma')).toBeInTheDocument();
+      expect(screen.getByText('98765 43210')).toBeInTheDocument();
+    });
+
+    it('cancel returns to the list without saving', () => {
+      const { container } = render(<Frame start="contacts" hl={null} onTap={() => {}} />);
+      fireEvent.click(el(container, 'contact-add'));
+      fireEvent.click(el(container, 'contact-cancel'));
+      expect(screen.queryByText('Amma')).toBeNull();
+      expect(el(container, 'contact-add')).not.toBeNull();
+    });
+  });
+
   describe('phone', () => {
     it('opens from the home tile and dials typed digits', () => {
       const { container } = render(<Frame start="home" hl={null} onTap={() => {}} />);
