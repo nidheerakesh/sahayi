@@ -1,0 +1,126 @@
+{
+  "id": "l4-book-taxi",
+  "level": 4,
+  "module": "services",
+  "order": 15,
+  "type": "guide",
+  "title": {
+    "ml": "ടാക്സി യാത്ര നോക്കാം",
+    "en": "Look at a taxi ride"
+  },
+  "summary": {
+    "ml": "{address}, ടാക്സി ആപ്പ് യാത്ര എങ്ങനെ കാണിക്കുന്നു എന്ന് നോക്കാം. ഇവിടെ ബുക്ക് ചെയ്യില്ല.",
+    "en": "{address}, see how a taxi app shows a ride. We do not book here."
+  },
+  "icon": "local_taxi",
+  "requires": [
+    "l4-mparivahan-basics"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ടാക്സി യാത്ര സ്ക്രീനിൽ കാണാം. ബുക്ക് ചെയ്യില്ല.",
+        "en": "Hello {address}! We will see a taxi ride on screen. We will not book it."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ടാക്സി ആപ്പ് തുറക്കുക. ഏതാണെന്ന് കുടുംബം കാണിച്ചുതരും.",
+        "en": "Open the taxi app. Family can show you which one."
+      },
+      "image": "images/l4-book-taxi/step3.svg",
+      "mark": {
+        "x": 52,
+        "y": 29,
+        "r": 8,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Where to\" ബോക്സിൽ തൊടുക. സ്ഥലങ്ങളുടെ പട്ടിക തുറക്കും.",
+        "en": "Tap the \"Where to\" box. A list of places opens."
+      },
+      "image": "images/l4-book-taxi/step4.svg",
+      "mark": {
+        "x": 50,
+        "y": 22.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു സ്ഥലപ്പേര് എഴുതുക. പട്ടികയിൽ കാണുമ്പോൾ അതിൽ തൊടുക.",
+        "en": "Write a place name. Tap it when it shows in the list."
+      },
+      "image": "images/l4-book-taxi/step5.svg",
+      "mark": {
+        "x": 50,
+        "y": 43.3,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മാപ്പ് നോക്കുക. ചുവന്ന പിൻ നിങ്ങൾ നിൽക്കുന്ന സ്ഥലത്താണോ എന്ന് നോക്കുക.",
+        "en": "Look at the map. Check the red pin is where you stand."
+      },
+      "image": "images/l4-book-taxi/step6.svg",
+      "mark": {
+        "x": 50,
+        "y": 37.3,
+        "r": 10,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "തെറ്റായ പിക്കപ്പ് സ്ഥലം ഡ്രൈവറെ തെറ്റായ ഇടത്തേക്ക് അയയ്ക്കും.",
+        "en": "A wrong pick-up point makes the driver go to the wrong place."
+      }
+    },
+    {
+      "text": {
+        "ml": "വെളുത്ത പെട്ടിയിൽ കാണുന്ന വിലയും വാഹന തരവും വായിക്കുക.",
+        "en": "Read the price and the car type shown in the white box."
+      },
+      "image": "images/l4-book-taxi/step7.svg",
+      "mark": {
+        "x": 50,
+        "y": 69.3,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഈ പാഠത്തിൽ \"Book\" അമർത്തരുത്. പരിശീലനം മാത്രം.",
+        "en": "Do not tap \"Book\" in this lesson. Practise only."
+      },
+      "image": "images/l4-book-taxi/step8.svg",
+      "mark": {
+        "x": 50,
+        "y": 83.3,
+        "r": 10,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "യഥാർത്ഥ യാത്രയിൽ, ഇരിക്കും മുമ്പ് നമ്പർ പ്ലേറ്റ് ആപ്പിലേതാണോ എന്ന് നോക്കുക.",
+        "en": "On a real trip, check the number plate matches the app before you sit."
+      },
+      "why": {
+        "ml": "ആപ്പിൽ കാണുന്ന കാർ മാത്രമാണ് നിങ്ങളുടേത്. മറ്റൊരു കാറിൽ കയറരുത്.",
+        "en": "Only the car shown in the app is yours. Do not sit in any other car."
+      }
+    }
+  ]
+}
