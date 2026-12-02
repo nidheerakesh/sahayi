@@ -1,0 +1,110 @@
+{
+  "id": "l2-whatsapp-forward",
+  "level": 2,
+  "module": "whatsapp",
+  "order": 7,
+  "type": "guide",
+  "title": {
+    "ml": "സന്ദേശം ഫോർവേഡ് ചെയ്യുക",
+    "en": "Forward a message"
+  },
+  "summary": {
+    "ml": "{address}, കിട്ടിയ ഒരു സന്ദേശം മറ്റൊരാൾക്ക് അയയ്ക്കാം.",
+    "en": "{address}, send a message you received to someone else."
+  },
+  "icon": "forward",
+  "requires": [
+    "l2-whatsapp-ticks"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, ഫോർവേഡ് ചെയ്യേണ്ട സന്ദേശമുള്ള ചാറ്റ് തുറക്കുക.",
+        "en": "{address}, open the chat that has the message to forward."
+      },
+      "image": "images/l2-whatsapp-forward/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 20.6,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "സന്ദേശത്തിൽ അൽപനേരം അമർത്തിപ്പിടിക്കുക. അത് നീല നിറമാകും.",
+        "en": "Press and hold the message for a moment. It turns blue."
+      },
+      "image": "images/l2-whatsapp-forward/step3.svg",
+      "mark": {
+        "x": 32.5,
+        "y": 24.2,
+        "r": 19,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "സ്ക്രീനിന്റെ മുകളിലെ \"Forward\" അമ്പടയാളത്തിൽ അമർത്തുക.",
+        "en": "Tap the \"Forward\" arrow at the top of the screen."
+      },
+      "image": "images/l2-whatsapp-forward/step4.svg",
+      "mark": {
+        "x": 80.0,
+        "y": 10.0,
+        "r": 11,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഇത് കിട്ടേണ്ട ആളുടെ പേരിൽ അമർത്തുക. ഒരു ശരി അടയാളം കാണാം.",
+        "en": "Tap the name of the person who should get it. A tick shows."
+      },
+      "image": "images/l2-whatsapp-forward/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 20.6,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴെയുള്ള പച്ച \"Send\" അമ്പടയാളത്തിൽ അമർത്തുക.",
+        "en": "Tap the green \"Send\" arrow at the bottom."
+      },
+      "image": "images/l2-whatsapp-forward/step6.svg",
+      "mark": {
+        "x": 84.0,
+        "y": 88.9,
+        "r": 13,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "വിശ്വാസമുള്ള സന്ദേശങ്ങൾ മാത്രം ഫോർവേഡ് ചെയ്യുക. പല ഫോർവേഡുകളും തെറ്റോ തട്ടിപ്പോ ആണ്.",
+        "en": "Forward only messages you trust. Many forwards are false or scams."
+      }
+    },
+    {
+      "text": {
+        "ml": "സന്ദേശം മുകളിൽ ചെറിയ \"Forwarded\" ലേബലോടെ പോകും.",
+        "en": "Your message goes with a small \"Forwarded\" label above it."
+      },
+      "image": "images/l2-whatsapp-forward/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.2,
+        "r": 16,
+        "kind": "circle"
+      }
+    }
+  ]
+}
