@@ -1,0 +1,112 @@
+{
+  "id": "l3-maps-share-location",
+  "level": 3,
+  "module": "maps",
+  "order": 16,
+  "type": "guide",
+  "title": {
+    "ml": "നിങ്ങൾ എവിടെയെന്ന് പങ്കിടുക",
+    "en": "Share where you are"
+  },
+  "summary": {
+    "ml": "{address}, വിശ്വസ്തനായ ഒരു കുടുംബാംഗത്തിന് കുറച്ചുനേരം നിങ്ങൾ എവിടെയെന്ന് കാണിക്കാം.",
+    "en": "{address}, let a trusted family member see where you are for a short time."
+  },
+  "icon": "share_location",
+  "requires": [
+    "l3-maps-navigation"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, \"Maps\" എന്ന മാപ്പ് ആപ്പ് തുറക്കുക.",
+        "en": "{address}, open the map app named \"Maps\"."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിൽ വലതുവശത്തെ വൃത്താകൃതിയിലെ ചിത്രത്തിലോ അക്ഷരത്തിലോ അമർത്തുക. മെനു തുറക്കും.",
+        "en": "Tap the round picture or letter at the top right. A menu opens."
+      },
+      "image": "images/l3-maps-share-location/step3.svg",
+      "mark": {
+        "x": 65.0,
+        "y": 12.7,
+        "r": 10,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മെനുവിലെ \"Location sharing\" അമർത്തുക.",
+        "en": "Tap \"Location sharing\" in the menu."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Share location\" അമർത്തുക. സമയം തിരഞ്ഞെടുക്കാനുള്ള ഭാഗം വരും.",
+        "en": "Tap \"Share location\". A time choice appears."
+      },
+      "image": "images/l3-maps-share-location/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 26.0,
+        "r": 30,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "പ്ലസ്, മൈനസ് ബട്ടണുകൾ കൊണ്ട് സമയം \"1 hour\" ആക്കുക.",
+        "en": "Set the time to \"1 hour\" with the plus and minus buttons."
+      },
+      "why": {
+        "ml": "ഈ സമയം കഴിഞ്ഞാൽ പങ്കിടൽ താനേ നിൽക്കും.",
+        "en": "Sharing stops by itself after this time."
+      }
+    },
+    {
+      "text": {
+        "ml": "വിശ്വസ്തനായ ഒരു കുടുംബാംഗത്തിന്റെ പേരിൽ അമർത്തുക.",
+        "en": "Tap the name of a trusted family member."
+      },
+      "image": "images/l3-maps-share-location/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 24.3,
+        "r": 34,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "നന്നായി അറിയുന്ന കുടുംബത്തോട് മാത്രം പങ്കിടുക, അപരിചിതരോട് ഒരിക്കലും വേണ്ട.",
+        "en": "Share only with family you know well, never with strangers."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Share\" അമർത്തുക. കുടുംബാംഗത്തിന് ഇനി നിങ്ങൾ എവിടെയെന്ന് കാണാം.",
+        "en": "Tap \"Share\". Your family member can now see where you are."
+      }
+    },
+    {
+      "text": {
+        "ml": "നേരത്തെ നിർത്താൻ അതേ പേജ് തുറന്ന് \"Stop\" അമർത്തുക.",
+        "en": "To stop sooner, open the same page and tap \"Stop\"."
+      },
+      "image": "images/l3-maps-share-location/step9.svg",
+      "mark": {
+        "x": 40.5,
+        "y": 31.0,
+        "r": 12,
+        "kind": "circle"
+      }
+    }
+  ]
+}
