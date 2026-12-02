@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { dueReviews, intervals, nextDue } from './review';
+import { dueReviews, intervals, markReviewed, nextDue } from './review';
 import type { LessonProgress } from '../store/progress';
 
 const day = 86400000;
@@ -60,5 +60,20 @@ describe('dueReviews', () => {
       d: mk(),
     };
     expect(dueReviews(l, t0 + 100 * day)).toEqual(['d']);
+  });
+});
+
+describe('markReviewed', () => {
+  it('appends now to reviews without mutating the input', () => {
+    const lp = mk();
+    const r = markReviewed(lp, t0 + day);
+    expect(r.reviews).toEqual([t0 + day]);
+    expect(lp.reviews).toEqual([]);
+    expect(r).not.toBe(lp);
+  });
+
+  it('moves the next due date to day 3 after one review', () => {
+    const r = markReviewed(mk(), t0 + day);
+    expect(nextDue(r)).toBe(t0 + 3 * day);
   });
 });

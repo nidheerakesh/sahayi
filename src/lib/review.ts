@@ -18,3 +18,8 @@ export const dueReviews = (lessons: Record<string, LessonProgress>, now: number)
   }
   return due.sort((a, b) => a[1] - b[1]).map((x) => x[0]);
 };
+
+export const markReviewed = (lp: LessonProgress, now: number): LessonProgress => ({
+  ...lp,
+  reviews: [...lp.reviews, now],
+});
