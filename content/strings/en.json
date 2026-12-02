@@ -20,5 +20,17 @@
   "route.settings": "Settings",
   "route.certificate": "Certificate",
   "route.family": "Family",
-  "route.author": "Author"
+  "route.author": "Author",
+  "player.notFound": "This lesson could not be found. Nothing is broken.",
+  "player.comingSoon": "This kind of lesson is coming soon.",
+  "player.prev": "Previous",
+  "player.next": "Next",
+  "player.listen": "Listen",
+  "player.repeat": "Repeat step",
+  "player.why": "Why?",
+  "player.done": "I did it on my phone",
+  "player.again": "Show me again",
+  "player.finishedTitle": "Well done.",
+  "player.finishedText": "You finished this lesson. Go Home, or see it again.",
+  "player.picture": "Picture for this step"
 }
