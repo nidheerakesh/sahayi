@@ -1,0 +1,437 @@
+.sim-phone {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 360px;
+  height: 640px;
+  margin: 0 auto;
+  border: 6px solid var(--line);
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--fg);
+  font-size: 20px;
+}
+
+.sim-phone button {
+  font: inherit;
+  color: inherit;
+}
+
+.sim-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 36px;
+  padding: 0 16px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--line);
+}
+
+.sim-icons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sim-screen {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+}
+
+.sim-nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 64px;
+  border-top: 2px solid var(--line);
+}
+
+.sim-navbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--target);
+  min-height: var(--target);
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.sim-hl {
+  outline: 4px solid var(--focus);
+  outline-offset: 3px;
+  animation: sim-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes sim-pulse {
+  0%,
+  100% {
+    outline-offset: 2px;
+  }
+  50% {
+    outline-offset: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sim-hl {
+    animation: none;
+  }
+}
+
+.sim-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  align-content: start;
+}
+
+.sim-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-height: 96px;
+  padding: 4px;
+  border: 0;
+  background: transparent;
+  text-align: center;
+  cursor: pointer;
+}
+
+.sim-tile-ic {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  color: #ffffff;
+}
+
+.sim-tile-t {
+  font-size: 20px;
+}
+
+.sim-display {
+  min-height: 56px;
+  padding: 8px;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.sim-calling {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.sim-keys {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.sim-key {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--target);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  font-size: 28px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sim-call {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--target);
+  border: 0;
+  border-radius: var(--radius);
+  background: #2e7d32;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sim-title {
+  margin: 0;
+  font-size: 24px;
+}
+
+.sim-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sim-row {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.sim-strong {
+  font-weight: 700;
+}
+
+.sim-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: var(--target);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sim-btn.primary {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.sim-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.sim-field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sim-label {
+  font-size: 20px;
+  color: var(--muted);
+}
+
+.sim-value {
+  font-size: 22px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.sim-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sim-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: var(--target);
+  padding: 0 14px;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  cursor: pointer;
+}
+
+.sim-chip.on {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.sim-thread {
+  width: 100%;
+  background: var(--bg);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sim-thread-box {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sim-bubble {
+  align-self: flex-end;
+  max-width: 85%;
+  padding: 10px 12px;
+  border-radius: 16px 16px 4px 16px;
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.sim-note {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.sim-composer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.sim-compose-text {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  min-height: var(--target);
+  padding: 0 12px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.sim-round {
+  display: inline-flex;
+  flex: 0 0 56px;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+  background: var(--bg);
+  cursor: pointer;
+}
+
+.sim-round.primary,
+.sim-round.on {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.sim-viewfinder {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  min-height: 240px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: #222222;
+  color: #ffffff;
+}
+
+.sim-shutter-row {
+  display: flex;
+  justify-content: center;
+}
+
+.sim-shutter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  border: 4px solid var(--line);
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--fg);
+  cursor: pointer;
+}
+
+.sim-toggle {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: var(--target);
+  background: var(--bg);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sim-toggle-main,
+.sim-toggle-state {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sim-toggle-state {
+  font-weight: 700;
+}
+
+.sim-warn {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0;
+  padding: 10px;
+  border: 2px solid var(--danger);
+  border-radius: 12px;
+  color: var(--danger);
+  font-weight: 700;
+}
+
+.sim-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.sim-hint {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.sim-hint p {
+  margin: 0;
+}
+
+.sim-hint-t {
+  font-weight: 700;
+}
+
+.sim-hint-help {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.sim-done {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  align-items: stretch;
+  text-align: center;
+}
+
+.sim-done h2 {
+  margin: 0;
+}
