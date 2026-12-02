@@ -7,6 +7,8 @@ import Contacts from './Contacts';
 import Dialer from './Dialer';
 import Home from './Home';
 import Messages from './Messages';
+import Pay from './Pay';
+import PayConfirm from './PayConfirm';
 import Settings from './Settings';
 
 export const apps: Partial<Record<SimScreen, ComponentType>> = {
@@ -18,4 +20,6 @@ export const apps: Partial<Record<SimScreen, ComponentType>> = {
   chat: Chat,
   camera: Camera,
   settings: Settings,
+  pay: Pay,
+  'pay-confirm': PayConfirm,
 };

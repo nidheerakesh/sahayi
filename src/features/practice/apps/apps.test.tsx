@@ -60,6 +60,25 @@ describe('mock apps', () => {
     });
   });
 
+  describe('pay', () => {
+    it('keeps the balance hidden until tapped and never asks for a PIN', () => {
+      const { container } = render(<Frame start="pay" hl={null} onTap={() => {}} />);
+      expect(screen.getByText('Hidden')).toBeInTheDocument();
+      expect(screen.getByText('Never enter your UPI PIN here.')).toBeInTheDocument();
+      fireEvent.click(el(container, 'pay-eye'));
+      expect(screen.getByText('Rs 2,450')).toBeInTheDocument();
+      expect(container.querySelectorAll('input')).toHaveLength(0);
+    });
+
+    it('pay contact asks for a fixed Rs 1 and only confirms in practice', () => {
+      const { container } = render(<Frame start="pay" hl={null} onTap={() => {}} />);
+      fireEvent.click(el(container, 'pay-contact'));
+      expect(screen.getByText('Pay Rs 1 to Amma?')).toBeInTheDocument();
+      fireEvent.click(el(container, 'pay-confirm'));
+      expect(screen.getByText('Practice only. No money moved.')).toBeInTheDocument();
+    });
+  });
+
   describe('camera', () => {
     it('takes a photo and says nothing is saved', () => {
       const { container } = render(<Frame start="camera" hl={null} onTap={() => {}} />);
