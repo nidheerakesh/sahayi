@@ -1,0 +1,60 @@
+{
+  "id": "l5-scam-review",
+  "level": 5,
+  "module": "scam-lab",
+  "order": 110,
+  "type": "review",
+  "title": {
+    "ml": "അഞ്ച് തട്ടിപ്പ് നിയമങ്ങൾ",
+    "en": "The five scam rules"
+  },
+  "summary": {
+    "ml": "{address}, തട്ടിപ്പ് ഒഴിവാക്കാനുള്ള അഞ്ച് നിയമങ്ങൾ ഒന്നുകൂടി ഓർക്കാം.",
+    "en": "{address}, let us recall the five rules that keep you safe from scams."
+  },
+  "icon": "shield",
+  "requires": [
+    "l5-scam-digital-arrest"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "ഒന്നാം നിയമം. ബാങ്ക് ഒരിക്കലും OTP ചോദിക്കില്ല.",
+        "en": "Rule 1. Banks never ask you to share an OTP or PIN."
+      },
+      "why": {
+        "ml": "OTP പറഞ്ഞാൽ പണം പോകും.",
+        "en": "Sharing an OTP lets them take your money."
+      }
+    },
+    {
+      "text": {
+        "ml": "രണ്ടാം നിയമം. പണം സ്വീകരിക്കാൻ UPI PIN വേണ്ട.",
+        "en": "Rule 2. You never use your UPI PIN to receive money."
+      }
+    },
+    {
+      "text": {
+        "ml": "മൂന്നാം നിയമം. ആപ്പുകൾ Play Store ൽ നിന്ന് മാത്രം.",
+        "en": "Rule 3. Install apps only from the Play Store, not from message links."
+      },
+      "why": {
+        "ml": "ലിങ്കിലെ ഫയലുകളിൽ വൈറസ് ഉണ്ടാകാം.",
+        "en": "Files from links can hide a virus."
+      }
+    },
+    {
+      "text": {
+        "ml": "നാലാം നിയമം. കാർഡിലെ അല്ലെങ്കിൽ ഔദ്യോഗിക ആപ്പിലെ നമ്പറിൽ വിളിക്കുക.",
+        "en": "Rule 4. Call the number on your card or the official app, not one from Google."
+      }
+    },
+    {
+      "text": {
+        "ml": "അഞ്ചാം നിയമം. വീഡിയോ കാളിൽ അറസ്റ്റ് ഇല്ല. കാൾ വെട്ടി കുടുംബത്തെ വിളിക്കുക.",
+        "en": "Rule 5. No one is arrested on a video call. Hang up and call family."
+      }
+    }
+  ]
+}

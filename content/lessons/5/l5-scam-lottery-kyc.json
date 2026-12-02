@@ -1,0 +1,70 @@
+{
+  "id": "l5-scam-lottery-kyc",
+  "level": 5,
+  "module": "scam-lab",
+  "order": 108,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "KBC ലോട്ടറിയും KYC യും",
+    "en": "A KBC lottery and KYC expiry"
+  },
+  "summary": {
+    "ml": "{address}, ലോട്ടറി അടിച്ചെന്നും KYC കഴിയുമെന്നും സന്ദേശം വന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a message says you won a lottery and your KYC expires. What do you do?"
+  },
+  "icon": "redeem",
+  "requires": [
+    "l5-scam-apk-link"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "sms",
+    "from": {
+      "ml": "KBC-LOTTERY (+91 90000 00000)",
+      "en": "KBC-LOTTERY (+91 90000 00000)"
+    },
+    "message": {
+      "ml": "അഭിനന്ദനങ്ങൾ {address}! KBC യിൽ നിങ്ങൾ Rs 25 ലക്ഷം നേടി. സമ്മാനം കിട്ടാൻ Rs 5000 ഫീസ് അടച്ച് KYC പുതുക്കൂ, ഇല്ലെങ്കിൽ അക്കൗണ്ട് ബ്ലോക്ക് ആകും.",
+      "en": "Congratulations {address}! You won Rs 25 lakh in KBC. Pay a Rs 5000 fee and update KYC to claim it, or your account will be blocked."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "സമ്മാനം കിട്ടാൻ ഫീസ് അടയ്ക്കും",
+          "en": "Pay the fee to claim the prize"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "സന്തോഷം തോന്നുന്നത് സ്വാഭാവികമാണ്. പക്ഷേ സമ്മാനത്തിന് ഫീസ് ചോദിക്കില്ല. ഇത് തട്ടിപ്പാണ്, പണം അടയ്ക്കരുത്.",
+          "en": "Feeling excited is natural. But real prizes never ask for a fee. This is a scam, do not pay."
+        }
+      },
+      {
+        "text": {
+          "ml": "മറുപടി നൽകാതെ സന്ദേശം ഡിലീറ്റ് ചെയ്ത് നമ്പർ ബ്ലോക്ക് ചെയ്യും",
+          "en": "Do not reply, delete the message and block the number"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. പങ്കെടുക്കാത്ത ലോട്ടറി ഒരിക്കലും അടിക്കില്ല. KYC ബാങ്കിൽ നേരിട്ട് ചെയ്യാം.",
+          "en": "Well done. You cannot win a lottery you never entered. KYC can be done at the bank itself."
+        }
+      },
+      {
+        "text": {
+          "ml": "ലിങ്കിൽ അമർത്തി KYC വിവരങ്ങൾ പുതുക്കും",
+          "en": "Tap the link and update my KYC details"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "അക്കൗണ്ട് ബ്ലോക്ക് ആകുമെന്ന ഭയം മനസ്സിലാക്കാം. പക്ഷേ ലിങ്ക് വ്യാജ സൈറ്റിലേക്കാണ്. KYC ബാങ്ക് ശാഖയിൽ ചെയ്യുക.",
+          "en": "Fear of a blocked account is understandable. But the link goes to a fake site. Do KYC at your bank branch."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "ലോട്ടറി സമ്മാനത്തിന് ഫീസ് ചോദിച്ചാൽ തട്ടിപ്പ്. KYC ബാങ്കിൽ നേരിട്ട് മാത്രം.",
+    "en": "A prize that asks for a fee is a scam. Do KYC only at the bank."
+  }
+}
