@@ -40,5 +40,21 @@
   "player.again": "ഒന്നുകൂടി കാണിക്കൂ",
   "player.finishedTitle": "നന്നായി.",
   "player.finishedText": "ഈ പാഠം പൂർത്തിയാക്കി. ഹോമിലേക്ക് പോകാം, അല്ലെങ്കിൽ വീണ്ടും കാണാം.",
-  "player.picture": "ഈ ഘട്ടത്തിന്റെ ചിത്രം"
+  "player.picture": "ഈ ഘട്ടത്തിന്റെ ചിത്രം",
+  "settings.language": "ഭാഷ",
+  "settings.lang.ml": "മലയാളം",
+  "settings.lang.en": "English",
+  "settings.lang.both": "രണ്ടും",
+  "settings.scale": "അക്ഷര വലുപ്പം",
+  "settings.scale.preview": "അക്ഷരങ്ങൾ ഇങ്ങനെ കാണും.",
+  "settings.contrast": "കൂടുതൽ വ്യക്തമായ നിറങ്ങൾ",
+  "settings.contrast.on": "ഓൺ",
+  "settings.contrast.off": "ഓഫ്",
+  "settings.name": "നിങ്ങളുടെ പേര്",
+  "settings.address": "ആപ്പ് എങ്ങനെ വിളിക്കണം",
+  "settings.address.hint": "ഒന്നും എഴുതാതിരുന്നാൽ അപ്പൂപ്പാ.",
+  "settings.family": "കുടുംബാംഗത്തിന്റെ WhatsApp നമ്പർ",
+  "settings.family.hint": "അക്കങ്ങൾ മാത്രം, രാജ്യ കോഡോടെ, ഉദാ: 91XXXXXXXXXX",
+  "settings.saved": "ഈ ഫോണിൽ മാത്രം സൂക്ഷിക്കും.",
+  "settings.version": "പതിപ്പ് {v}"
 }
