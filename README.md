@@ -187,3 +187,14 @@ npx playwright install chromium
 `npm run e2e` builds the app and starts a preview server on port 4173 by itself.
 
 The automatic checks also run Lighthouse. It fails the check if the accessibility score is below 0.95 or the page has no proper mobile viewport setting.
+
+## Deploying
+
+Pushing to `main` publishes the app. The workflow in `.github/workflows/deploy.yml` runs every check above, builds the app for the `/sahayi/` address, and publishes it to GitHub Pages. If a check fails, nothing is published. The live site is https://nidheerakesh.github.io/sahayi/.
+
+The first time only, set GitHub Pages to use the workflow:
+
+1. Open the repository on GitHub and go to **Settings**, then **Pages**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+
+Pull requests and pushes to the `dev` branch do not publish anything. The workflow in `.github/workflows/preview.yml` runs the same checks and uploads the built app as an artifact named `sahayi-preview`. To get it, open the workflow run on the **Actions** tab and download the file under **Artifacts**. It is a folder of built files, not a link. Use it to check a change before you merge it.
