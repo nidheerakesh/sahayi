@@ -136,3 +136,31 @@ A drill is a practice task on a fake phone screen. The learner taps through it w
 To add a new target, add one line to `targets` in `src/features/practice/targets.ts` and choose the screen it appears on. `npm test` then checks that each drill step's target is on the screen the drill shows at that step.
 
 Preview a drill with `npm run dev` at http://localhost:5173/#/practice/dial-112 (use the drill's own `id` in the address).
+
+## Recording audio
+
+Every lesson step has a Listen button. It plays a recording if one exists. You do not need to change the lesson file to add recordings.
+
+Recordings go in `content/audio/<lesson-id>/`, one MP3 file for each step and language:
+
+```
+content/audio/l1-tap/0.ml.mp3    Malayalam, first step
+content/audio/l1-tap/0.en.mp3    English, first step
+content/audio/l1-tap/1.ml.mp3    Malayalam, second step
+```
+
+- The file name is the lesson `id`, then the step number, then the language code. Step numbers start at 0 for the first step. The language code is `ml` for Malayalam or `en` for English.
+- Save the files as MP3. Record the same words that are on the screen, one step at a time.
+- A language can be missing. Each language falls back on its own.
+- In "Both" mode the app plays the Malayalam recording and then the English one.
+
+The app tries the sources in this order:
+
+1. The recording for that step and language.
+2. If there is no recording, or it cannot play, the phone's own voice reads the step text aloud, using `ml-IN` for Malayalam or `en-IN` for English.
+3. If the phone has no Malayalam voice, the app shows this message and keeps the Malayalam text on the screen: "This phone has no Malayalam voice. The text is shown here."
+4. If the phone cannot read text aloud at all, the app shows: "This phone cannot read text aloud. The text is shown here."
+
+A Malayalam recording still plays on a phone with no Malayalam voice, because the recording is tried first. To get spoken Malayalam without a recording, install a Malayalam text-to-speech voice in the phone's settings. The voice quality depends on the phone.
+
+Recordings are saved with the app for offline use, the same as the rest of the lesson.
