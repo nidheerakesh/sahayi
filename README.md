@@ -223,3 +223,28 @@ Do this once, on the phone the learner will use. A family member can do it in pe
 7. Open Sahayi once while the phone is online, and wait for the first screen to load. This saves the lessons on the phone. After that, the lessons work without internet.
 
 If the menu has no **Install app** or **Add to Home screen** item, the Sahayi page has not finished loading. Wait for it to load, then open the menu again.
+
+## Testing with TalkBack
+
+TalkBack is the screen reader built into Android. It reads aloud what is on the screen. Use it to check that Sahayi works for a learner who cannot read the screen easily.
+
+Turn TalkBack on:
+
+1. Open **Settings**, then **Accessibility**, then **TalkBack**.
+2. Switch TalkBack on.
+
+Move around with TalkBack on:
+
+- Swipe right to move to the next item. Swipe left to go back to the previous one.
+- Double tap anywhere to press the item TalkBack has selected.
+
+What to check in Sahayi:
+
+- Every button is spoken in the chosen language. Test Malayalam, English and Both. Change the language with the language button in the header.
+- Every button has a clear name when spoken, such as "Next" or "Listen".
+- The order goes from the heading to the instruction and then to the buttons.
+- Back and Home can be reached on every screen.
+
+When you finish, switch TalkBack off from the same screen. Otherwise the phone keeps reading every screen aloud.
+
+Report a problem on the [issues page](https://github.com/nidheerakesh/sahayi/issues). Include the screen, the language and what TalkBack said.
