@@ -209,3 +209,17 @@ The app never changes by itself while someone is using a lesson. When a new vers
 - No banner means the phone already has the latest version.
 
 After you publish a change, ask the learner to open Sahayi once while online. If the banner appears, the learner taps **Update now**.
+
+## Installing on Android
+
+Do this once, on the phone the learner will use. A family member can do it in person or over a video call. Use Google Chrome.
+
+1. Open Chrome on the phone.
+2. Open this link: https://nidheerakesh.github.io/sahayi/. Wait until the first screen of Sahayi appears.
+3. Tap the three dots at the top right of the screen to open the menu.
+4. In the menu, tap **Install app**. On some phones the item says **Add to Home screen** instead. Either one works.
+5. A box asks you to confirm. Tap the button that confirms the install, usually **Install** or **Add**.
+6. The Sahayi icon now appears on the home screen. Tap it to open Sahayi.
+7. Open Sahayi once while the phone is online, and wait for the first screen to load. This saves the lessons on the phone. After that, the lessons work without internet.
+
+If the menu has no **Install app** or **Add to Home screen** item, the Sahayi page has not finished loading. Wait for it to load, then open the menu again.
