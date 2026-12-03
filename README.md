@@ -48,3 +48,50 @@ Design rules, content rules and the workflow are in these files:
 - [DESIGN.md](DESIGN.md): design rules, architecture and folder ownership
 - [CONTENT_GUIDE.md](CONTENT_GUIDE.md): how to write lessons and symbols
 - [CONTRIBUTING.md](CONTRIBUTING.md): workflow and checks
+
+## Adding a lesson
+
+1. Create the lesson file with the script. Pick an id that starts with the level number, for example `l1-volume-buttons`.
+
+   ```
+   npm run new-lesson -- --level 1 --id l1-volume-buttons --type guide --module basics --title-en "Volume buttons" --title-ml "വോളിയം ബട്ടണുകൾ"
+   ```
+
+   - `--level`: 1 to 5
+   - `--id`: starts with `l<level>-`, then lowercase letters, digits and hyphens. It must be unique.
+   - `--type`: `guide`, `symbol-quiz`, `challenge`, `safety-scenario` or `review`
+   - `--module`: a short group name such as `basics`
+   - `--title-en` and `--title-ml`: the titles. Put quotes around them if they have spaces.
+
+   If you leave out a flag, the script asks for it in the terminal. The new file is saved as `content/lessons/<level>/<id>.json`, with placeholder text and `"todoReview": true`.
+
+2. Write the steps. Either edit the JSON file, or use the author page:
+
+   ```
+   npm run dev
+   ```
+
+   Open http://localhost:5173/#/author, fill in the form, and press "Download lesson JSON". Save the file over the placeholder file in `content/lessons/<level>/`. The author page only exists in the development build.
+
+   For a step with a picture, save the SVG under `content/images/<id>/` and point the step at it, relative to `content/`:
+
+   ```
+   "image": "images/l1-volume-buttons/step3.svg"
+   ```
+
+3. Run the validator and fix every error:
+
+   ```
+   npm run validate
+   ```
+
+   The validator checks that:
+
+   - each step is at most 140 characters in each language
+   - the `id` matches the file name
+   - no step asks for a PIN, OTP, password or Aadhaar number
+   - every picture a step names exists
+   - every id in `requires` exists
+   - a `safety-scenario` has a `rule` and exactly 3 choices, with one correct
+
+   A `todoReview` warning means the Malayalam text still needs a native speaker to check it. Remove the flag after that check. Writing rules are in [CONTENT_GUIDE.md](CONTENT_GUIDE.md).
