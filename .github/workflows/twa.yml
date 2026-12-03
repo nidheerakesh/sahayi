@@ -1,0 +1,81 @@
+name: TWA APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Optional release tag (for example v1.0.0). When set, the APK is attached to that GitHub release.
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    env:
+      KS_B64: ${{ secrets.TWA_KEYSTORE_BASE64 }}
+      KS_PASS: ${{ secrets.TWA_KEYSTORE_PASSWORD }}
+      KEY_ALIAS: ${{ secrets.TWA_KEY_ALIAS }}
+      KEY_PASS: ${{ secrets.TWA_KEY_PASSWORD }}
+    steps:
+      - name: Check signing secrets
+        run: |
+          miss=0
+          for v in KS_B64 KS_PASS KEY_ALIAS KEY_PASS; do
+            if [ -z "${!v}" ]; then
+              echo "::error::Missing secret for $v"
+              miss=1
+            fi
+          done
+          if [ "$miss" -ne 0 ]; then
+            echo "::error::One-time setup needed. Create a keystore with keytool and add the repo secrets TWA_KEYSTORE_BASE64, TWA_KEYSTORE_PASSWORD, TWA_KEY_ALIAS and TWA_KEY_PASSWORD. Steps are in twa/README.md."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - name: Prepare project
+        run: |
+          mkdir -p build-twa
+          cp twa/twa-manifest.json build-twa/twa-manifest.json
+          echo "$KS_B64" | base64 -d > build-twa/android.keystore
+          sed -i "s/\"alias\": \"[^\"]*\"/\"alias\": \"$KEY_ALIAS\"/" build-twa/twa-manifest.json
+          mkdir -p "$HOME/.bubblewrap"
+          printf '{"jdkPath":"%s","androidSdkPath":"%s"}\n' "$JAVA_HOME" "$ANDROID_HOME" > "$HOME/.bubblewrap/config.json"
+      - name: Generate Android project
+        working-directory: build-twa
+        run: npx --yes @bubblewrap/cli update --skipVersionUpgrade --manifest=./twa-manifest.json
+      - name: Build APK
+        working-directory: build-twa
+        env:
+          BUBBLEWRAP_KEYSTORE_PASSWORD: ${{ secrets.TWA_KEYSTORE_PASSWORD }}
+          BUBBLEWRAP_KEY_PASSWORD: ${{ secrets.TWA_KEY_PASSWORD }}
+        run: npx --yes @bubblewrap/cli build --skipPwaValidation
+      - name: Collect APK
+        run: |
+          mkdir -p out
+          cp build-twa/app-release-signed.apk out/sahayi.apk
+          rm -f build-twa/android.keystore
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sahayi-apk
+          path: out/sahayi.apk
+          if-no-files-found: error
+      - name: Attach to release
+        if: ${{ inputs.tag != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "$TAG" --notes "Sahayi Android app (TWA)"
+          fi
+          gh release upload "$TAG" out/sahayi.apk --clobber
