@@ -95,3 +95,21 @@ Design rules, content rules and the workflow are in these files:
    - a `safety-scenario` has a `rule` and exactly 3 choices, with one correct
 
    A `todoReview` warning means the Malayalam text still needs a native speaker to check it. Remove the flag after that check. Writing rules are in [CONTENT_GUIDE.md](CONTENT_GUIDE.md).
+
+## Adding symbols
+
+Symbols are the small icons on a phone, such as a battery or a Wi-Fi sign, with a plain explanation. They live in `content/symbols/`, one file per category: `status.json`, `navigation.json`, `buttons.json`, `messaging.json`, `payments.json` and `warnings.json`. Each file holds a list. Add the new symbol at the end of the list for its category.
+
+Each symbol has these fields. No other fields are allowed.
+
+- `id`: lowercase words joined by hyphens, such as `wifi-off`. It must be unique across all symbol files.
+- `category`: must match the file the symbol is in.
+- `icon`: a Material Symbols name, such as `wifi_off`. Browse the names at https://fonts.google.com/icons.
+- `name`, `meaning`, `where`, `todo`: each one is an object with `"ml"` and `"en"` text. `where` says where on the phone the symbol appears. `todo` says what to do.
+- `danger` (optional): one rule to remember when the symbol is a warning sign.
+- `screenshot` (optional): a path under `content/`. Only use screenshots that the family supplies, as [CONTENT_GUIDE.md](CONTENT_GUIDE.md) explains.
+- `todoReview` (optional): `true` until a native speaker has checked the Malayalam.
+
+Check the entry with `npm run validate`. It is checked against `schemas/symbol.schema.json`. The symbol then appears in the symbols list at http://localhost:5173/#/symbols when `npm run dev` is running.
+
+To use a symbol in a `symbol-quiz` lesson, add its `id` to the lesson's `quiz.symbols` list.
