@@ -259,5 +259,10 @@
   "practice.pay.noPin": "Never enter your UPI PIN here.",
   "practice.pay.confirm": "Pay Rs 1 to Amma?",
   "practice.pay.yes": "Yes, pay Rs 1",
-  "practice.pay.result": "Practice only. No money moved."
+  "practice.pay.result": "Practice only. No money moved.",
+  "family.sync": "Share progress with family",
+  "family.sync.hint": "Only lesson progress goes to your family admin. Your name, address and phone number are never sent.",
+  "family.sync.on": "On",
+  "family.sync.off": "Off",
+  "family.sync.setup": "Not set up yet. The family admin can follow supabase/README.md."
 }
