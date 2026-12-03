@@ -248,3 +248,15 @@ What to check in Sahayi:
 When you finish, switch TalkBack off from the same screen. Otherwise the phone keeps reading every screen aloud.
 
 Report a problem on the [issues page](https://github.com/nidheerakesh/sahayi/issues). Include the screen, the language and what TalkBack said.
+
+## Optional family sync
+
+Family sync is off by default. The app works fully without it. Lessons, practice and progress all work on the phone alone. For setup, see supabase/README.md once family sync is set up.
+
+## Privacy
+
+- Sahayi has no tracking, no analytics and no ads.
+- Progress stays on the phone. It is saved in the browser's storage for Sahayi. Clearing Sahayi's site data in Chrome removes the saved progress and settings.
+- The name, the way the learner is addressed and the family phone number that are typed into Settings stay on the phone, unless family sync is turned on.
+- Nothing personal is sent anywhere.
+- Sahayi never asks for or shows a PIN, OTP, password, bank account number or Aadhaar number. This includes the practice screens.
