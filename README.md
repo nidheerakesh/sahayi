@@ -198,3 +198,14 @@ The first time only, set GitHub Pages to use the workflow:
 2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
 
 Pull requests and pushes to the `dev` branch do not publish anything. The workflow in `.github/workflows/preview.yml` runs the same checks and uploads the built app as an artifact named `sahayi-preview`. To get it, open the workflow run on the **Actions** tab and download the file under **Artifacts**. It is a folder of built files, not a link. Use it to check a change before you merge it.
+
+## How the phone gets updates
+
+The app never changes by itself while someone is using a lesson. When a new version is ready, a bar appears across the bottom of the screen with the text "New lessons are ready. Tap to update." and a large **Update now** button.
+
+- The banner does not appear during a lesson. It waits until the learner leaves the lesson screen.
+- Nothing changes until someone taps **Update now**. The app then reloads with the new version.
+- The learner's place in each lesson is saved, so the lesson opens at the same step after an update.
+- No banner means the phone already has the latest version.
+
+After you publish a change, ask the learner to open Sahayi once while online. If the banner appears, the learner taps **Update now**.
