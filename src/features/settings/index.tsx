@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import Icon from '../../components/Icon';
 import LangText from '../../components/LangText';
 import Screen from '../../components/Screen';
+import { configured } from '../family/sync';
 import { defaultAddress, useT } from '../../lib/i18n';
 import { useStore } from '../../store';
 import type { Scale, Settings } from '../../store';
@@ -125,6 +126,21 @@ export default function Feature() {
         />
         <LangText as="span" className="stg-hint" k="settings.family.hint" />
       </label>
+      <Sec k="family.sync">
+        <button
+          type="button"
+          role="switch"
+          aria-checked={st.sync}
+          className={`big stg-opt ${st.sync ? 'primary' : 'secondary'}`}
+          onClick={() => setSettings({ sync: !st.sync })}
+          data-testid="sync"
+        >
+          <Icon name={st.sync ? 'toggle_on' : 'toggle_off'} size={36} />
+          <LangText k={st.sync ? 'family.sync.on' : 'family.sync.off'} />
+        </button>
+        <LangText as="p" className="stg-hint" k="family.sync.hint" />
+        {configured() ? null : <LangText as="p" className="stg-hint" k="family.sync.setup" />}
+      </Sec>
       <footer className="stg-ver">
         <LangText k="settings.version" vars={{ v: version }} />
         {buildDate ? <span className="stg-date"> {buildDate}</span> : null}
