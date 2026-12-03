@@ -164,3 +164,26 @@ The app tries the sources in this order:
 A Malayalam recording still plays on a phone with no Malayalam voice, because the recording is tried first. To get spoken Malayalam without a recording, install a Malayalam text-to-speech voice in the phone's settings. The voice quality depends on the phone.
 
 Recordings are saved with the app for offline use, the same as the rest of the lesson.
+
+## Checks
+
+Run these before you open a pull request. The automatic checks run the same commands.
+
+| Command | What it does |
+| --- | --- |
+| `npm run lint` | Checks the code style with ESLint |
+| `npm run typecheck` | Checks the TypeScript types without building |
+| `npm test` | Runs the unit tests with Vitest |
+| `npm run validate` | Checks every lesson, symbol and drill against its schema and the content rules |
+| `npm run build` | Type checks, then builds the app into `dist/` |
+| `npm run e2e` | Runs the browser tests with Playwright, at phone size (360 by 640) |
+
+The first time, install the browser for `npm run e2e`:
+
+```
+npx playwright install chromium
+```
+
+`npm run e2e` builds the app and starts a preview server on port 4173 by itself.
+
+The automatic checks also run Lighthouse. It fails the check if the accessibility score is below 0.95 or the page has no proper mobile viewport setting.
