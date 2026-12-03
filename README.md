@@ -113,3 +113,26 @@ Each symbol has these fields. No other fields are allowed.
 Check the entry with `npm run validate`. It is checked against `schemas/symbol.schema.json`. The symbol then appears in the symbols list at http://localhost:5173/#/symbols when `npm run dev` is running.
 
 To use a symbol in a `symbol-quiz` lesson, add its `id` to the lesson's `quiz.symbols` list.
+
+## Adding drills
+
+A drill is a practice task on a fake phone screen. The learner taps through it with a hint for each step. Drills live in `content/drills/`, one file per drill, and the file name must equal the `id`.
+
+```json
+{
+  "id": "dial-112",
+  "title": { "ml": "...", "en": "Dial 112 (practice)" },
+  "app": "phone",
+  "steps": [
+    { "target": "key-1", "hint": { "ml": "...", "en": "Tap 1." } }
+  ]
+}
+```
+
+- `app`: the fake app the drill starts in. One of `home`, `phone`, `contacts`, `messages`, `chat`, `camera`, `settings` or `pay`.
+- `steps`: one or more steps, each with a `target` and a `hint`. Keep each hint to one action.
+- `target`: the name of a tappable item on the fake screens. The names are listed in `src/features/practice/targets.ts`. A target name that is not in that file fails `npm test`.
+
+To add a new target, add one line to `targets` in `src/features/practice/targets.ts` and choose the screen it appears on. `npm test` then checks that each drill step's target is on the screen the drill shows at that step.
+
+Preview a drill with `npm run dev` at http://localhost:5173/#/practice/dial-112 (use the drill's own `id` in the address).
