@@ -38,7 +38,7 @@ describe('family sync', () => {
     useStore.setState({ settings: { ...defaultSettings, sync: true }, progress });
     expect(enabled()).toBe(false);
     expect(configured()).toBe(false);
-    const f = vi.fn(async () => new Response(null, { status: 201 }));
+    const f = vi.fn<(u: string, i?: RequestInit) => Promise<Response>>(async () => new Response(null, { status: 201 }));
     vi.stubGlobal('fetch', f);
     await push();
     await pull();
@@ -62,7 +62,7 @@ describe('family sync', () => {
       settings: { ...defaultSettings, sync: true, name: 'Secretname', address: 'Streetnine', familyPhone: '919999900001' },
       progress,
     });
-    const f = vi.fn(async () => new Response(null, { status: 201 }));
+    const f = vi.fn<(u: string, i?: RequestInit) => Promise<Response>>(async () => new Response(null, { status: 201 }));
     vi.stubGlobal('fetch', f);
     await push();
     expect(f).toHaveBeenCalledTimes(2);
@@ -95,10 +95,10 @@ describe('family sync', () => {
 
   it('sends the device header and merge-duplicates preference', async () => {
     withEnv(true);
-    const f = vi.fn(async () => new Response(null, { status: 201 }));
+    const f = vi.fn<(u: string, i?: RequestInit) => Promise<Response>>(async () => new Response(null, { status: 201 }));
     vi.stubGlobal('fetch', f);
     await push();
-    const [u, init] = f.mock.calls[0] as unknown as [string, RequestInit];
+    const [u, init] = f.mock.calls[0] as [string, RequestInit];
     expect(u).toContain('/rest/v1/progress');
     const h = init.headers as Record<string, string>;
     expect(h['x-device']).toMatch(/^[0-9a-f-]{36}$/);
