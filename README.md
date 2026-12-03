@@ -201,7 +201,7 @@ Pull requests and pushes to the `dev` branch do not publish anything. The workfl
 
 ## How the phone gets updates
 
-The app never changes by itself while someone is using a lesson. When a new version is ready, a bar appears across the bottom of the screen with the text "New lessons are ready. Tap to update." and a large **Update now** button.
+The app does not update by itself. When a new version is ready, a bar appears across the bottom of the screen with the text "New lessons are ready. Tap to update." and a large **Update now** button.
 
 - The banner does not appear during a lesson. It waits until the learner leaves the lesson screen.
 - Nothing changes until someone taps **Update now**. The app then reloads with the new version.
