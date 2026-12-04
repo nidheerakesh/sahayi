@@ -87,6 +87,34 @@ describe('settings screen', () => {
   });
 });
 
+describe('phone row', () => {
+  beforeEach(reset);
+  afterEach(cleanup);
+
+  it('shows Not set for both answers before setup', () => {
+    useStore.setState({ settings: { ...defaultSettings, lang: 'en' } });
+    render(
+      <MemoryRouter>
+        <Feature />
+      </MemoryRouter>,
+    );
+    expect(screen.getByTestId('phone-change')).toHaveAttribute('href', '/phone');
+    expect(screen.getAllByText('Not set').length).toBeGreaterThanOrEqual(2);
+  });
+
+  it('shows the chosen company and navigation', () => {
+    useStore.setState({ settings: { ...defaultSettings, lang: 'en', brand: 'vivo', nav: 'gestures' } });
+    render(
+      <MemoryRouter>
+        <Feature />
+      </MemoryRouter>,
+    );
+    expect(screen.getByText('Vivo')).toBeInTheDocument();
+    expect(screen.getByText('A thin line, no buttons')).toBeInTheDocument();
+    expect(screen.queryByText('Not set')).not.toBeInTheDocument();
+  });
+});
+
 describe('settings applied to the document', () => {
   afterEach(cleanup);
 

@@ -1,5 +1,6 @@
 import { useId } from 'react';
 import type { ReactNode } from 'react';
+import { Link } from 'react-router-dom';
 import Icon from '../../components/Icon';
 import LangText from '../../components/LangText';
 import Screen from '../../components/Screen';
@@ -86,6 +87,15 @@ export default function Feature() {
           <Icon name={st.contrast ? 'toggle_on' : 'toggle_off'} size={36} />
           <LangText k={st.contrast ? 'settings.contrast.on' : 'settings.contrast.off'} />
         </button>
+      </Sec>
+      <Sec k="route.phone">
+        <LangText as="p" k={st.brand ? `phone.brand.${st.brand}` : 'phone.row.none'} />
+        <LangText as="p" k={st.nav ? `phone.nav.${st.nav}` : 'phone.row.none'} />
+        <Link to="/phone" className="big secondary" data-testid="phone-change">
+          <span className="big-t">
+            <LangText k="phone.row.change" />
+          </span>
+        </Link>
       </Sec>
       <label className="stg-field">
         <LangText as="span" className="stg-lbl" k="settings.name" />

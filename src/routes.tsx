@@ -9,6 +9,7 @@ import Cheatsheet from './features/cheatsheet';
 import Safety from './features/safety';
 import Help from './features/help';
 import Settings from './features/settings';
+import Phone from './features/phone';
 import Challenges from './features/challenges';
 import Family from './features/family';
 
@@ -27,6 +28,7 @@ export const routes: RouteObject[] = [
   { path: '/safety', element: <Safety /> },
   { path: '/help', element: <Help /> },
   { path: '/settings', element: <Settings /> },
+  { path: '/phone', element: <Phone /> },
   { path: '/certificate/:level', element: <Challenges /> },
   { path: '/challenges', element: <Challenges /> },
   { path: '/family', element: <Family /> },
