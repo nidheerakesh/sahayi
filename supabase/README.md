@@ -2,25 +2,47 @@
 
 Family sync is off by default. The app works fully offline without it. Setup takes about 15 minutes and needs a free Supabase project.
 
-## 1. Create the project
+## 1. Create the project with the Supabase CLI
 
-1. Create a project at supabase.com (free tier is enough).
-2. Open **SQL Editor**, paste the whole of `supabase/schema.sql`, and run it.
-3. Open **Authentication > Providers > Email**, keep email and password on, and turn off **Allow new users to sign up**.
-4. Open **Authentication > Users**, click **Add user**, and create the family admin with an email and a strong password. Only the family admin needs this login. The senior never signs in.
+The CLI runs through npx, so nothing is installed globally. Run these from the project root.
+
+```bash
+npx supabase@3.5.0 login
+npx supabase@3.5.0 projects create sahayi --region ap-south-1
+npx supabase@3.5.0 link --project-ref <ref from the previous command>
+npx supabase@3.5.0 db push
+npx supabase@3.5.0 config push
+```
+
+- `login` opens a browser to sign in to your own Supabase account.
+- `projects create` asks you for a database password. Keep it in your password manager.
+- `db push` applies `supabase/migrations/` (tables, row level security, the confirmed trigger).
+- `config push` applies `supabase/config.jsonc`. It turns off public sign-up, so only accounts you add can open `/family`.
+
+Then add the family admin login: in the Supabase dashboard open **Authentication > Users > Add user** and create it with an email and a strong password. Only the family admin needs this login. The senior never signs in.
 
 ## 2. Set the app's environment variables
 
-Create a `.env` file in the project root (it is git-ignored):
+Get the anon public key (the project URL is https://<ref>.supabase.co):
+
+```bash
+npx supabase@3.5.0 projects api-keys
+```
+
+For the live site, add them as repository secrets named `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` (Settings > Secrets and variables > Actions, or `gh secret set VITE_SUPABASE_URL`). The deploy workflow passes them to the build.
+
+For local development, put the same two lines in a `.env` file in the project root (it is git-ignored):
 
 ```
-VITE_SUPABASE_URL=https://<your-project>.supabase.co
-VITE_SUPABASE_ANON_KEY=<the anon public key from Project Settings > API>
+VITE_SUPABASE_URL=https://<ref>.supabase.co
+VITE_SUPABASE_ANON_KEY=<anon public key>
 ```
 
-Use only the **anon public** key. Never put the `service_role` key in the app or in any file in this repo. The anon key is safe to ship in the app because the policies in `schema.sql` limit what it can read and write.
+Use only the **anon public** key. Never put the `service_role` key in the app, a secret used by the build, or any file in this repo. The anon key is safe to ship because the policies in the migration limit what it can read and write.
 
-Rebuild or restart the app after changing `.env`.
+## Local database for testing
+
+With Docker running, `npx supabase@3.5.0 start` runs a local Supabase and applies the migrations. It prints a local URL and anon key you can put in `.env`. Stop it with `npx supabase@3.5.0 stop`.
 
 ## 3. Turn sync on
 
