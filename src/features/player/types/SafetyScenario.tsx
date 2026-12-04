@@ -5,7 +5,7 @@ import Screen from '../../../components/Screen';
 import { useT } from '../../../lib/i18n';
 import { useStore } from '../../../store';
 import type { Lesson, Scenario } from '../../../types/content';
-import { Btn, Finished } from './shared';
+import { Btn, Finished, Skip } from './shared';
 
 type Props = { lesson: Lesson; sc: Scenario };
 
@@ -96,6 +96,8 @@ export default function SafetyScenario({ lesson, sc }: Props) {
           </div>
         </div>
       ) : null}
+
+      {picked === null ? <Skip id={id} /> : null}
 
       {c?.correct ? (
         <div className="player-row">
