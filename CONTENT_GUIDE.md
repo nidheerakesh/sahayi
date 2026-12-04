@@ -31,6 +31,19 @@ How to write lessons, symbols and drills for Sahayi. The validator (`npm run val
 | `safety-scenario` | a fake message or call, 3 choices, feedback on each, then the rule |
 | `symbol-quiz` | pick the meaning of a symbol from 3 choices |
 
+## Phone types
+
+Labels and menu paths differ between phone brands, and Back and Home differ between 3-button and gesture navigation. Write `text` in plain Android wording. When a brand or navigation style says it differently, add a `vary` entry to that step:
+
+```json
+"vary": [
+  { "brand": ["samsung"], "text": { "ml": "...", "en": "Tap \"Connections\"." } },
+  { "nav": "gestures", "text": { "ml": "...", "en": "Swipe up from the bottom edge." } }
+]
+```
+
+The first entry that matches the phone set up in `/phone` is shown; otherwise the plain `text`. Each entry follows the same writing rules as a step. Add `vary` only where the wording really differs.
+
 ## Pictures
 
 - Prefer simple SVG illustrations under `content/images/<lesson>/`. Generic phone shapes only. No third-party logos or screenshots unless the family admin supplies them in `content/screens/`.
