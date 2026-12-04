@@ -9,6 +9,7 @@ import Screen from '../../components/Screen';
 import { lessonById, symbolById, symbols } from '../../lib/content';
 import { speak, stop } from '../../lib/audio';
 import { useT } from '../../lib/i18n';
+import { pick } from '../../lib/vary';
 import { useStore } from '../../store';
 import type { Lesson, LessonType, Mark, Step, SymbolEntry } from '../../types/content';
 import SafetyScenario from './types/SafetyScenario';
@@ -65,6 +66,8 @@ function Guide({ lesson, steps, challenge }: GuideProps) {
   const t = useT();
   const id = lesson.id;
   const stored = useStore((s) => s.progress.lessons[id]);
+  const brand = useStore((s) => s.settings.brand);
+  const nav = useStore((s) => s.settings.nav);
   const openLesson = useStore((s) => s.openLesson);
   const setStep = useStore((s) => s.setStep);
   const completeLesson = useStore((s) => s.completeLesson);
@@ -98,11 +101,12 @@ function Guide({ lesson, steps, challenge }: GuideProps) {
     go(0);
   };
 
-  const step = steps[i];
+  const step = pick(steps[i], { brand, nav });
+  const sk = step === steps[i] ? i : `${i}-v`;
   const img = step.image ? imageUrls[`../../../content/${step.image}`] : undefined;
 
   const repeat = () => {
-    void speak({ lesson: id, step: i, lang: t.lang, text: step.text });
+    void speak({ lesson: id, step: sk, lang: t.lang, text: step.text });
   };
 
   if (finished) {
@@ -153,7 +157,7 @@ function Guide({ lesson, steps, challenge }: GuideProps) {
 
       <div className="player-row">
         <div>
-          <ListenButton key={i} lesson={id} step={i} text={step.text} />
+          <ListenButton key={i} lesson={id} step={sk} text={step.text} />
         </div>
         <Btn k="player.repeat" icon="restart_alt" testId="repeat" onClick={repeat} />
       </div>
