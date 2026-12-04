@@ -77,3 +77,28 @@ describe('drill runner', () => {
     expect(screen.getByText('Tap Settings')).toBeInTheDocument();
   });
 });
+
+describe('drill runner with gesture navigation', () => {
+  beforeEach(() => {
+    useStore.setState({ settings: { ...defaultSettings, lang: 'en', nav: 'gestures' } });
+  });
+
+  afterEach(cleanup);
+
+  it('finishes the drill by tapping its targets', () => {
+    renderRunner();
+    fireEvent.click(el('app-settings'));
+    expect(screen.getByText('Turn Wi-Fi on')).toBeInTheDocument();
+    fireEvent.click(el('toggle-wifi'));
+    expect(screen.getByText('Well done')).toBeInTheDocument();
+  });
+
+  it('Show me opens the app that holds the target after the handle takes you home', () => {
+    renderRunner();
+    fireEvent.click(el('app-settings'));
+    fireEvent.click(el('nav-home'));
+    expect(el('toggle-wifi')).toBeNull();
+    fireEvent.click(screen.getByRole('button', { name: 'Show me' }));
+    expect(el('toggle-wifi')).toHaveClass('sim-hl');
+  });
+});
