@@ -4,7 +4,7 @@ How to write lessons, symbols and drills for Sahayi. The validator (`npm run val
 
 ## Tone
 
-- Warm and respectful. Address the learner with the term from Settings (default placeholder "Appooppa"). In JSON, write `{address}` and the app fills it in.
+- Warm and respectful. Address the learner with the term from Settings, or their name. In JSON, write `{address}` and the app fills it in. If neither is set the word is left out, so write `{address}` only at the start of a sentence followed by a comma, or right before closing punctuation.
 - Calm and reassuring. Say often that nothing can break and that Back always works.
 - Never rush. Never say "quickly" or "hurry".
 
