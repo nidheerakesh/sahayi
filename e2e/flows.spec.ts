@@ -23,6 +23,23 @@ for (const [w, h] of [[360, 640], [375, 812]] as const) {
   });
 }
 
+for (const sc of [1, 2]) {
+  test(`Prev and Next labels are not clipped at 360px, text scale ${sc}`, async ({ page }) => {
+    await page.setViewportSize({ width: 360, height: 640 });
+    await page.addInitScript((v) => {
+      localStorage.setItem('sahayi', JSON.stringify({ state: { settings: { lang: 'ml', scale: v } }, version: 3 }));
+    }, sc);
+    await page.goto(`/#/lesson/${lesson}`);
+    await page.getByTestId('next').click();
+    const bad = await page.evaluate(() =>
+      [...document.querySelectorAll('.player-nav .big')]
+        .filter((b) => b.scrollWidth > b.clientWidth + 1)
+        .map((b) => b.textContent),
+    );
+    expect(bad).toEqual([]);
+  });
+}
+
 test('complete lesson shows the finished screen and marks it done in Learn', async ({ page }) => {
   await page.goto(`/#/lesson/${lesson}`);
   for (let i = 0; i < 50 && !(await page.getByTestId('done').isVisible()); i++) {
