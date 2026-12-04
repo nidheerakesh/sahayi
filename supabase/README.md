@@ -9,15 +9,19 @@ The CLI runs through npx, so nothing is installed globally. Run these from the p
 ```bash
 npx supabase@3.5.0 login
 npx supabase@3.5.0 projects create sahayi --region ap-south-1
-npx supabase@3.5.0 link --project-ref <ref from the previous command>
-npx supabase@3.5.0 db push
-npx supabase@3.5.0 config push
+npx supabase@3.5.0 link --project-ref <ref>
+npx supabase@3.5.0 db push --remote=<ref> --dry-run
+npx supabase@3.5.0 db push --remote=<ref>
+npx supabase@3.5.0 config diff --remote=<ref>
+npx supabase@3.5.0 config push --remote=<ref>
 ```
+
+Replace `<ref>` with the project's reference id (shown by `projects create`), without the angle brackets. Passing it every time avoids the project picker, which may default to another project in your account.
 
 - `login` opens a browser to sign in to your own Supabase account.
 - `projects create` asks you for a database password. Keep it in your password manager.
-- `db push` applies `supabase/migrations/` (tables, row level security, the confirmed trigger).
-- `config push` applies `supabase/config.jsonc`. It turns off public sign-up, so only accounts you add can open `/family`.
+- Without `--remote`, `db push` targets a local Docker database. With it, `db push` applies `supabase/migrations/` (tables, row level security, the confirmed trigger).
+- `config push` applies `supabase/config.jsonc`. Run `config diff` first: the only changes should be `enable_signup` turning off and `site_url`. Everything else in the file matches the hosted defaults. Turning off public sign-up means only accounts you add can open `/family`.
 
 Then add the family admin login: in the Supabase dashboard open **Authentication > Users > Add user** and create it with an email and a strong password. Only the family admin needs this login. The senior never signs in.
 
@@ -26,7 +30,7 @@ Then add the family admin login: in the Supabase dashboard open **Authentication
 Get the anon public key (the project URL is https://<ref>.supabase.co):
 
 ```bash
-npx supabase@3.5.0 projects api-keys
+npx supabase@3.5.0 projects api-keys --remote=<ref>
 ```
 
 For the live site, add them as repository secrets named `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` (Settings > Secrets and variables > Actions, or `gh secret set VITE_SUPABASE_URL`). The deploy workflow passes them to the build.
