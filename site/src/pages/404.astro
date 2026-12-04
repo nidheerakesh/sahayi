@@ -1,0 +1,27 @@
+---
+import "@fontsource/noto-sans/400.css";
+import "@fontsource/noto-sans/700.css";
+import "@fontsource/noto-sans-malayalam/700.css";
+import Landing from "../layouts/Landing.astro";
+import { cfg, withBase } from "../lib/source";
+---
+
+<Landing title={`Not found, ${cfg.name}`} description="This page does not exist.">
+  <div class="nf">
+    <p lang="ml" class="ml">ഈ പേജ് ഇവിടെയില്ല.</p>
+    <h1>This page is not here.</h1>
+    <p>Nothing is broken. Go back to the start.</p>
+    <p><a class="go" href={withBase("")}>Home</a></p>
+  </div>
+</Landing>
+
+<style is:global>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font: 400 1.25rem/1.5 "Noto Sans", "Noto Sans Malayalam", system-ui, sans-serif; background: light-dark(#fff, #000); color: light-dark(#111, #fff); }
+  .nf { max-width: 40rem; margin: 0 auto; padding: 4rem 1rem; display: grid; gap: 1rem; }
+  .nf h1 { margin: 0; font-size: 2.4rem; line-height: 1.2; }
+  .nf p { margin: 0; }
+  .ml { font-weight: 700; font-size: 1.6rem; }
+  .go { display: inline-flex; align-items: center; min-height: 56px; padding: 0 1.75rem; border-radius: 16px; background: light-dark(#0b4f9c, #ffdd00); color: light-dark(#fff, #000); font-weight: 700; text-decoration: none; }
+  :focus-visible { outline: 4px solid #ffbf00; outline-offset: 3px; }
+</style>
