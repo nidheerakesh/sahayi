@@ -101,6 +101,12 @@
           "text": {
             "ml": "താഴെ നിന്ന് മുകളിലേക്ക് വലിച്ച് Home ൽ പോകുക. എന്നിട്ട് വിരൽ വലത്തുനിന്ന് ഇടത്തേക്ക് നീക്കുക.",
             "en": "Swipe up from the bottom to go Home. Then slide a finger from right to left."
+          },
+          "image": "images/l1-swipe/step6-gestures.svg",
+          "mark": {
+            "x": 35,
+            "y": 50,
+            "kind": "arrow"
           }
         }
       ]
