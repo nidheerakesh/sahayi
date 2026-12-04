@@ -22,6 +22,11 @@
   justify-content: flex-start;
 }
 
+.big.stg-opt.on {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
 .stg-preview {
   margin: 0;
   padding: var(--gap);
