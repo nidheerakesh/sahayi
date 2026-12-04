@@ -108,7 +108,8 @@
         },
         {
           "brand": [
-            "xiaomi"
+            "xiaomi",
+            "vivo"
           ],
           "text": {
             "ml": "ഇന്റർനെറ്റില്ലെങ്കിൽ: മുകളിൽ വലതുവശത്തുനിന്ന് താഴേക്ക് വലിച്ച് \"Airplane mode\" രണ്ട് തവണ അമർത്തുക.",
@@ -128,7 +129,19 @@
         "y": 17.3,
         "kind": "circle",
         "r": 8
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "ഇപ്പോഴും ഇല്ലെങ്കിൽ: വീട്ടിൽ Wi-Fi ടൈൽ തെളിഞ്ഞിട്ടുണ്ടോ എന്ന് നോക്കുക. \"WLAN\" എന്നും കാണാം.",
+            "en": "Still no internet: check that the Wi-Fi tile is lit at home. It may say \"WLAN\"."
+          }
+        }
+      ]
     },
     {
       "text": {
