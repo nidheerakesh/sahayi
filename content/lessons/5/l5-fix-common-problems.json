@@ -114,6 +114,13 @@
           "text": {
             "ml": "ഇന്റർനെറ്റില്ലെങ്കിൽ: മുകളിൽ വലതുവശത്തുനിന്ന് താഴേക്ക് വലിച്ച് \"Airplane mode\" രണ്ട് തവണ അമർത്തുക.",
             "en": "No internet: swipe down from the top right and tap \"Airplane mode\" twice."
+          },
+          "image": "images/l5-fix-common-problems/step5-xiaomi.svg",
+          "mark": {
+            "x": 64,
+            "y": 11.7,
+            "r": 9,
+            "kind": "circle"
           }
         }
       ]
