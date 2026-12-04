@@ -1,14 +1,14 @@
 import Ajv from 'ajv';
 import type { ErrorObject } from 'ajv';
 import schema from '../../../schemas/lesson.schema.json';
-import type { Lesson, LessonType, Mark, Step, T } from '../../types/content';
+import type { Lesson, LessonType, Mark, Step, T, Variant } from '../../types/content';
 
 export const maxChars = 140;
 export const types: LessonType[] = ['guide', 'symbol-quiz', 'challenge', 'safety-scenario', 'review'];
 export const exts = ['svg', 'png', 'jpg', 'jpeg', 'webp'];
 
 export type Pic = { file: File; url: string; ext: string };
-export type StepDraft = { k: string; text: T; why: T; mark?: Mark; image?: string; pic?: Pic };
+export type StepDraft = { k: string; text: T; why: T; mark?: Mark; image?: string; pic?: Pic; vary?: Variant[] };
 export type Draft = {
   id: string;
   level: Lesson['level'];
@@ -86,6 +86,7 @@ const stepOut = (id: string, s: StepDraft, n: number): Step => {
   else if (s.image) out.image = s.image;
   if (s.mark) out.mark = s.mark;
   if (s.why.ml || s.why.en) out.why = { ml: s.why.ml, en: s.why.en };
+  if (s.vary?.length) out.vary = s.vary;
   return out;
 };
 
@@ -129,5 +130,6 @@ export const fromLesson = (l: Lesson): Draft => ({
     why: s.why ? { ml: s.why.ml, en: s.why.en } : { ml: '', en: '' },
     mark: s.mark,
     image: s.image,
+    vary: s.vary,
   })),
 });
