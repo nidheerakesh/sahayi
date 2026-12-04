@@ -4,12 +4,18 @@ export type T = { ml: string; en: string };
 
 export type Mark = { x: number; y: number; r?: number; kind: 'circle' | 'arrow' };
 
+export type Brand = 'samsung' | 'xiaomi' | 'vivo' | 'oppo';
+export type Nav = 'buttons' | 'gestures';
+
+export type Variant = { brand?: Brand[]; nav?: Nav; text: T; image?: string; mark?: Mark; why?: T };
+
 export type Step = {
   text: T;
   image?: string;
   mark?: Mark;
   why?: T;
   audio?: boolean;
+  vary?: Variant[];
 };
 
 export type Choice = { text: T; correct: boolean; feedback: T };
