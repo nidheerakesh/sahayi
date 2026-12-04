@@ -251,7 +251,7 @@ Report a problem on the [issues page](https://github.com/nidheerakesh/sahayi/iss
 
 ## Optional family sync
 
-Family sync is off by default. The app works fully without it. Lessons, practice and progress all work on the phone alone. For setup with the Supabase CLI, see [supabase/README.md](supabase/README.md).
+Family sync is off by default. The app works fully without it. Lessons, practice and progress all work on the phone alone. When it is on, Settings shows a **Share family link** button. Family members open that link to see progress and send notices, with no account or sign-in. For setup with the Supabase CLI, see [supabase/README.md](supabase/README.md).
 
 ## Privacy
 
