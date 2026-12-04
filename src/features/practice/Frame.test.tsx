@@ -58,7 +58,7 @@ describe('fake phone frame', () => {
     expect(el(container, 'nav-home')).toHaveClass('sim-handle');
   });
 
-  it.each(['', 'buttons'])('Back and Home work with the button bar (nav %j)', (nav) => {
+  it.each(['', 'buttons'] as const)('Back and Home work with the button bar (nav %j)', (nav) => {
     useStore.setState({ settings: { ...defaultSettings, lang: 'en', nav } });
     const { container } = render(<Frame start="home" hl={null} onTap={() => {}} />);
     fireEvent.click(el(container, 'app-settings'));
