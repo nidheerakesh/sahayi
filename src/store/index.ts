@@ -9,7 +9,7 @@ export * from './settings';
 export * from './progress';
 
 export const storeKey = 'sahayi';
-export const storeVersion = 2;
+export const storeVersion = 3;
 
 export type Store = SettingsSlice & ProgressSlice;
 
