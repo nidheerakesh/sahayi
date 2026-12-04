@@ -11,6 +11,18 @@ test('open lesson and step forward with next', async ({ page }) => {
   await expect(page.getByTestId('listen')).toBeVisible();
 });
 
+for (const [w, h] of [[360, 640], [375, 812]] as const) {
+  test(`Next is above the fold on a picture step at ${w}x${h}`, async ({ page }) => {
+    await page.setViewportSize({ width: w, height: h });
+    await page.goto(`/#/lesson/${lesson}`);
+    await page.getByTestId('next').click();
+    await page.getByTestId('next').click();
+    await expect(page.locator('.player-pic img')).toBeVisible();
+    const box = await page.getByTestId('next').boundingBox();
+    expect(box && box.y + box.height <= h).toBe(true);
+  });
+}
+
 test('complete lesson shows the finished screen and marks it done in Learn', async ({ page }) => {
   await page.goto(`/#/lesson/${lesson}`);
   for (let i = 0; i < 50 && !(await page.getByTestId('done').isVisible()); i++) {
