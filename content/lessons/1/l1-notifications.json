@@ -76,6 +76,12 @@
           "text": {
             "ml": "വിരൽ മുകളിൽ ഇടതുവശത്തുനിന്ന് പതുക്കെ താഴേക്ക് നീക്കുക. അറിയിപ്പ് പാനൽ തുറക്കും.",
             "en": "Slide your finger down from the top left. The notification panel opens."
+          },
+          "image": "images/l1-notifications/step4-xiaomi.svg",
+          "mark": {
+            "x": 30,
+            "y": 50,
+            "kind": "arrow"
           }
         }
       ]
@@ -111,6 +117,13 @@
           "text": {
             "ml": "ഇനി മുകളിൽ വലതുവശത്തെ മൂലയിൽ നിന്ന് താഴേക്ക് നീക്കുക. ക്വിക്ക് സെറ്റിംഗ്സ് ബട്ടണുകൾ വരും.",
             "en": "Now slide down from the top right corner. Quick settings buttons appear."
+          },
+          "image": "images/l1-notifications/step6-xiaomi.svg",
+          "mark": {
+            "x": 64,
+            "y": 11.7,
+            "r": 9,
+            "kind": "circle"
           }
         }
       ]
