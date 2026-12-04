@@ -30,6 +30,25 @@ const { fx } = vi.hoisted(() => {
       icon: 'home',
       steps: [step('Review only step')],
     },
+    v1: {
+      id: 'v1',
+      level: 1,
+      module: 'basics',
+      order: 4,
+      type: 'guide',
+      title: { ml: 'v', en: 'Vary one' },
+      summary: { ml: 's', en: 's' },
+      icon: 'home',
+      steps: [
+        {
+          text: { ml: 'Plain', en: 'Plain' },
+          vary: [
+            { brand: ['samsung'], text: { ml: 'Samsung', en: 'Samsung' } },
+            { nav: 'gestures', text: { ml: 'Swipe', en: 'Swipe' } },
+          ],
+        },
+      ],
+    },
     q1: {
       id: 'q1',
       level: 1,
@@ -90,6 +109,21 @@ describe('lesson player', () => {
     fireEvent.click(screen.getByTestId('prev'));
     expect(heading('First step')).toBeInTheDocument();
     expect(useStore.getState().progress.lessons.g1.step).toBe(0);
+  });
+
+  it('shows the step for the chosen phone type', () => {
+    renderAt('/lesson/v1');
+    expect(heading('Plain')).toBeInTheDocument();
+    cleanup();
+    useStore.setState({ settings: { ...defaultSettings, lang: 'en', brand: 'samsung', nav: 'gestures' } });
+    renderAt('/lesson/v1');
+    expect(heading('Samsung')).toBeInTheDocument();
+    cleanup();
+    useStore.setState({ settings: { ...defaultSettings, lang: 'en', brand: 'vivo', nav: 'gestures' } });
+    renderAt('/lesson/v1');
+    expect(heading('Swipe')).toBeInTheDocument();
+    fireEvent.click(screen.getByTestId('repeat'));
+    expect(speak).toHaveBeenCalledWith(expect.objectContaining({ step: '0-v' }));
   });
 
   it('skips a lesson the learner already knows', () => {
