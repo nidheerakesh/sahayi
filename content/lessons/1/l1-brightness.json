@@ -39,6 +39,12 @@
           "text": {
             "ml": "{address}, സ്ക്രീനിന്റെ മുകളിൽ വലതുവശത്തെ മൂലയിൽ നിന്ന് താഴേക്ക് വിരൽ നീക്കുക.",
             "en": "{address}, swipe down from the top right corner of the screen."
+          },
+          "image": "images/l1-brightness/step1-xiaomi.svg",
+          "mark": {
+            "x": 75,
+            "y": 34.7,
+            "kind": "arrow"
           }
         }
       ]
@@ -78,6 +84,13 @@
           "text": {
             "ml": "ചെറിയ സൂര്യന്റെ ചിഹ്നമുള്ള വര നോക്കുക. അത് മുകളിൽ കാണാം.",
             "en": "Look for the line with a small sun. It is near the top."
+          },
+          "image": "images/l1-brightness/step3-xiaomi.svg",
+          "mark": {
+            "x": 14,
+            "y": 38.9,
+            "r": 6,
+            "kind": "circle"
           }
         }
       ]
