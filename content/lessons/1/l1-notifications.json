@@ -28,7 +28,16 @@
       "text": {
         "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
         "en": "If you see something different, press Back and try again."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "മറ്റൊന്ന് കണ്ടാൽ ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിച്ച് പിന്നോട്ട് പോയി വീണ്ടും ശ്രമിക്കുക.",
+            "en": "If you see something different, swipe in from the left or right edge to go back, then try again."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -57,7 +66,18 @@
       "why": {
         "ml": "മിസ്ഡ് കോൾ പോലെ ആപ്പുകളിൽ നിന്നുള്ള ചെറിയ സന്ദേശങ്ങളാണ് അറിയിപ്പുകൾ.",
         "en": "Notifications are small messages from apps, like missed calls."
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "text": {
+            "ml": "വിരൽ മുകളിൽ ഇടതുവശത്തുനിന്ന് പതുക്കെ താഴേക്ക് നീക്കുക. അറിയിപ്പ് പാനൽ തുറക്കും.",
+            "en": "Slide your finger down from the top left. The notification panel opens."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -80,7 +100,18 @@
       "why": {
         "ml": "ക്വിക്ക് സെറ്റിംഗ്സ് കുറുക്കുവഴികളാണ്. തൊട്ടാൽ ഒരു സൗകര്യം ഓണോ ഓഫോ ആകും.",
         "en": "Quick settings are shortcuts. Tapping one turns a feature on or off."
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "text": {
+            "ml": "ഇനി മുകളിൽ വലതുവശത്തെ മൂലയിൽ നിന്ന് താഴേക്ക് നീക്കുക. ക്വിക്ക് സെറ്റിംഗ്സ് ബട്ടണുകൾ വരും.",
+            "en": "Now slide down from the top right corner. Quick settings buttons appear."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -111,7 +142,16 @@
       "text": {
         "ml": "പാനൽ അടഞ്ഞില്ലെങ്കിൽ Back അമർത്തുക. അത് അടയും.",
         "en": "If the panel stays open, press Back. It will close."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "പാനൽ അടഞ്ഞില്ലെങ്കിൽ ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിക്കുക. അത് അടയും.",
+            "en": "If the panel stays open, swipe in from the left or right edge. It will close."
+          }
+        }
+      ]
     }
   ]
 }
