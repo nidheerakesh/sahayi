@@ -1,0 +1,13 @@
+.big.phone-nav .big-t {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.phone-art {
+  display: block;
+  width: 120px;
+  max-width: 100%;
+  height: auto;
+}
