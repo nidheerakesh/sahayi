@@ -117,6 +117,13 @@
           "text": {
             "ml": "ചാറ്റുകളുടെ പട്ടികയിലേക്ക് മടങ്ങാൻ ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിക്കുക.",
             "en": "Swipe in from the left or right edge to return to the list of chats."
+          },
+          "image": "images/l2-whatsapp-open-chat/step7-gestures.svg",
+          "mark": {
+            "x": 18,
+            "y": 55.6,
+            "r": 10,
+            "kind": "circle"
           }
         }
       ]
