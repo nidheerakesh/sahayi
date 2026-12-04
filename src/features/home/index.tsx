@@ -59,7 +59,7 @@ export default function Home() {
         </Link>
       ) : null}
       {syncOn && note ? (
-        <section className="home-card" data-testid="family-notice">
+        <section className="home-card" data-testid="home-notice">
           <Icon name="campaign" size={40} />
           <LangText as="h2" k="home.notice" />
           <LangText as="p" text={{ ml: note.text_ml, en: note.text_en }} />

@@ -96,18 +96,18 @@ describe('family notice', () => {
   it('is hidden when no notice exists', async () => {
     await setRemote([], true);
     renderHome();
-    expect(screen.queryByTestId('family-notice')).not.toBeInTheDocument();
+    expect(screen.queryByTestId('home-notice')).not.toBeInTheDocument();
   });
 
   it('shows the notice when sync is on', async () => {
     await setRemote([note], true);
     renderHome();
-    expect(screen.getByTestId('family-notice')).toHaveTextContent('Call me today');
+    expect(screen.getByTestId('home-notice')).toHaveTextContent('Call me today');
   });
 
   it('stays hidden when sync is off', async () => {
     await setRemote([note], false);
     renderHome();
-    expect(screen.queryByTestId('family-notice')).not.toBeInTheDocument();
+    expect(screen.queryByTestId('home-notice')).not.toBeInTheDocument();
   });
 });
