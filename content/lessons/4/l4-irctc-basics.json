@@ -25,7 +25,16 @@
       "text": {
         "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
         "en": "If you see something different, press Back and try again."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "മറ്റൊന്ന് കണ്ടാൽ ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിച്ച് പിന്നോട്ട് പോയി വീണ്ടും ശ്രമിക്കുക.",
+            "en": "If you see something different, swipe in from the left or right edge to go back, then try again."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -113,7 +122,16 @@
       "text": {
         "ml": "പുറത്തിറങ്ങാൻ Back അമർത്തുക. ടിക്കറ്റ് കുടുംബത്തിനൊപ്പം ഇരുന്ന് മാത്രം ബുക്ക് ചെയ്യുക.",
         "en": "Press Back to leave. Book tickets only with family beside you."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "പുറത്തിറങ്ങാൻ ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിക്കുക. ടിക്കറ്റ് കുടുംബത്തിനൊപ്പം ഇരുന്ന് മാത്രം ബുക്ക് ചെയ്യുക.",
+            "en": "Swipe in from the left or right edge to leave. Book tickets only with family beside you."
+          }
+        }
+      ]
     }
   ]
 }
