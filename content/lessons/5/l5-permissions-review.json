@@ -204,6 +204,13 @@
           "text": {
             "ml": "ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിച്ച് \"Location\" ഇതേ പോലെ നോക്കുക.",
             "en": "Swipe in from the left or right edge and check \"Location\" the same way."
+          },
+          "image": "images/l5-permissions-review/step9-gestures.svg",
+          "mark": {
+            "x": 50,
+            "y": 34,
+            "r": 8,
+            "kind": "circle"
           }
         }
       ]
