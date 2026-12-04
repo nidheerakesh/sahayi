@@ -57,6 +57,13 @@
           "text": {
             "ml": "മുകളിൽ വലതുവശത്തെ മൂലയിൽ നിന്ന് താഴേക്ക് വലിക്കുക. ചെറിയ ടൈലുകൾ കാണും.",
             "en": "Swipe down from the top right corner. Quick tiles appear."
+          },
+          "image": "images/l5-wifi-vs-data/step3-xiaomi.svg",
+          "mark": {
+            "x": 64,
+            "y": 11.7,
+            "r": 9,
+            "kind": "circle"
           }
         }
       ]
