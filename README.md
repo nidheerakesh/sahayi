@@ -251,7 +251,7 @@ Report a problem on the [issues page](https://github.com/nidheerakesh/sahayi/iss
 
 ## Optional family sync
 
-Family sync is off by default. The app works fully without it. Lessons, practice and progress all work on the phone alone. For setup, see supabase/README.md once family sync is set up.
+Family sync is off by default. The app works fully without it. Lessons, practice and progress all work on the phone alone. For setup with the Supabase CLI, see [supabase/README.md](supabase/README.md).
 
 ## Privacy
 
