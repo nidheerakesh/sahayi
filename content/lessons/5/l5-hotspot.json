@@ -73,6 +73,17 @@
             "ml": "\"Connections\" അമർത്തുക.",
             "en": "Tap \"Connections\"."
           }
+        },
+        {
+          "brand": [
+            "xiaomi",
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "Settings ന്റെ മുകളിലെ സെർച്ച് ബാർ അമർത്തുക. \"hotspot\" ടൈപ്പ് ചെയ്യുക.",
+            "en": "Tap the search bar at the top of Settings. Type \"hotspot\"."
+          }
         }
       ]
     },
@@ -97,6 +108,25 @@
             "ml": "\"Mobile Hotspot and Tethering\" അമർത്തുക. ചെറിയ പട്ടിക തുറക്കും.",
             "en": "Tap \"Mobile Hotspot and Tethering\". A short list opens."
           }
+        },
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "text": {
+            "ml": "\"Portable hotspot\" ഫലങ്ങളിൽ നിന്ന് അമർത്തുക. ഹോട്ട്സ്പോട്ട് പേജ് തുറക്കും.",
+            "en": "Tap \"Portable hotspot\" in the results. The hotspot page opens."
+          }
+        },
+        {
+          "brand": [
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "\"Personal Hotspot\" ഫലങ്ങളിൽ നിന്ന് അമർത്തുക. ഹോട്ട്സ്പോട്ട് പേജ് തുറക്കും.",
+            "en": "Tap \"Personal Hotspot\" in the results. The hotspot page opens."
+          }
         }
       ]
     },
@@ -120,6 +150,17 @@
           "text": {
             "ml": "\"Mobile Hotspot\" അമർത്തുക. ഹോട്ട്സ്പോട്ട് പേജ് തുറക്കും.",
             "en": "Tap \"Mobile Hotspot\". The hotspot page opens."
+          }
+        },
+        {
+          "brand": [
+            "xiaomi",
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "പേജിൽ ഹോട്ട്സ്പോട്ട് സ്വിച്ച് കണ്ടെത്തുക.",
+            "en": "Find the hotspot switch on the page."
           }
         }
       ]

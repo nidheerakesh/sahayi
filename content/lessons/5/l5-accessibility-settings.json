@@ -63,7 +63,19 @@
         "y": 45.3,
         "kind": "circle",
         "r": 8
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "\"Display & Brightness\" അമർത്തുക. സ്ക്രീൻ ഓപ്ഷനുകൾ തുറക്കും.",
+            "en": "Tap \"Display & Brightness\". The screen options open."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -76,7 +88,28 @@
         "y": 22.7,
         "kind": "circle",
         "r": 8
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "samsung"
+          ],
+          "text": {
+            "ml": "\"Visibility enhancements\" അമർത്തുക. ഓപ്ഷനുകളുടെ പട്ടിക തുറക്കും.",
+            "en": "Tap \"Visibility enhancements\". A list of options opens."
+          }
+        },
+        {
+          "brand": [
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "ഫോണ്ട് സൈസ് ഓപ്ഷൻ അമർത്തുക. ഒരു സാമ്പിൾ എഴുത്ത് കാണും.",
+            "en": "Tap the font size option. A sample text appears."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -93,7 +126,28 @@
       "why": {
         "ml": "വലിയ അക്ഷരങ്ങൾ വായിക്കാൻ എളുപ്പമാണ്, കണ്ണിന് ബുദ്ധിമുട്ടില്ല.",
         "en": "Bigger text is easier to read and does not hurt the eyes."
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "samsung"
+          ],
+          "text": {
+            "ml": "\"Font size and style\" അമർത്തുക. എന്നിട്ട് സ്ലൈഡർ വലത്തേക്ക് വലിക്കുക.",
+            "en": "Tap \"Font size and style\". Then drag the slider right."
+          }
+        },
+        {
+          "brand": [
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "സ്ലൈഡർ വലത്തേക്ക് വലിക്കുക. അക്ഷരങ്ങൾ വലുതാകും.",
+            "en": "Drag the slider to the right. The text grows."
+          }
+        }
+      ]
     },
     {
       "text": {

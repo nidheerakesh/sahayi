@@ -73,6 +73,17 @@
             "ml": "\"Connections\" അമർത്തുക. ഓപ്ഷനുകളുടെ പട്ടിക തുറക്കും.",
             "en": "Tap \"Connections\". A list of options opens."
           }
+        },
+        {
+          "brand": [
+            "xiaomi",
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "പട്ടികയുടെ മുകളിൽ നോക്കുക. അവിടെ Wi-Fi ഓപ്ഷൻ കാണും.",
+            "en": "Look near the top of the list. You see the Wi-Fi option there."
+          }
         }
       ]
     },
@@ -87,7 +98,19 @@
         "y": 22.7,
         "kind": "circle",
         "r": 8
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "Wi-Fi ഓപ്ഷൻ അമർത്തുക. \"WLAN\" എന്നും കാണാം. അടുത്തുള്ള നെറ്റ്വർക്ക് പേരുകൾ കാണും.",
+            "en": "Tap the Wi-Fi option. It may say \"WLAN\". Nearby network names appear."
+          }
+        }
+      ]
     },
     {
       "text": {

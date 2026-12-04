@@ -73,6 +73,25 @@
             "ml": "\"Security and privacy\" അമർത്തുക. പട്ടിക തുറക്കും.",
             "en": "Tap \"Security and privacy\". A list opens."
           }
+        },
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "text": {
+            "ml": "\"Privacy protection\" അമർത്തുക. പട്ടിക തുറക്കും.",
+            "en": "Tap \"Privacy protection\". A list opens."
+          }
+        },
+        {
+          "brand": [
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "\"Privacy\" അമർത്തുക. പട്ടിക തുറക്കും.",
+            "en": "Tap \"Privacy\". A list opens."
+          }
         }
       ]
     },
@@ -97,6 +116,17 @@
             "ml": "\"More privacy settings\" അമർത്തുക. ചെറിയ പട്ടിക തുറക്കും.",
             "en": "Tap \"More privacy settings\". A shorter list opens."
           }
+        },
+        {
+          "brand": [
+            "xiaomi",
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "പട്ടികയിൽ പെർമിഷൻ മാനേജർ ഓപ്ഷൻ നോക്കുക.",
+            "en": "Look in the list for the permission manager option."
+          }
         }
       ]
     },
@@ -111,7 +141,20 @@
         "y": 45.3,
         "kind": "circle",
         "r": 8
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "xiaomi",
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "പെർമിഷൻ മാനേജർ അമർത്തുക. ക്യാമറ, ലൊക്കേഷൻ പോലുള്ള വിഭാഗങ്ങൾ കാണും.",
+            "en": "Tap the permission manager. Groups like Camera and Location appear."
+          }
+        }
+      ]
     },
     {
       "text": {
