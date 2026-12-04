@@ -296,5 +296,6 @@
   "family.admin.notice.post": "Post notice",
   "family.admin.notice.posted": "Notice posted. It will show on the senior's Home.",
   "family.admin.notice.missing": "Write the notice in both languages.",
-  "family.admin.notice.failed": "Could not post. Try again."
+  "family.admin.notice.failed": "Could not post. Try again.",
+  "home.notice": "Message from family"
 }

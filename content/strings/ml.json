@@ -296,5 +296,6 @@
   "family.admin.notice.post": "അറിയിപ്പ് പോസ്റ്റ് ചെയ്യുക",
   "family.admin.notice.posted": "അറിയിപ്പ് പോസ്റ്റ് ചെയ്തു. സീനിയറിന്റെ ഹോമിൽ കാണിക്കും.",
   "family.admin.notice.missing": "രണ്ട് ഭാഷയിലും അറിയിപ്പ് എഴുതുക.",
-  "family.admin.notice.failed": "പോസ്റ്റ് ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക."
+  "family.admin.notice.failed": "പോസ്റ്റ് ചെയ്യാനായില്ല. വീണ്ടും ശ്രമിക്കുക.",
+  "home.notice": "കുടുംബത്തിൽ നിന്നുള്ള അറിയിപ്പ്"
 }
