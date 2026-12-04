@@ -1,8 +1,10 @@
 import type { ReactNode } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import Icon from '../../../components/Icon';
 import LangText from '../../../components/LangText';
 import Screen from '../../../components/Screen';
+import { stop } from '../../../lib/audio';
+import { useStore } from '../../../store';
 import type { Lesson } from '../../../types/content';
 import './types.css';
 
@@ -32,6 +34,19 @@ export function HomeLink() {
       <LangText className="big-t" k="nav.home" />
     </Link>
   );
+}
+
+export function Skip({ id }: { id: string }) {
+  const done = useStore((s) => s.progress.lessons[id]?.done);
+  const completeLesson = useStore((s) => s.completeLesson);
+  const nav = useNavigate();
+  if (done) return null;
+  const go = () => {
+    stop();
+    completeLesson(id, 0);
+    nav('/learn');
+  };
+  return <Btn k="player.skip" icon="fast_forward" testId="skip" onClick={go} />;
 }
 
 type FinishedProps = { lesson: Lesson; onAgain?: () => void; children?: ReactNode };
