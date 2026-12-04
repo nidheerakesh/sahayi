@@ -25,7 +25,16 @@
       "text": {
         "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
         "en": "If you see something different, press Back and try again."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "മറ്റൊന്ന് കണ്ടാൽ ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിച്ച് പിന്നോട്ട് പോയി വീണ്ടും ശ്രമിക്കുക.",
+            "en": "If you see something different, swipe in from the left or right edge to go back, then try again."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -64,7 +73,27 @@
         "y": 45.3,
         "kind": "circle",
         "r": 8
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "samsung"
+          ],
+          "text": {
+            "ml": "പട്ടികയിൽ \"Power saving\" കണ്ടെത്തുക. അതിൽ ഒരു സ്വിച്ച് ഉണ്ട്.",
+            "en": "Find \"Power saving\" in the list. It has a switch."
+          }
+        },
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "text": {
+            "ml": "\"Battery saver\" അമർത്തുക. സ്വിച്ച് പേജ് തുറക്കും.",
+            "en": "Tap \"Battery saver\". A switch page opens."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -81,7 +110,27 @@
       "why": {
         "ml": "ബാറ്ററി സേവർ പശ്ചാത്തല ജോലികൾ കുറയ്ക്കും, അതിനാൽ ചാർജ് നിൽക്കും.",
         "en": "Battery Saver slows background work, so the charge lasts longer."
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "samsung"
+          ],
+          "text": {
+            "ml": "\"Power saving\" ഓണാക്കുക. സ്വിച്ച് ഓൺ ആകും.",
+            "en": "Turn on \"Power saving\". The switch turns on."
+          }
+        },
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "text": {
+            "ml": "\"Battery saver\" ഓണാക്കുക. ഫോൺ ഇപ്പോൾ ഊർജ്ജം ലാഭിക്കും.",
+            "en": "Turn on \"Battery saver\". The phone now saves power."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -98,13 +147,33 @@
       "why": {
         "ml": "തെളിച്ചം കൂടിയ സ്ക്രീൻ ബാറ്ററി ഏറ്റവും കൂടുതൽ എടുക്കും.",
         "en": "A bright screen uses the most battery."
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "text": {
+            "ml": "മുകളിൽ വലതുവശത്തെ മൂലയിൽ നിന്ന് താഴേക്ക് വലിക്കുക. ബ്രൈറ്റ്നസ് സ്ലൈഡർ അല്പം താഴ്ത്തുക.",
+            "en": "Swipe down from the top right corner. Drag the brightness slider a little lower."
+          }
+        }
+      ]
     },
     {
       "text": {
         "ml": "ഉപയോഗിക്കാത്ത ആപ്പുകൾ Recents ബട്ടൺ വഴി അടയ്ക്കുക.",
         "en": "Close apps you are not using from the Recents button."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "താഴെ നിന്ന് മുകളിലേക്ക് വലിച്ച് പിടിക്കുക. ഉപയോഗിക്കാത്ത ആപ്പുകൾ മുകളിലേക്ക് നീക്കി അടയ്ക്കുക.",
+            "en": "Swipe up from the bottom and hold. Swipe unused apps up to close them."
+          }
+        }
+      ]
     },
     {
       "text": {

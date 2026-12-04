@@ -28,7 +28,16 @@
       "text": {
         "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
         "en": "If you see something different, press Back and try again."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "മറ്റൊന്ന് കണ്ടാൽ ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിച്ച് പിന്നോട്ട് പോയി വീണ്ടും ശ്രമിക്കുക.",
+            "en": "If you see something different, swipe in from the left or right edge to go back, then try again."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -54,7 +63,18 @@
         "y": 56.7,
         "kind": "circle",
         "r": 8
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "samsung"
+          ],
+          "text": {
+            "ml": "\"Security and privacy\" അമർത്തുക. പട്ടിക തുറക്കും.",
+            "en": "Tap \"Security and privacy\". A list opens."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -67,7 +87,18 @@
         "y": 45.3,
         "kind": "circle",
         "r": 8
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "samsung"
+          ],
+          "text": {
+            "ml": "\"More privacy settings\" അമർത്തുക. ചെറിയ പട്ടിക തുറക്കും.",
+            "en": "Tap \"More privacy settings\". A shorter list opens."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -123,7 +154,16 @@
         "y": 34.0,
         "kind": "circle",
         "r": 8
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിച്ച് \"Location\" ഇതേ പോലെ നോക്കുക.",
+            "en": "Swipe in from the left or right edge and check \"Location\" the same way."
+          }
+        }
+      ]
     }
   ]
 }

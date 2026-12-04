@@ -28,7 +28,16 @@
       "text": {
         "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
         "en": "If you see something different, press Back and try again."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "മറ്റൊന്ന് കണ്ടാൽ ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിച്ച് പിന്നോട്ട് പോയി വീണ്ടും ശ്രമിക്കുക.",
+            "en": "If you see something different, swipe in from the left or right edge to go back, then try again."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -45,7 +54,16 @@
       "why": {
         "ml": "ചില ഫോണുകളിൽ ഒരു നേർത്ത വര മാത്രമേ കാണൂ. Home-ന് അതിൽ നിന്ന് മുകളിലേക്ക് നീക്കുക.",
         "en": "Some phones show a thin line instead. Swipe up from it for Home."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "സ്ക്രീനിന്റെ താഴെ നോക്കുക. ഒരു കനം കുറഞ്ഞ വര കാണാം.",
+            "en": "Look at the bottom of the screen. You may see a thin line."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -58,7 +76,16 @@
         "y": 86.0,
         "kind": "circle",
         "r": 7.0
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "താഴത്തെ അറ്റത്തുനിന്ന് മുകളിലേക്ക് വലിക്കുക. ഇതാണ് Home. ആദ്യ സ്ക്രീൻ കാണാം.",
+            "en": "Swipe up from the bottom edge. This is Home. You see the first screen."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -77,7 +104,22 @@
         "y": 86.0,
         "kind": "circle",
         "r": 7.0
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിക്കുക. ഇതാണ് Back. ഒരു പടി പിന്നോട്ട് പോകും.",
+            "en": "Swipe in from the left or right edge. This is Back. You go one step back."
+          },
+          "mark": {
+            "x": 4.0,
+            "y": 55.0,
+            "kind": "circle",
+            "r": 7.0
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -100,7 +142,16 @@
       "why": {
         "ml": "അടുത്തിടെ തുറന്ന ആപ്പുകൾ Recents കാണിക്കും. കാർഡിൽ തൊട്ടാൽ അതിലേക്ക് മടങ്ങാം.",
         "en": "Recents shows apps you opened lately. Tap a card to go back to it."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "താഴെ നിന്ന് മുകളിലേക്ക് വലിച്ച് പിടിക്കുക. ഇതാണ് Recents. ചെറിയ കാർഡുകൾ വരും.",
+            "en": "Swipe up from the bottom and hold. This is Recents. Small cards appear."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -113,7 +164,16 @@
         "y": 86.0,
         "kind": "circle",
         "r": 7.0
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "താഴത്തെ അറ്റത്തുനിന്ന് മുകളിലേക്ക് വലിക്കുക. ആദ്യ സ്ക്രീനിൽ തിരിച്ചെത്തും.",
+            "en": "Swipe up from the bottom edge. You are back on the first screen."
+          }
+        }
+      ]
     }
   ]
 }
