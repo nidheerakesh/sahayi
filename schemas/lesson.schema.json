@@ -61,7 +61,27 @@
           }
         },
         "why": { "$ref": "#/definitions/T" },
-        "audio": { "type": "boolean" }
+        "audio": { "type": "boolean" },
+        "vary": { "type": "array", "items": { "$ref": "#/definitions/Variant" } }
+      }
+    },
+    "Variant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text"],
+      "anyOf": [{ "required": ["brand"] }, { "required": ["nav"] }],
+      "properties": {
+        "brand": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "enum": ["samsung", "xiaomi", "vivo", "oppo"] }
+        },
+        "nav": { "enum": ["buttons", "gestures"] },
+        "text": { "$ref": "#/definitions/ShortT" },
+        "image": { "type": "string" },
+        "mark": { "$ref": "#/definitions/Step/properties/mark" },
+        "why": { "$ref": "#/definitions/T" }
       }
     },
     "Scenario": {

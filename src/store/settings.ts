@@ -1,4 +1,5 @@
 import type { StateCreator } from 'zustand';
+import type { Brand, Nav } from '../types/content';
 
 export type Scale = 1 | 1.25 | 1.5 | 1.75 | 2;
 
@@ -10,6 +11,8 @@ export type Settings = {
   name: string;
   familyPhone: string;
   sync: boolean;
+  brand: Brand | 'other' | '';
+  nav: Nav | '';
 };
 
 export const defaultSettings: Settings = {
@@ -20,6 +23,8 @@ export const defaultSettings: Settings = {
   name: '',
   familyPhone: '',
   sync: false,
+  brand: '',
+  nav: '',
 };
 
 export type SettingsSlice = {

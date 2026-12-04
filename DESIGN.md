@@ -119,6 +119,8 @@ type Step = {
   mark?: { x: number; y: number; r?: number; kind: 'circle' | 'arrow' };  // percent coords
   why?: T;
   audio?: boolean;         // true if recordings exist
+  vary?: { brand?: ('samsung' | 'xiaomi' | 'vivo' | 'oppo')[]; nav?: 'buttons' | 'gestures';
+           text: T; image?: string; mark?: Mark; why?: T }[];  // first match for the phone type wins
 };
 
 type Scenario = {
@@ -166,7 +168,8 @@ Zustand store persisted to `localStorage` key `sahayi`, with `version` and a `mi
 
 ```ts
 settings: { lang: 'ml' | 'en' | 'both'; scale: 1 | 1.25 | 1.5 | 1.75 | 2; contrast: boolean;
-            address: string; name: string; familyPhone: string; sync: boolean }
+            address: string; name: string; familyPhone: string; sync: boolean;
+            brand: 'samsung' | 'xiaomi' | 'vivo' | 'oppo' | 'other' | ''; nav: 'buttons' | 'gestures' | '' }
 progress: { lessons: Record<id, { opened: number; done: boolean; stars: number; step: number;
             doneAt?: number; reviews: number[] }>;
             challenges: Record<id, { done: boolean; confirmed: boolean }>;

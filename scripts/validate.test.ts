@@ -112,6 +112,19 @@ describe('validateAll on fixtures', () => {
     expect(r.errors).toEqual(['content/lessons/1/l1-a.json: step 1 (en) is over 140 characters']);
   });
 
+  it('checks phone type variants like steps', () => {
+    const v = (x: Record<string, unknown>) => withLesson({ steps: [{ text: T('ok.', 'Tap.'), vary: [x] }] });
+    expect(validateAll(v({ brand: ['samsung'], text: T('ok.', 'Tap "Connections".') })).errors).toEqual([]);
+    expect(validateAll(v({ nav: 'gestures', text: T('ok.', 'Enter your PIN.') })).errors).toEqual([
+      'content/lessons/1/l1-a.json: step 1 (en) asks for a PIN, OTP, password or Aadhaar',
+    ]);
+    expect(validateAll(v({ nav: 'gestures', text: T('ok.', 'Tap.'), image: 'images/x.svg' })).errors).toEqual([
+      'content/lessons/1/l1-a.json: missing file content/images/x.svg',
+    ]);
+    expect(validateAll(v({ text: T('ok.', 'Tap.') })).errors.length).toBeGreaterThan(0);
+    expect(validateAll(v({ brand: ['nokia'], text: T('ok.', 'Tap.') })).errors.length).toBeGreaterThan(0);
+  });
+
   it('reports a missing referenced image', () => {
     const r = validateAll(withLesson({ steps: [{ text: T('ok.', 'Tap.'), image: 'images/l1-a/none.svg' }] }));
     expect(r.errors).toEqual(['content/lessons/1/l1-a.json: missing file content/images/l1-a/none.svg']);
