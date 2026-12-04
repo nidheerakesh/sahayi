@@ -177,6 +177,13 @@
           "text": {
             "ml": "മുകളിൽ വലതുവശത്തെ മൂലയിൽ നിന്ന് താഴേക്ക് വലിക്കുക. ബ്രൈറ്റ്നസ് സ്ലൈഡർ അല്പം താഴ്ത്തുക.",
             "en": "Swipe down from the top right corner. Drag the brightness slider a little lower."
+          },
+          "image": "images/l5-battery-saver/step7-xiaomi.svg",
+          "mark": {
+            "x": 64,
+            "y": 11.7,
+            "r": 9,
+            "kind": "circle"
           }
         }
       ]
