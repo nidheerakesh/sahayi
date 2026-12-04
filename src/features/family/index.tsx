@@ -48,7 +48,7 @@ export default function Feature() {
       <section className="fam-sec">
         <LangText as="h2" k="family.admin.setup.title" />
         <LangText as="p" k="family.admin.setup.body" />
-        <a href={setupLink} target="_blank" rel="noopener noreferrer">
+        <a href={setupLink} target="_blank" rel="noopener noreferrer" className="big secondary">
           supabase/README.md
         </a>
       </section>
