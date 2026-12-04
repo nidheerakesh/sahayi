@@ -63,7 +63,18 @@
         "y": 34.0,
         "kind": "circle",
         "r": 8
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "samsung"
+          ],
+          "text": {
+            "ml": "\"Battery and device care\" അമർത്തുക. പട്ടിക തുറക്കും.",
+            "en": "Tap \"Battery and device care\". A list opens."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -80,7 +91,18 @@
       "why": {
         "ml": "ഫോൺ നീക്കാൻ സുരക്ഷിതമായവ മാത്രമാണ് കാണിക്കുന്നത്.",
         "en": "The phone suggests only items it is safe to remove."
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "samsung"
+          ],
+          "text": {
+            "ml": "\"Storage\" അമർത്തുക. ഫോൺ എത്ര നിറഞ്ഞു എന്ന് ബാർ കാണിക്കും.",
+            "en": "Tap \"Storage\". A bar shows how full the phone is."
+          }
+        }
+      ]
     },
     {
       "text": {
