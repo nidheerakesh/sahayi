@@ -131,6 +131,12 @@ describe('buildLesson and problems', () => {
     expect(problems(buildLesson({ ...good(), order: 'x' })).some((e) => e.startsWith('/order'))).toBe(true);
   });
 
+  it('keeps phone type variants through the draft', () => {
+    const l = sample as Lesson;
+    const v = { ...l, steps: (l.steps ?? []).map((s, i) => (i ? s : { ...s, vary: [{ nav: 'gestures' as const, text: { ml: 'a', en: 'b' } }] })) };
+    expect(buildLesson(fromLesson(v)).steps?.[0].vary).toEqual(v.steps[0].vary);
+  });
+
   it('round trips the sample lesson through the draft', () => {
     const l = sample as Lesson;
     expect(buildLesson(fromLesson(l))).toEqual(l);
