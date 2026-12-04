@@ -17,7 +17,7 @@
   display: block;
   width: auto;
   max-width: 100%;
-  height: 38vh;
+  height: min(28vh, 200px);
 }
 
 .player-mark {
@@ -41,4 +41,9 @@
 
 .player-row > * {
   flex: 1 1 200px;
+}
+
+.player-nav > * {
+  flex: 1 1 0;
+  min-width: 0;
 }
