@@ -16,7 +16,7 @@ export default {
   site: `https://${owner}.github.io`,
   base: `/${repoName}`,
   // Shown in the footer. State real constraints (synthetic data, alpha, etc.).
-  footnote: "Sahayi is under construction. The app shell exists; lessons are still being written. Malayalam text is awaiting native proofreading.",
+  footnote: "All Malayalam text on this site and in the lessons is awaiting native proofreading.",
   // Markdown rendered in place under /guide (repo-relative globs, "!" excludes).
   // No copies: a doc fixed in the repo is fixed on the site at the next build.
   guide: ["CONTENT_GUIDE.md", "CONTRIBUTING.md"],
