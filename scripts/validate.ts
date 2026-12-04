@@ -84,11 +84,13 @@ export const mediaErrors = (root: string, label: string, paths: string[]): strin
 export const requiresErrors = (label: string, req: string[] | undefined, ids: Set<string>): string[] =>
   (req ?? []).filter((r) => !ids.has(r)).map((r) => `${label}: requires unknown lesson "${r}"`);
 
-const lessonLines = (l: Lesson): Line[] => (l.steps ?? []).map((s, i) => ({ n: i + 1, t: s.text }));
+const lessonLines = (l: Lesson): Line[] =>
+  (l.steps ?? []).flatMap((s, i) => [s, ...(s.vary ?? [])].map((x) => ({ n: i + 1, t: x.text })));
 
 const lessonMedia = (l: Lesson): string[] =>
   (l.steps ?? []).flatMap((s, i) => [
     ...(s.image ? [s.image] : []),
+    ...(s.vary ?? []).flatMap((v) => (v.image ? [v.image] : [])),
     ...(s.audio ? LANGS.map((g) => `audio/${l.id}/${i + 1}.${g}.mp3`) : []),
   ]);
 
