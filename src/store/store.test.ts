@@ -17,6 +17,12 @@ describe('migrate', () => {
     expect(r.progress.challenges).toEqual({});
   });
 
+  it('adds empty phone type settings for version 2 data', () => {
+    const r = migrate({ settings: { lang: 'en' }, progress: { lessons: {} } }, 2);
+    expect(r.settings.brand).toBe('');
+    expect(r.settings.nav).toBe('');
+  });
+
   it('turns an old opened timestamp into a count and lastOpened', () => {
     const l = { opened: 1700000000000, done: false, stars: 0, step: 2, reviews: [] };
     const r = migrate({ progress: { lessons: { a: l, b: { ...l, opened: 3 } } } }, 1);
@@ -31,9 +37,9 @@ describe('store', () => {
     useStore.setState({ settings: defaultSettings, progress: defaultProgress });
   });
 
-  it('uses key sahayi and version 2', () => {
+  it('uses key sahayi and version 3', () => {
     expect(storeKey).toBe('sahayi');
-    expect(storeVersion).toBe(2);
+    expect(storeVersion).toBe(3);
   });
 
   it('updates settings', () => {
