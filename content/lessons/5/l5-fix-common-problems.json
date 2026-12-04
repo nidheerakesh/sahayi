@@ -28,7 +28,16 @@
       "text": {
         "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
         "en": "If you see something different, press Back and try again."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "മറ്റൊന്ന് കണ്ടാൽ ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിച്ച് പിന്നോട്ട് പോയി വീണ്ടും ശ്രമിക്കുക.",
+            "en": "If you see something different, swipe in from the left or right edge to go back, then try again."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -58,7 +67,18 @@
         "y": 29.3,
         "kind": "circle",
         "r": 8
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "samsung"
+          ],
+          "text": {
+            "ml": "ശബ്ദം വന്നില്ലെങ്കിൽ: ക്വിക്ക് പാനലിലെ \"Sound\" ടൈൽ അമർത്തുക.",
+            "en": "Still no sound: tap the \"Sound\" tile in the quick panel to turn sound on."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -75,7 +95,27 @@
       "why": {
         "ml": "ഓണും ഓഫും ആക്കിയാൽ ഫോൺ വീണ്ടും സിഗ്നൽ തിരയും.",
         "en": "Turning it on and off makes the phone look for a signal again."
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "samsung"
+          ],
+          "text": {
+            "ml": "ഇന്റർനെറ്റില്ലെങ്കിൽ: താഴേക്ക് വലിച്ച് \"Flight mode\" ടൈൽ രണ്ട് തവണ അമർത്തുക.",
+            "en": "No internet: swipe down and tap the \"Flight mode\" tile twice."
+          }
+        },
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "text": {
+            "ml": "ഇന്റർനെറ്റില്ലെങ്കിൽ: മുകളിൽ വലതുവശത്തുനിന്ന് താഴേക്ക് വലിച്ച് \"Airplane mode\" രണ്ട് തവണ അമർത്തുക.",
+            "en": "No internet: swipe down from the top right and tap \"Airplane mode\" twice."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -101,7 +141,18 @@
         "y": 36.0,
         "kind": "circle",
         "r": 8
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "samsung"
+          ],
+          "text": {
+            "ml": "സ്ക്രീൻ പ്രതികരിക്കുന്നില്ലെങ്കിൽ: Side key യും വോളിയം ഡൗണും ഏഴ് സെക്കൻഡ് ഒരുമിച്ച് അമർത്തിപ്പിടിക്കുക.",
+            "en": "Frozen screen: hold the Side key and Volume down together for seven seconds."
+          }
+        }
+      ]
     },
     {
       "text": {
