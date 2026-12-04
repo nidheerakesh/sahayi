@@ -94,7 +94,7 @@ export default function Feature() {
   const setSettings = useStore((s) => s.setSettings);
   const nav = useNavigate();
   const loc = useLocation();
-  const done = () => nav(loc.key === 'default' ? '/' : -1);
+  const done = () => (loc.key === 'default' ? nav('/') : nav(-1));
   return (
     <Screen titleKey="route.phone">
       <Q
