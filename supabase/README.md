@@ -21,9 +21,7 @@ Replace `<ref>` with the project's reference id (shown by `projects create`), wi
 - `login` opens a browser to sign in to your own Supabase account.
 - `projects create` asks you for a database password. Keep it in your password manager.
 - Without `--remote`, `db push` targets a local Docker database. With it, `db push` applies `supabase/migrations/` (tables, row level security, the confirmed trigger).
-- `config push` applies `supabase/config.jsonc`. Run `config diff` first: the only changes should be `enable_signup` turning off and `site_url`. Everything else in the file matches the hosted defaults. Turning off public sign-up means only accounts you add can open `/family`.
-
-Then add the family admin login: in the Supabase dashboard open **Authentication > Users > Add user** and create it with an email and a strong password. Only the family admin needs this login. The senior never signs in.
+- `config push` applies `supabase/config.jsonc`. Run `config diff` first: the only changes should be `enable_signup` turning off and `site_url`. Everything else in the file matches the hosted defaults. Nobody needs an account, so public sign-up stays off.
 
 ## 2. Set the app's environment variables
 
@@ -50,15 +48,19 @@ With Docker running, `npx supabase@3.5.0 start` runs a local Supabase and applie
 
 ## 3. Turn sync on
 
-On the senior's phone: open **Settings** and switch **Family sync** on. Without the two variables above, the switch does nothing.
+On the senior's phone: open **Settings** and switch **Share progress with family** on. Without the two variables above, the switch does nothing.
+
+Then tap **Share family link** on the same screen and send the link to each family member who should follow along (WhatsApp works). Opening it shows that phone on their `/family` page. Nothing needs to be added in Supabase for a new phone or a new family member.
 
 ## What is sent
 
 Only lesson ids, counters (opened, done, stars), timestamps, and challenge done/confirmed flags, tagged with a random device id that the app creates on the phone. Names, addresses, and phone numbers are never sent.
 
-## Sign-in for the family admin
+## How the family link works
 
-The `/family` page signs in with the admin's email and password. The access token is kept in `sessionStorage` only, so closing the tab signs the admin out.
+There are no accounts. Each phone's random device id is its family code, and the link is `.../#/family?code=<device id>`. Every request sends the code in an `x-device` header, and row level security only returns or accepts rows for that code. So a family page sees only the phones whose links it has, and a notice goes only to those phones.
+
+The code is kept in the family member's browser (`localStorage`). **Forget these phones** removes it. Anyone with the link can see that phone's lesson progress, confirm its challenges and send it notices, so share it only with family. The part after `#` is never sent to the web server.
 
 ## Checking the setup
 
