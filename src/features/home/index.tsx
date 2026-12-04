@@ -6,7 +6,8 @@ import { lessonById, lessons } from '../../lib/content';
 import { dailySymbol } from '../../lib/daily';
 import { dueReviews } from '../../lib/review';
 import { nextLesson } from '../../lib/unlock';
-import { useProgress } from '../../store';
+import { useNotice } from '../family/sync';
+import { useProgress, useStore } from '../../store';
 import './home.css';
 
 const tiles = [
@@ -27,6 +28,8 @@ export default function Home() {
     .map((id) => lessonById(id))
     .find((l) => l !== undefined);
   const sym = dailySymbol(new Date());
+  const note = useNotice();
+  const syncOn = useStore((s) => s.settings.sync);
 
   return (
     <Screen>
@@ -54,6 +57,13 @@ export default function Home() {
             <LangText text={review.title} />
           </span>
         </Link>
+      ) : null}
+      {syncOn && note ? (
+        <section className="home-card" data-testid="family-notice">
+          <Icon name="campaign" size={40} />
+          <LangText as="h2" k="home.notice" />
+          <LangText as="p" text={{ ml: note.text_ml, en: note.text_en }} />
+        </section>
       ) : null}
       <div className="home-tiles">
         {tiles.map((x) => (
