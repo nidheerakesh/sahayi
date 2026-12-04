@@ -28,13 +28,33 @@
         "x": 50.0,
         "y": 34.7,
         "kind": "arrow"
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "text": {
+            "ml": "{address}, സ്ക്രീനിന്റെ മുകളിൽ വലതുവശത്തെ മൂലയിൽ നിന്ന് താഴേക്ക് വിരൽ നീക്കുക.",
+            "en": "{address}, swipe down from the top right corner of the screen."
+          }
+        }
+      ]
     },
     {
       "text": {
         "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
         "en": "If you see something different, press Back and try again."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "മറ്റൊന്ന് കണ്ടാൽ ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിച്ച് പിന്നോട്ട് പോയി വീണ്ടും ശ്രമിക്കുക.",
+            "en": "If you see something different, swipe in from the left or right edge to go back, then try again."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -46,7 +66,18 @@
         "x": 50.0,
         "y": 70.8,
         "kind": "arrow"
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "text": {
+            "ml": "ചെറിയ വട്ടബട്ടണുകൾ കാണാം. അവ നോക്കുക.",
+            "en": "Look at the small round buttons that appear."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -63,7 +94,18 @@
       "why": {
         "ml": "ചില ഫോണുകളിൽ ഇതിന്റെ പേര് Torch എന്നാണ്.",
         "en": "On some phones it is called Torch."
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "samsung"
+          ],
+          "text": {
+            "ml": "\"Torch\" എന്ന പേരുള്ള ബട്ടൺ കണ്ടെത്തുക.",
+            "en": "Find the button named \"Torch\"."
+          }
+        }
+      ]
     },
     {
       "text": {
