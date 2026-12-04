@@ -70,6 +70,21 @@ describe('settings screen', () => {
     expect(useStore.getState().settings.name).toBe('Kunjan');
     expect(useStore.getState().settings.address).toBe('Ammooma');
   });
+
+  it('turns family sync on and off', () => {
+    render(
+      <MemoryRouter>
+        <Feature />
+      </MemoryRouter>,
+    );
+    expect(screen.getByTestId('sync')).toHaveAttribute('aria-checked', 'false');
+    fireEvent.click(screen.getByTestId('sync'));
+    expect(useStore.getState().settings.sync).toBe(true);
+    expect(screen.getByTestId('sync')).toHaveAttribute('aria-checked', 'true');
+    fireEvent.click(screen.getByTestId('sync'));
+    expect(useStore.getState().settings.sync).toBe(false);
+    expect(screen.getByTestId('sync')).toHaveAttribute('aria-checked', 'false');
+  });
 });
 
 describe('settings applied to the document', () => {
