@@ -167,6 +167,13 @@
           "text": {
             "ml": "ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിക്കുക. \"Magnification\" അമർത്തി മൂന്ന് തവണ തൊട്ടാൽ സൂം ചെയ്യാം.",
             "en": "Swipe in from the left or right edge. Tap \"Magnification\" to zoom with three quick taps."
+          },
+          "image": "images/l5-accessibility-settings/step7-gestures.svg",
+          "mark": {
+            "x": 50,
+            "y": 56.7,
+            "r": 8,
+            "kind": "circle"
           }
         }
       ]
