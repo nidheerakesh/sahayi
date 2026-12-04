@@ -29,13 +29,33 @@
       "why": {
         "ml": "ഇത് ഉപയോഗപ്രദമായ ബട്ടണുകളുള്ള പാനൽ തുറക്കുന്നു.",
         "en": "This opens a panel with handy buttons."
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "text": {
+            "ml": "{address}, സ്ക്രീനിന്റെ മുകളിൽ വലതുവശത്തെ മൂലയിൽ നിന്ന് താഴേക്ക് വിരൽ നീക്കുക.",
+            "en": "{address}, swipe down from the top right corner of the screen."
+          }
+        }
+      ]
     },
     {
       "text": {
         "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
         "en": "If you see something different, press Back and try again."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "മറ്റൊന്ന് കണ്ടാൽ ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിച്ച് പിന്നോട്ട് പോയി വീണ്ടും ശ്രമിക്കുക.",
+            "en": "If you see something different, swipe in from the left or right edge to go back, then try again."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -47,7 +67,18 @@
         "x": 50.0,
         "y": 70.8,
         "kind": "arrow"
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "text": {
+            "ml": "ചെറിയ സൂര്യന്റെ ചിഹ്നമുള്ള വര നോക്കുക. അത് മുകളിൽ കാണാം.",
+            "en": "Look for the line with a small sun. It is near the top."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -89,7 +120,16 @@
       "text": {
         "ml": "Back അമർത്തി പാനൽ അടയ്ക്കുക.",
         "en": "Press Back to close the panel."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "പാനൽ അടയ്ക്കാൻ ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിക്കുക.",
+            "en": "Swipe in from the left or right edge to close the panel."
+          }
+        }
+      ]
     }
   ],
   "requires": [
