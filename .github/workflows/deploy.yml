@@ -54,6 +54,8 @@ jobs:
       - name: Build for Pages
         env:
           VITE_BASE: /sahayi/
+          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
         run: |
           export VITE_VERSION="$(echo "$GITHUB_SHA" | cut -c1-7)"
           export VITE_BUILD_DATE="$(date -u +%Y-%m-%d)"
