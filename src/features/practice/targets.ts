@@ -20,6 +20,7 @@ export const targets = {
   'app-pay': 'home',
   'nav-back': 'home',
   'nav-home': 'home',
+  'nav-recents': 'home',
   'key-0': 'phone',
   'key-1': 'phone',
   'key-2': 'phone',
