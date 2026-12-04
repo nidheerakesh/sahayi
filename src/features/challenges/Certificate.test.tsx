@@ -72,10 +72,10 @@ describe('certificate when the level is complete', () => {
     expect(screen.getByText('Kunjappan has finished every lesson of Level 1.')).toBeInTheDocument();
   });
 
-  it('falls back to the address term when no name is set', () => {
+  it('leaves out the name when none is set', () => {
     useStore.setState({ settings: { ...defaultSettings, lang: 'en', name: '', address: '' } });
     renderCert({ a: doneAt(1000), b: doneAt(5000) });
-    expect(screen.getByText('Appooppa has finished every lesson of Level 1.')).toBeInTheDocument();
+    expect(screen.getByText('Every lesson of Level 1 is finished.')).toBeInTheDocument();
   });
 
   it('shows the date of the last completed lesson in the level', () => {
