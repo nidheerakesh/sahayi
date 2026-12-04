@@ -51,7 +51,8 @@
       "vary": [
         {
           "brand": [
-            "xiaomi"
+            "xiaomi",
+            "vivo"
           ],
           "text": {
             "ml": "മുകളിൽ വലതുവശത്തെ മൂലയിൽ നിന്ന് താഴേക്ക് വലിക്കുക. ചെറിയ ടൈലുകൾ കാണും.",
@@ -75,7 +76,19 @@
       "why": {
         "ml": "Wi-Fi സാധാരണ നിങ്ങൾക്ക് സൗജന്യമാണ്, വീട്ടിലെ കണക്ഷൻ ആണ് ഉപയോഗിക്കുന്നത്.",
         "en": "Wi-Fi is usually free for you, because your home router pays for it."
-      }
+      },
+      "vary": [
+        {
+          "brand": [
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "Wi-Fi ടൈൽ നോക്കുക. \"WLAN\" എന്നും കാണാം. ഇത് വീട്ടിലെ റൂട്ടറിലെ ഇന്റർനെറ്റ് ഉപയോഗിക്കും.",
+            "en": "Find the Wi-Fi tile. It may say \"WLAN\". It uses the internet from your home router."
+          }
+        }
+      ]
     },
     {
       "text": {
