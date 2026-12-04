@@ -61,6 +61,13 @@
           "text": {
             "ml": "സ്ക്രീനിന്റെ താഴെ നോക്കുക. ഒരു കനം കുറഞ്ഞ വര കാണാം.",
             "en": "Look at the bottom of the screen. You may see a thin line."
+          },
+          "image": "images/l1-home-back-recents/step3-gestures.svg",
+          "mark": {
+            "x": 50,
+            "y": 88,
+            "r": 14,
+            "kind": "circle"
           }
         }
       ]
@@ -83,6 +90,13 @@
           "text": {
             "ml": "താഴത്തെ അറ്റത്തുനിന്ന് മുകളിലേക്ക് വലിക്കുക. ഇതാണ് Home. ആദ്യ സ്ക്രീൻ കാണാം.",
             "en": "Swipe up from the bottom edge. This is Home. You see the first screen."
+          },
+          "image": "images/l1-home-back-recents/step4-gestures.svg",
+          "mark": {
+            "x": 50,
+            "y": 76,
+            "r": 10,
+            "kind": "circle"
           }
         }
       ]
@@ -112,11 +126,12 @@
             "ml": "ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിക്കുക. ഇതാണ് Back. ഒരു പടി പിന്നോട്ട് പോകും.",
             "en": "Swipe in from the left or right edge. This is Back. You go one step back."
           },
+          "image": "images/l1-home-back-recents/step6-gestures.svg",
           "mark": {
-            "x": 4.0,
-            "y": 55.0,
-            "kind": "circle",
-            "r": 7.0
+            "x": 38.5,
+            "y": 50,
+            "r": 10,
+            "kind": "circle"
           }
         }
       ]
@@ -149,6 +164,13 @@
           "text": {
             "ml": "താഴെ നിന്ന് മുകളിലേക്ക് വലിച്ച് പിടിക്കുക. ഇതാണ് Recents. ചെറിയ കാർഡുകൾ വരും.",
             "en": "Swipe up from the bottom and hold. This is Recents. Small cards appear."
+          },
+          "image": "images/l1-home-back-recents/step8-gestures.svg",
+          "mark": {
+            "x": 50,
+            "y": 76,
+            "r": 10,
+            "kind": "circle"
           }
         }
       ]
@@ -171,6 +193,13 @@
           "text": {
             "ml": "താഴത്തെ അറ്റത്തുനിന്ന് മുകളിലേക്ക് വലിക്കുക. ആദ്യ സ്ക്രീനിൽ തിരിച്ചെത്തും.",
             "en": "Swipe up from the bottom edge. You are back on the first screen."
+          },
+          "image": "images/l1-home-back-recents/step9-gestures.svg",
+          "mark": {
+            "x": 50,
+            "y": 76,
+            "r": 10,
+            "kind": "circle"
           }
         }
       ]
