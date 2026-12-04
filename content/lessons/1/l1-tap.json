@@ -94,11 +94,12 @@
             "ml": "ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിക്കുക. ഐക്കണുകളിലേക്ക് തിരിച്ചെത്തും.",
             "en": "Swipe in from the left or right edge. You return to the icons."
           },
+          "image": "images/l1-tap/step6-gestures.svg",
           "mark": {
-            "x": 4.0,
-            "y": 55.0,
-            "kind": "circle",
-            "r": 7.0
+            "x": 38.5,
+            "y": 50,
+            "r": 10,
+            "kind": "circle"
           }
         }
       ]
