@@ -1,0 +1,70 @@
+{
+  "id": "l5-scam-screen-share",
+  "level": 5,
+  "module": "scam-lab",
+  "order": 105,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "സ്ക്രീൻ പങ്കിടുന്ന ആപ്പ്",
+    "en": "A screen sharing app"
+  },
+  "summary": {
+    "ml": "{address}, ഒരു കാളർ ഒരു ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യാൻ പറയുന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a caller asks you to install an app. What do you do?"
+  },
+  "icon": "screen_share",
+  "requires": [
+    "l5-scam-otp-call"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "call",
+    "from": {
+      "ml": "ടെക്നിക്കൽ സപ്പോർട്ട് (+91 90000 00000)",
+      "en": "Technical Support (+91 90000 00000)"
+    },
+    "message": {
+      "ml": "{address}, നിങ്ങളുടെ ഫോൺ ഹാക്ക് ചെയ്യപ്പെട്ടു. ഞാൻ ശരിയാക്കാം. Play Store ൽ നിന്ന് ഒരു സ്ക്രീൻ ഷെയർ ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്ത് കോഡ് പറയൂ.",
+      "en": "{address}, your phone has been hacked. I will fix it. Install a screen share app from the Play Store and tell me the code."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "ഫോൺ ശരിയാക്കാൻ ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യും",
+          "en": "Install the app so they can fix the phone"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ഫോൺ സുരക്ഷിതമാക്കണമെന്ന ആഗ്രഹം നല്ലതാണ്. പക്ഷേ സ്ക്രീൻ പങ്കിട്ടാൽ അവർ നിങ്ങളുടെ ബാങ്ക് ആപ്പ് കാണും.",
+          "en": "Wanting a safe phone is good. But once the screen is shared, they can watch your bank app."
+        }
+      },
+      {
+        "text": {
+          "ml": "ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യില്ല. കാൾ നിർത്തി കുടുംബത്തോട് പറയും",
+          "en": "Do not install. Hang up and tell family"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. ഫോൺ സഹായത്തിനായി അപരിചിതർ വിളിക്കില്ല. കുടുംബത്തോട് പറഞ്ഞാൽ മതി.",
+          "en": "Well done. Real help does not phone you unasked. Telling family is enough."
+        }
+      },
+      {
+        "text": {
+          "ml": "ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യും, പക്ഷേ കോഡ് പറയില്ല",
+          "en": "Install it but do not tell the code"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ഇത് ഒരു നല്ല ചിന്തയാണ്. പക്ഷേ ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യുന്നത് തന്നെ അപകടമാണ്. ദയവായി ചെയ്യരുത്.",
+          "en": "That is clever thinking. But installing the app is itself the risk. Please do not."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "ഫോണിൽ വിളിച്ച് പറയുന്ന ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യരുത്. സ്ക്രീൻ ആരെയും കാണിക്കരുത്.",
+    "en": "Never install an app a caller names. Never show your screen to a stranger."
+  }
+}

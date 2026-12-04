@@ -6,7 +6,7 @@ import "@fontsource/noto-sans-malayalam/700.css";
 import Landing from "../layouts/Landing.astro";
 import { cfg, withBase, sourceExcerpt, blob } from "../lib/source";
 
-const raw = sourceExcerpt("content/lessons/1/l1-sample.json", 16, 24);
+const raw = sourceExcerpt("content/lessons/1/l1-tap.json", 34, 44);
 const code = raw.split("\n").map((l) => l.replace(/^ {6}/, "")).join("\n");
 const total = 4;
 ---
@@ -161,7 +161,7 @@ const total = 4;
         <p class="alt"><a href={cfg.repoUrl} rel="noopener">GitHub</a></p>
       </div>
       <figure class="code">
-        <figcaption>Step one of the sample lesson, <a href={blob("content/lessons/1/l1-sample.json")}>content/lessons/1/l1-sample.json</a></figcaption>
+        <figcaption>A step from the "Tap the screen" lesson, <a href={blob("content/lessons/1/l1-tap.json")}>content/lessons/1/l1-tap.json</a></figcaption>
         <pre><code lang="ml">{code}</code></pre>
       </figure>
     </section>

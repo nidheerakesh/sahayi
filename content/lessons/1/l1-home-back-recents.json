@@ -1,0 +1,119 @@
+{
+  "id": "l1-home-back-recents",
+  "level": 1,
+  "module": "navigation",
+  "order": 6,
+  "type": "guide",
+  "title": {
+    "ml": "ഹോം, ബാക്ക്, റീസന്റ്സ്",
+    "en": "Home, Back and Recents"
+  },
+  "summary": {
+    "ml": "{address}, താഴെയുള്ള മൂന്ന് അടയാളങ്ങൾ എന്തിനാണെന്ന് പഠിക്കാം.",
+    "en": "{address}, let us learn what the three marks at the bottom do."
+  },
+  "icon": "home",
+  "requires": [
+    "l1-pinch"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ഇവിടെ ഒന്നും കേടാകില്ല. മൂന്ന് സഹായി ബട്ടണുകളെ പരിചയപ്പെടാം.",
+        "en": "Hello {address}! Nothing can break here. Let us meet three helper buttons."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "സ്ക്രീനിന്റെ താഴെ നോക്കുക. മൂന്ന് ചെറിയ അടയാളങ്ങൾ കാണാം.",
+        "en": "Look at the bottom of the screen. You may see three small shapes."
+      },
+      "image": "images/l1-home-back-recents/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 86.0,
+        "kind": "circle",
+        "r": 18.0
+      },
+      "why": {
+        "ml": "ചില ഫോണുകളിൽ ഒരു നേർത്ത വര മാത്രമേ കാണൂ. Home-ന് അതിൽ നിന്ന് മുകളിലേക്ക് നീക്കുക.",
+        "en": "Some phones show a thin line instead. Swipe up from it for Home."
+      }
+    },
+    {
+      "text": {
+        "ml": "നടുവിലെ വൃത്തത്തിൽ തൊടുക. ഇതാണ് Home. ആദ്യ സ്ക്രീൻ കാണാം.",
+        "en": "Tap the circle in the middle. This is Home. You see the first screen."
+      },
+      "image": "images/l1-home-back-recents/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 86.0,
+        "kind": "circle",
+        "r": 7.0
+      }
+    },
+    {
+      "text": {
+        "ml": "ഏതെങ്കിലും ആപ്പ് ഐക്കണിൽ തൊടുക. ആപ്പ് തുറക്കും.",
+        "en": "Tap any app icon. The app opens."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഇടതുവശത്തെ ത്രികോണത്തിൽ തൊടുക. ഇതാണ് Back. ഒരു പടി പിന്നോട്ട് പോകും.",
+        "en": "Tap the triangle on the left. This is Back. You go one step back."
+      },
+      "image": "images/l1-home-back-recents/step6.svg",
+      "mark": {
+        "x": 38.5,
+        "y": 86.0,
+        "kind": "circle",
+        "r": 7.0
+      }
+    },
+    {
+      "text": {
+        "ml": "ആപ്പ് ഐക്കണിൽ വീണ്ടും തൊടുക. ആപ്പ് തുറക്കും.",
+        "en": "Tap the app icon again. The app opens."
+      }
+    },
+    {
+      "text": {
+        "ml": "വലതുവശത്തെ ചതുരത്തിൽ തൊടുക. ഇതാണ് Recents. ചെറിയ കാർഡുകൾ വരും.",
+        "en": "Tap the square on the right. This is Recents. Small cards appear."
+      },
+      "image": "images/l1-home-back-recents/step8.svg",
+      "mark": {
+        "x": 61.5,
+        "y": 86.0,
+        "kind": "circle",
+        "r": 7.0
+      },
+      "why": {
+        "ml": "അടുത്തിടെ തുറന്ന ആപ്പുകൾ Recents കാണിക്കും. കാർഡിൽ തൊട്ടാൽ അതിലേക്ക് മടങ്ങാം.",
+        "en": "Recents shows apps you opened lately. Tap a card to go back to it."
+      }
+    },
+    {
+      "text": {
+        "ml": "Home വൃത്തത്തിൽ തൊടുക. ആദ്യ സ്ക്രീനിൽ തിരിച്ചെത്തും.",
+        "en": "Tap the circle Home. You are back on the first screen."
+      },
+      "image": "images/l1-home-back-recents/step9.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 86.0,
+        "kind": "circle",
+        "r": 7.0
+      }
+    }
+  ]
+}

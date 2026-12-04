@@ -1,0 +1,115 @@
+{
+  "id": "l1-review-challenge",
+  "level": 1,
+  "module": "review",
+  "order": 16,
+  "type": "challenge",
+  "title": {
+    "ml": "ലെവൽ 1 വെല്ലുവിളി",
+    "en": "Level 1 challenge"
+  },
+  "summary": {
+    "ml": "{address}, ഒരു ചെറിയ ദൗത്യം: വിളിക്കുക, നമ്പർ സേവ് ചെയ്യുക, ഫോട്ടോ എടുക്കുക.",
+    "en": "{address}, a small mission: call, save a number, take a photo."
+  },
+  "icon": "emoji_events",
+  "requires": [
+    "l1-take-photo"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, ഒരു ചെറിയ ദൗത്യം. \"Phone\" ആപ്പ് തുറക്കുക.",
+        "en": "{address}, a small mission. Open the \"Phone\" app."
+      },
+      "image": "images/l1-review-challenge/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 21.7,
+        "r": 16,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Contacts\" ൽ വീട്ടിലെ ഒരാളുടെ പേരിൽ അമർത്തുക.",
+        "en": "Tap the name of a family member in \"Contacts\"."
+      },
+      "image": "images/l1-review-challenge/step3.svg",
+      "mark": {
+        "x": 40.0,
+        "y": 21.4,
+        "r": 20,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "ഇത് നിങ്ങൾ പഠിച്ചതാണ്. സാവധാനം ചെയ്യുക.",
+        "en": "You practised this already. Take your time."
+      }
+    },
+    {
+      "text": {
+        "ml": "പച്ച \"Call\" ബട്ടൺ അമർത്തി മറുപടിക്കായി കാത്തിരിക്കുക.",
+        "en": "Tap the green \"Call\" button and wait for an answer."
+      },
+      "image": "images/l1-review-challenge/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 52.8,
+        "r": 22,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "അല്പം സംസാരിച്ച് കഴിഞ്ഞാൽ ചുവന്ന \"End call\" ബട്ടൺ അമർത്തുക.",
+        "en": "After a short talk, tap the red \"End call\" button."
+      }
+    },
+    {
+      "text": {
+        "ml": "നമ്പർ സേവ് ചെയ്യാൻ Contacts ൽ \"Create contact\" അമർത്തുക.",
+        "en": "Save a new number: tap \"Create contact\" in Contacts."
+      },
+      "image": "images/l1-review-challenge/step6.svg",
+      "mark": {
+        "x": 69.5,
+        "y": 83.1,
+        "r": 24,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Camera\" ആപ്പ് തുറക്കുക.",
+        "en": "Open the \"Camera\" app."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോട്ടോ എടുക്കാൻ വലിയ വെളുത്ത വട്ടബട്ടൺ അമർത്തുക.",
+        "en": "Tap the big round white button to take a photo."
+      },
+      "image": "images/l1-review-challenge/step8.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 84.7,
+        "r": 22,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മൂന്നും കഴിഞ്ഞാൽ \"Done\" അമർത്തുക.",
+        "en": "When all three are done, tap \"Done\"."
+      }
+    }
+  ]
+}

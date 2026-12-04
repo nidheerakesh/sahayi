@@ -1,0 +1,137 @@
+{
+  "id": "l4-upi-scan-qr-pay",
+  "level": 4,
+  "module": "upi",
+  "order": 2,
+  "type": "guide",
+  "title": {
+    "ml": "QR കോഡ് സ്കാൻ ചെയ്ത് Rs 1 അയയ്ക്കാം",
+    "en": "Pay Rs 1 by scanning a QR code"
+  },
+  "summary": {
+    "ml": "{address}, കുടുംബാംഗത്തിന്റെ QR കോഡ് സ്കാൻ ചെയ്ത് Rs 1 മാത്രം അയയ്ക്കാം.",
+    "en": "{address}, scan a family member's QR code and pay only Rs 1."
+  },
+  "icon": "qr_code_scanner",
+  "requires": [
+    "l4-upi-what-is"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ഒരു കുടുംബാംഗത്തിനൊപ്പം ഇരിക്കുക. അവർക്ക് Rs 1 മാത്രം അയയ്ക്കാം.",
+        "en": "Hello {address}! Sit with a family member. We will pay them only Rs 1."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഹോം സ്ക്രീനിലെ പേയ്മെന്റ് ആപ്പ് ഐക്കണിൽ തൊടുക. പ്രധാന സ്ക്രീൻ തുറക്കും.",
+        "en": "Tap your payment app icon on the Home screen. The main screen opens."
+      },
+      "image": "images/l4-upi-scan-qr-pay/step3.svg",
+      "mark": {
+        "x": 52,
+        "y": 29,
+        "r": 8,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Scan\" അമർത്തുക. ചതുരച്ചട്ടത്തോടെ ക്യാമറ തുറക്കും.",
+        "en": "Tap \"Scan\". The camera opens with a square frame."
+      },
+      "image": "images/l4-upi-scan-qr-pay/step4.svg",
+      "mark": {
+        "x": 50,
+        "y": 26.7,
+        "r": 10,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "ആപ്പ് അനുസരിച്ച് വാക്കുകൾ അല്പം മാറാം. QR ചിത്രം നോക്കുക.",
+        "en": "Button words can differ a little in each app. Look for the QR picture."
+      }
+    },
+    {
+      "text": {
+        "ml": "അവരുടെ QR കോഡ് ചട്ടത്തിനുള്ളിൽ വയ്ക്കുക. കാണുന്ന പേര് വായിക്കുക.",
+        "en": "Keep their QR code inside the frame. Read the name that appears."
+      },
+      "image": "images/l4-upi-scan-qr-pay/step5.svg",
+      "mark": {
+        "x": 50,
+        "y": 43.3,
+        "r": 14,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "പേര് വായിച്ചാൽ പണം ശരിയായ ആളിലേക്ക് പോകുമെന്ന് ഉറപ്പാക്കാം.",
+        "en": "Reading the name makes sure money goes to the right person."
+      }
+    },
+    {
+      "text": {
+        "ml": "തുകയായി 1 ടൈപ്പ് ചെയ്യുക. Rs 1 മാത്രം കാണണം.",
+        "en": "Type 1 as the amount. It must show Rs 1 only."
+      },
+      "image": "images/l4-upi-scan-qr-pay/step6.svg",
+      "mark": {
+        "x": 50,
+        "y": 42.3,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Pay\" ബട്ടൺ അമർത്തുക. ആപ്പ് അടുത്ത സ്ക്രീനിലേക്ക് പോകും.",
+        "en": "Tap the \"Pay\" button. Your app then moves to the next screen."
+      },
+      "image": "images/l4-upi-scan-qr-pay/step7.svg",
+      "mark": {
+        "x": 50,
+        "y": 76.7,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "നിങ്ങളുടെ UPI ആപ്പ് ഇപ്പോൾ രഹസ്യ PIN ചോദിക്കും. അത് സ്വയം UPI ആപ്പിൽ മാത്രം ടൈപ്പ് ചെയ്യുക, ആരോടും ഒരിക്കലും പറയരുത്.",
+        "en": "Your UPI app will now ask for your secret PIN. Type it yourself, only on the UPI app, never tell anyone."
+      },
+      "image": "images/l4-upi-scan-qr-pay/step8.svg",
+      "mark": {
+        "x": 50,
+        "y": 41.3,
+        "r": 14,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "PIN നിങ്ങൾ മാത്രം അറിയണം. സ്വയം ടൈപ്പ് ചെയ്താൽ ആരും കാണില്ല.",
+        "en": "Only you should know the PIN. Nobody can see it if you type it yourself."
+      }
+    },
+    {
+      "text": {
+        "ml": "പച്ച ശരി അടയാളം എന്നാൽ Rs 1 അയച്ചു. വളരെ നല്ലത്, {address}.",
+        "en": "A green tick means Rs 1 was sent. Well done, {address}."
+      },
+      "image": "images/l4-upi-scan-qr-pay/step9.svg",
+      "mark": {
+        "x": 50,
+        "y": 36.7,
+        "r": 12,
+        "kind": "circle"
+      }
+    }
+  ]
+}

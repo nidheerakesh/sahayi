@@ -1,0 +1,100 @@
+{
+  "id": "l3-youtube-subscribe",
+  "level": 3,
+  "module": "youtube",
+  "order": 9,
+  "type": "guide",
+  "title": {
+    "ml": "ഒരു ചാനൽ പിന്തുടരുക",
+    "en": "Follow a channel"
+  },
+  "summary": {
+    "ml": "{address}, ഒരു ചാനലിന്റെ പുതിയ വീഡിയോകൾ എളുപ്പം കണ്ടെത്താൻ അത് സേവ് ചെയ്യാം.",
+    "en": "{address}, save a channel so its new videos are easy to find."
+  },
+  "icon": "notifications_active",
+  "requires": [
+    "l3-youtube-search"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, വീഡിയോ ആപ്പ് തുറന്ന് ഇഷ്ടമുള്ള ഒരു വീഡിയോ പ്ലേ ചെയ്യുക.",
+        "en": "{address}, open the video app and play a video you like."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "വീഡിയോയ്ക്ക് താഴെ ചാനൽ പേരും \"Subscribe\" ബട്ടണും നോക്കുക.",
+        "en": "Look below the video for the channel name and the \"Subscribe\" button."
+      },
+      "image": "images/l3-youtube-subscribe/step3.svg",
+      "mark": {
+        "x": 62.0,
+        "y": 33.3,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Subscribe\" അമർത്തുക. ബട്ടൺ ചാരനിറമാകും.",
+        "en": "Tap \"Subscribe\". The button turns grey."
+      },
+      "image": "images/l3-youtube-subscribe/step4.svg",
+      "mark": {
+        "x": 62.0,
+        "y": 33.3,
+        "r": 14,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "പിന്തുടരുന്നത് സൗജന്യമാണ്. അത് ചാനൽ നിങ്ങൾക്കായി സേവ് ചെയ്യുക മാത്രമേ ചെയ്യൂ.",
+        "en": "Following is free. It only saves the channel for you."
+      }
+    },
+    {
+      "text": {
+        "ml": "അതിന് അടുത്തുള്ള മണി ചിഹ്നത്തിൽ അമർത്തുക. അറിയിപ്പ് തിരഞ്ഞെടുപ്പുകൾ തുറക്കും.",
+        "en": "Tap the bell icon next to it. A list of alert choices opens."
+      },
+      "image": "images/l3-youtube-subscribe/step5.svg",
+      "mark": {
+        "x": 66.0,
+        "y": 33.3,
+        "r": 10,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "അറിയിപ്പുകൾ വേണ്ടെങ്കിൽ \"None\" തിരഞ്ഞെടുക്കുക.",
+        "en": "Choose \"None\" if you do not want alerts."
+      },
+      "why": {
+        "ml": "അറിയിപ്പുകൾ കാരണം ഫോൺ ഇടയ്ക്കിടെ ശബ്ദിക്കാം.",
+        "en": "Alerts can make the phone buzz often."
+      }
+    },
+    {
+      "text": {
+        "ml": "പിന്നീട് നിങ്ങളുടെ ചാനലുകൾ കാണാൻ താഴെ \"Subscriptions\" അമർത്തുക.",
+        "en": "To see your channels later, tap \"Subscriptions\" at the bottom."
+      },
+      "image": "images/l3-youtube-subscribe/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 88.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    }
+  ]
+}

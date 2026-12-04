@@ -2,6 +2,8 @@ import { useEffect } from 'react';
 import { HashRouter, useRoutes } from 'react-router-dom';
 import { routes } from './routes';
 import { useStore } from './store';
+import Pwa from './features/pwa';
+import { FamilySync } from './features/family/sync';
 
 function Routes() {
   return useRoutes(routes);
@@ -18,6 +20,8 @@ export default function App() {
   return (
     <HashRouter>
       <Routes />
+      <Pwa />
+      <FamilySync />
     </HashRouter>
   );
 }

@@ -1,0 +1,112 @@
+{
+  "id": "l1-pinch",
+  "level": 1,
+  "module": "basics",
+  "order": 5,
+  "type": "guide",
+  "title": {
+    "ml": "രണ്ടു വിരൽ കൊണ്ട് വലുതാക്കുക (പിഞ്ച്)",
+    "en": "Make it bigger with two fingers (pinch)"
+  },
+  "summary": {
+    "ml": "{address}, ചിത്രം വലുതാക്കാനും ചെറുതാക്കാനും പഠിക്കാം.",
+    "en": "{address}, let us learn to make a picture bigger or smaller."
+  },
+  "icon": "pinch",
+  "requires": [
+    "l1-swipe"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! രണ്ടു വിരൽ കൊണ്ട് വലുതാക്കാൻ പഠിക്കാം. ഇത് സുരക്ഷിതമാണ്.",
+        "en": "Hello {address}! Let us learn to zoom with two fingers. It is safe."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Gallery\" ആപ്പ് തുറക്കുക. ചെറിയ ചിത്രങ്ങൾ കാണാം.",
+        "en": "Open the \"Gallery\" app. You will see small pictures."
+      },
+      "why": {
+        "ml": "ചില ഫോണുകളിൽ ഇതിന്റെ പേര് \"Photos\" എന്നാണ്. ചിത്രമില്ലെങ്കിൽ വീട്ടിലുള്ളവരോട് ഒന്നെടുക്കാൻ പറയുക.",
+        "en": "Some phones call it \"Photos\". With no pictures, ask family to take one first."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു ചിത്രത്തിൽ തൊടുക. അത് വലുതായി തുറക്കും.",
+        "en": "Tap one picture. It opens big on the screen."
+      },
+      "image": "images/l1-pinch/step4.svg",
+      "mark": {
+        "x": 37.5,
+        "y": 17.0,
+        "kind": "circle",
+        "r": 8.0
+      }
+    },
+    {
+      "text": {
+        "ml": "ചിത്രത്തിൽ രണ്ടു വിരലുകൾ അല്പം അകലത്തിൽ വയ്ക്കുക.",
+        "en": "Touch the picture with two fingers, a little apart."
+      },
+      "image": "images/l1-pinch/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 46.7,
+        "kind": "circle",
+        "r": 10.0
+      },
+      "why": {
+        "ml": "രണ്ടു വിരൽ അടുപ്പിക്കുകയും അകറ്റുകയും ചെയ്യുന്നതാണ് സൂം.",
+        "en": "Two fingers moving together or apart is how zoom works."
+      }
+    },
+    {
+      "text": {
+        "ml": "രണ്ടു വിരലുകളും പതുക്കെ അകറ്റുക. ചിത്രം വലുതാകും.",
+        "en": "Slowly move your two fingers apart. The picture gets bigger."
+      },
+      "image": "images/l1-pinch/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 46.7,
+        "kind": "circle",
+        "r": 20.0
+      }
+    },
+    {
+      "text": {
+        "ml": "ഇനി രണ്ടു വിരലുകളും പതുക്കെ അടുപ്പിക്കുക. ചിത്രം ചെറുതാകും.",
+        "en": "Now slowly bring your two fingers together. The picture gets smaller."
+      },
+      "image": "images/l1-pinch/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 46.7,
+        "kind": "circle",
+        "r": 15.0
+      }
+    },
+    {
+      "text": {
+        "ml": "Back അമർത്തുക. ചെറിയ ചിത്രങ്ങൾ വീണ്ടും കാണാം.",
+        "en": "Press Back. You see all the small pictures again."
+      }
+    },
+    {
+      "text": {
+        "ml": "വളരെ നല്ലത്, {address}. ഇനി ഏത് ചിത്രവും വലുതാക്കാം.",
+        "en": "Well done, {address}. You can zoom any picture now."
+      }
+    }
+  ]
+}

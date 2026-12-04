@@ -1,0 +1,67 @@
+{
+  "id": "l5-scam-fake-customer-care",
+  "level": 5,
+  "module": "scam-lab",
+  "order": 101,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "ബാങ്ക് കസ്റ്റമർ കെയർ നമ്പർ",
+    "en": "A bank customer care number"
+  },
+  "summary": {
+    "ml": "{address}, ഗൂഗിളിൽ കണ്ട കസ്റ്റമർ കെയർ നമ്പറിൽ വിളിക്കണോ?",
+    "en": "{address}, should you call a customer care number found on Google?"
+  },
+  "icon": "support_agent",
+  "todoReview": true,
+  "scenario": {
+    "kind": "call",
+    "from": {
+      "ml": "SBI Customer Care (+91 90000 00000)",
+      "en": "SBI Customer Care (+91 90000 00000)"
+    },
+    "message": {
+      "ml": "നമസ്കാരം {address}. നിങ്ങളുടെ കാർഡ് ബ്ലോക്ക് ആകാതിരിക്കാൻ ഞങ്ങൾ പറയുന്ന ആപ്പ് ഇപ്പോൾ തുറക്കൂ. ഞാൻ ബാങ്ക് ഉദ്യോഗസ്ഥനാണ്.",
+      "en": "Hello {address}. To stop your card from being blocked, open the app I tell you right now. I am a bank officer."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "ഗൂഗിളിൽ കണ്ട നമ്പർ ആയതിനാൽ വിശ്വസിച്ച് പറയുന്നത് ചെയ്യും",
+          "en": "Trust the number from Google and do as told"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "വിശ്വസിക്കാൻ തോന്നുന്നത് സ്വാഭാവികമാണ്. പക്ഷേ ഗൂഗിളിലെ നമ്പർ വ്യാജമാകാം. ദയവായി പറയുന്നത് ചെയ്യരുത്.",
+          "en": "It is natural to trust it. But numbers on Google can be fake. Please do not do what the caller says."
+        }
+      },
+      {
+        "text": {
+          "ml": "കാൾ അവസാനിപ്പിച്ച് കാർഡിന്റെ പിന്നിലെ നമ്പറിൽ വിളിക്കും",
+          "en": "Hang up and call the number on the back of my card"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. കാർഡിലെ നമ്പറോ ബാങ്കിന്റെ ഔദ്യോഗിക ആപ്പോ മാത്രം വിശ്വസിക്കുക.",
+          "en": "Well done. Trust only the number on your card or the bank's official app."
+        }
+      },
+      {
+        "text": {
+          "ml": "അവരുടെ പേരും ഐഡിയും ചോദിച്ച് സംസാരം തുടരും",
+          "en": "Ask for their name and ID and keep talking"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ശ്രദ്ധയോടെ ചോദിച്ചത് നല്ലതാണ്. പക്ഷേ തട്ടിപ്പുകാർക്ക് വ്യാജ പേരും ഐഡിയും എളുപ്പമാണ്. കാൾ നിർത്തുന്നതാണ് സുരക്ഷിതം.",
+          "en": "Asking was careful. But scammers give fake names and IDs easily. Ending the call is safer."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "ഗൂഗിളിലെ കസ്റ്റമർ കെയർ നമ്പർ വ്യാജമാകാം. കാർഡിലെ നമ്പറിൽ മാത്രം വിളിക്കുക.",
+    "en": "Google numbers can be fake. Call only the number on your card."
+  }
+}

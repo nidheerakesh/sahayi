@@ -1,0 +1,70 @@
+{
+  "id": "l5-scam-qr-trap",
+  "level": 5,
+  "module": "scam-lab",
+  "order": 102,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "പണം കിട്ടാൻ QR കോഡ്",
+    "en": "A QR code to receive money"
+  },
+  "summary": {
+    "ml": "{address}, പണം സ്വീകരിക്കാൻ QR സ്കാൻ ചെയ്യാൻ പറയുന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a buyer asks you to scan a QR code to receive money. What do you do?"
+  },
+  "icon": "qr_code_scanner",
+  "requires": [
+    "l5-scam-fake-customer-care"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "whatsapp",
+    "from": {
+      "ml": "OLX വാങ്ങുന്നയാൾ (+91 90000 00000)",
+      "en": "OLX buyer (+91 90000 00000)"
+    },
+    "message": {
+      "ml": "സാധനം എനിക്ക് ഇഷ്ടമായി {address}. പണം അയച്ചിട്ടുണ്ട്. ഈ QR കോഡ് സ്കാൻ ചെയ്താൽ പണം നിങ്ങളുടെ അക്കൗണ്ടിൽ എത്തും.",
+      "en": "I like the item, {address}. I have sent the money. Scan this QR code and it will reach your account."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "QR സ്കാൻ ചെയ്ത് പണം സ്വീകരിക്കും",
+          "en": "Scan the QR code to receive the money"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "പണം കിട്ടുമെന്ന പ്രതീക്ഷ സ്വാഭാവികമാണ്. പക്ഷേ QR സ്കാൻ ചെയ്താൽ നിങ്ങളുടെ അക്കൗണ്ടിൽ നിന്ന് പണം പോകും.",
+          "en": "Hoping for the money is natural. But scanning a QR code takes money out of your account."
+        }
+      },
+      {
+        "text": {
+          "ml": "QR സ്കാൻ ചെയ്യില്ല. പണം വന്നോ എന്ന് എന്റെ ബാങ്ക് ആപ്പിൽ നോക്കും",
+          "en": "Do not scan. Check my own bank app to see if money came"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. പണം സ്വീകരിക്കാൻ ഒന്നും സ്കാൻ ചെയ്യേണ്ട. ബാങ്ക് ആപ്പിൽ നോക്കിയാൽ മതി.",
+          "en": "Well done. You never scan anything to receive money. Your bank app tells the truth."
+        }
+      },
+      {
+        "text": {
+          "ml": "QR സ്കാൻ ചെയ്ത് ചെറിയ തുക മാത്രം നൽകി നോക്കും",
+          "en": "Scan it and pay only a small amount to test"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ശ്രദ്ധിച്ചതിന് നന്ദി. പക്ഷേ ചെറിയ തുകയും പോകും, തട്ടിപ്പുകാർ കൂടുതൽ ചോദിക്കും. സ്കാൻ ചെയ്യരുത്.",
+          "en": "Good that you are careful. But even a small amount is lost, and scammers ask for more. Do not scan."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "പണം സ്വീകരിക്കാൻ ഒരിക്കലും QR സ്കാൻ ചെയ്യുകയോ PIN അടിക്കുകയോ വേണ്ട.",
+    "en": "To receive money, you never scan a QR code or type a PIN."
+  }
+}

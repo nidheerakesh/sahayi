@@ -3,12 +3,744 @@
     "id": "wifi",
     "category": "status",
     "icon": "wifi",
-    "name": { "ml": "വൈഫൈ", "en": "Wi-Fi" },
+    "name": {
+      "ml": "വൈഫൈ",
+      "en": "Wi-Fi"
+    },
     "meaning": {
       "ml": "ഫോൺ വൈഫൈ ഇന്റർനെറ്റിൽ ബന്ധിപ്പിച്ചിരിക്കുന്നു.",
       "en": "The phone is connected to the internet over Wi-Fi."
     },
-    "where": { "ml": "സ്ക്രീനിന്റെ മുകളിൽ.", "en": "At the top of the screen." },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ഒന്നും ചെയ്യേണ്ടതില്ല. എല്ലാം ശരിയാണ്.",
+      "en": "Nothing to do. All is well."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "wifi-off",
+    "category": "status",
+    "icon": "wifi_off",
+    "name": {
+      "ml": "വൈഫൈ ഓഫ്",
+      "en": "Wi-Fi off"
+    },
+    "meaning": {
+      "ml": "വൈഫൈ ഓഫ് ആണ്, അല്ലെങ്കിൽ കണക്ട് ആയിട്ടില്ല.",
+      "en": "Wi-Fi is switched off or not connected."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ക്വിക്ക് സെറ്റിംഗ്സ് തുറന്ന് \"Wi-Fi\" അമർത്തുക.",
+      "en": "Open quick settings and tap \"Wi-Fi\" to switch it on."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "wifi-weak",
+    "category": "status",
+    "icon": "network_wifi_1_bar",
+    "name": {
+      "ml": "ദുർബല വൈഫൈ",
+      "en": "Weak Wi-Fi"
+    },
+    "meaning": {
+      "ml": "വൈഫൈ സിഗ്നൽ കുറവാണ്. അതുകൊണ്ട് പതുക്കെയാകാം.",
+      "en": "The Wi-Fi signal is weak, so things may load slowly."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "വൈഫൈ റൂട്ടറിന്റെ അടുത്തേക്ക് പോകുക.",
+      "en": "Move closer to the Wi-Fi router."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "mobile-data",
+    "category": "status",
+    "icon": "signal_cellular_alt",
+    "name": {
+      "ml": "മൊബൈൽ ഡാറ്റ",
+      "en": "Mobile data"
+    },
+    "meaning": {
+      "ml": "ഫോൺ മൊബൈൽ ഡാറ്റ ഉപയോഗിച്ച് ഇന്റർനെറ്റ് എടുക്കുന്നു.",
+      "en": "The phone uses mobile data for the internet."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ഡാറ്റ കുറവാണെങ്കിൽ ഓഫ് ചെയ്യുക.",
+      "en": "Switch it off if your data pack is small."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "signal-bars",
+    "category": "status",
+    "icon": "signal_cellular_4_bar",
+    "name": {
+      "ml": "സിഗ്നൽ ബാറുകൾ",
+      "en": "Signal bars"
+    },
+    "meaning": {
+      "ml": "ബാർ കൂടുതൽ ഉണ്ടെങ്കിൽ സിഗ്നൽ നല്ലതാണ്.",
+      "en": "More bars mean a better phone signal."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ബാർ ഇല്ലെങ്കിൽ ജനലിന്റെ അടുത്തോ പുറത്തോ പോകുക.",
+      "en": "If no bars, move near a window or outside."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "no-signal",
+    "category": "status",
+    "icon": "signal_cellular_off",
+    "name": {
+      "ml": "സിഗ്നൽ ഇല്ല",
+      "en": "No signal"
+    },
+    "meaning": {
+      "ml": "ഫോണിന് നെറ്റ്‌വർക്ക് കിട്ടുന്നില്ല. വിളിക്കാൻ പറ്റില്ല.",
+      "en": "The phone cannot find a network. Calls will not work."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "വേറെ സ്ഥലത്തേക്ക് പോകുക, അല്ലെങ്കിൽ ഫോൺ റീസ്റ്റാർട്ട് ചെയ്യുക.",
+      "en": "Move to another place or restart the phone."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "no-sim",
+    "category": "status",
+    "icon": "sim_card",
+    "name": {
+      "ml": "സിം ഇല്ല",
+      "en": "No SIM"
+    },
+    "meaning": {
+      "ml": "ഫോണിൽ സിം കാർഡ് കാണുന്നില്ല.",
+      "en": "The phone cannot detect a SIM card."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "കുടുംബത്തിലെ ആരോടെങ്കിലും സിം നോക്കാൻ പറയുക.",
+      "en": "Ask family to check the SIM card."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "network-4g",
+    "category": "status",
+    "icon": "4g_mobiledata",
+    "name": {
+      "ml": "4G",
+      "en": "4G"
+    },
+    "meaning": {
+      "ml": "ഫോൺ വേഗതയുള്ള 4G നെറ്റ്‌വർക്കിലാണ്.",
+      "en": "The phone is on a fast 4G mobile network."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ഒന്നും ചെയ്യേണ്ടതില്ല. എല്ലാം ശരിയാണ്.",
+      "en": "Nothing to do. All is well."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "network-5g",
+    "category": "status",
+    "icon": "5g",
+    "name": {
+      "ml": "5G",
+      "en": "5G"
+    },
+    "meaning": {
+      "ml": "ഫോൺ വളരെ വേഗതയുള്ള 5G നെറ്റ്‌വർക്കിലാണ്.",
+      "en": "The phone is on a very fast 5G network."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ഒന്നും ചെയ്യേണ്ടതില്ല. എല്ലാം ശരിയാണ്.",
+      "en": "Nothing to do. All is well."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "roaming",
+    "category": "status",
+    "icon": "public",
+    "name": {
+      "ml": "റോമിംഗ്",
+      "en": "Roaming"
+    },
+    "meaning": {
+      "ml": "ഫോൺ വേറെ കമ്പനിയുടെയോ വേറെ സംസ്ഥാനത്തിന്റെയോ നെറ്റ്‌വർക്കിലാണ്. ചാർജ് കൂടാം.",
+      "en": "The phone is on another company or another state network. Calls may cost more."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "സംശയമുണ്ടെങ്കിൽ കുടുംബത്തോട് ചോദിക്കുക.",
+      "en": "Check your plan with family if unsure."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "airplane-mode",
+    "category": "status",
+    "icon": "flight",
+    "name": {
+      "ml": "എയർപ്ലെയിൻ മോഡ്",
+      "en": "Airplane mode"
+    },
+    "meaning": {
+      "ml": "കോളും ഇന്റർനെറ്റും എല്ലാം ഓഫ് ആണ്.",
+      "en": "All calls and internet are switched off."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ക്വിക്ക് സെറ്റിംഗ്സിൽ അമർത്തി ഓഫ് ചെയ്യുക.",
+      "en": "Tap it in quick settings to turn it off."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "bluetooth",
+    "category": "status",
+    "icon": "bluetooth",
+    "name": {
+      "ml": "ബ്ലൂടൂത്ത്",
+      "en": "Bluetooth"
+    },
+    "meaning": {
+      "ml": "ബ്ലൂടൂത്ത് ഓൺ ആണ്. ഇയർഫോണുമായോ സ്പീക്കറുമായോ ബന്ധിപ്പിക്കാം.",
+      "en": "Bluetooth is on. The phone can connect to earphones or speakers."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ഉപയോഗിക്കുന്നില്ലെങ്കിൽ ഓഫ് ചെയ്യുക.",
+      "en": "Switch it off if you are not using it."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "bluetooth-connected",
+    "category": "status",
+    "icon": "bluetooth_connected",
+    "name": {
+      "ml": "ബ്ലൂടൂത്ത് കണക്റ്റഡ്",
+      "en": "Bluetooth connected"
+    },
+    "meaning": {
+      "ml": "ഫോൺ ഒരു ബ്ലൂടൂത്ത് ഉപകരണവുമായി ബന്ധിപ്പിച്ചിരിക്കുന്നു.",
+      "en": "The phone is connected to a Bluetooth device."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ശബ്ദം ഫോണിൽ അല്ല, ആ ഉപകരണത്തിൽ വരാം.",
+      "en": "Sound may play on that device, not on the phone."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "battery",
+    "category": "status",
+    "icon": "battery_full",
+    "name": {
+      "ml": "ബാറ്ററി",
+      "en": "Battery"
+    },
+    "meaning": {
+      "ml": "ഫോണിൽ എത്ര ചാർജ് ബാക്കിയുണ്ടെന്ന് കാണിക്കുന്നു.",
+      "en": "Shows how much charge is left in the phone."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "20% ൽ താഴെ ആയാൽ ചാർജ് ചെയ്യുക.",
+      "en": "Charge the phone when it is below 20%."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "battery-low",
+    "category": "status",
+    "icon": "battery_alert",
+    "name": {
+      "ml": "ബാറ്ററി കുറവ്",
+      "en": "Low battery"
+    },
+    "meaning": {
+      "ml": "ബാറ്ററി തീരാറായി. ഫോൺ ഓഫ് ആകാം.",
+      "en": "The battery is almost empty. The phone may switch off."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ഇപ്പോൾ തന്നെ ചാർജർ കുത്തുക.",
+      "en": "Plug in the charger now."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "battery-charging",
+    "category": "status",
+    "icon": "battery_charging_full",
+    "name": {
+      "ml": "ചാർജ് ആകുന്നു",
+      "en": "Charging"
+    },
+    "meaning": {
+      "ml": "ഫോൺ ചാർജ് ആകുന്നു. ബാറ്ററിയിൽ മിന്നൽ അടയാളം കാണും.",
+      "en": "The phone is charging. A bolt sign shows on the battery."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ഒന്നും ചെയ്യേണ്ടതില്ല. എല്ലാം ശരിയാണ്.",
+      "en": "Nothing to do. All is well."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "battery-saver",
+    "category": "status",
+    "icon": "battery_plus",
+    "name": {
+      "ml": "ബാറ്ററി സേവർ",
+      "en": "Battery saver"
+    },
+    "meaning": {
+      "ml": "ചാർജ് ലാഭിക്കാൻ ഫോൺ ചില കാര്യങ്ങൾ കുറയ്ക്കുന്നു.",
+      "en": "The phone is saving battery by slowing some things."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ഓൺ ആയി വെക്കാം. പതുക്കെ ആയാൽ ക്വിക്ക് സെറ്റിംഗ്സിൽ ഓഫ് ചെയ്യുക.",
+      "en": "Fine to keep on. Turn off in quick settings if the phone feels slow."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "silent-mode",
+    "category": "status",
+    "icon": "volume_off",
+    "name": {
+      "ml": "സൈലന്റ്",
+      "en": "Silent"
+    },
+    "meaning": {
+      "ml": "കോളിനോ മെസേജിനോ ശബ്ദം വരില്ല.",
+      "en": "The phone makes no sound for calls or messages."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "വോളിയം കൂട്ടുന്ന ബട്ടൺ അമർത്തുക.",
+      "en": "Press the volume up button to bring the sound back."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "vibrate-mode",
+    "category": "status",
+    "icon": "mobile_vibrate",
+    "name": {
+      "ml": "വൈബ്രേറ്റ്",
+      "en": "Vibrate"
+    },
+    "meaning": {
+      "ml": "ഫോൺ റിംഗ് ചെയ്യാതെ വിറയ്ക്കും.",
+      "en": "The phone shakes instead of ringing."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "റിംഗ് വേണമെങ്കിൽ വോളിയം കൂട്ടുക.",
+      "en": "Press the volume up button for ringing."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "do-not-disturb",
+    "category": "status",
+    "icon": "do_not_disturb_on",
+    "name": {
+      "ml": "ശല്യപ്പെടുത്തരുത്",
+      "en": "Do not disturb"
+    },
+    "meaning": {
+      "ml": "കോളും അലർട്ടും വരില്ല. നഷ്ടപ്പെടാം.",
+      "en": "Calls and alerts are held back. You may miss them."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ക്വിക്ക് സെറ്റിംഗ്സിൽ അമർത്തി ഓഫ് ചെയ്യുക.",
+      "en": "Tap it in quick settings to turn it off."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "alarm",
+    "category": "status",
+    "icon": "alarm",
+    "name": {
+      "ml": "അലാറം",
+      "en": "Alarm"
+    },
+    "meaning": {
+      "ml": "ഒരു അലാറം വെച്ചിട്ടുണ്ട്. സമയമാകുമ്പോൾ അടിക്കും.",
+      "en": "An alarm is set. It will ring at the set time."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ഒന്നും ചെയ്യേണ്ടതില്ല. എല്ലാം ശരിയാണ്.",
+      "en": "Nothing to do. All is well."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "location",
+    "category": "status",
+    "icon": "location_on",
+    "name": {
+      "ml": "ലൊക്കേഷൻ",
+      "en": "Location"
+    },
+    "meaning": {
+      "ml": "ഒരു ആപ്പ് ഫോണിന്റെ ലൊക്കേഷൻ ഉപയോഗിക്കുന്നു.",
+      "en": "An app is using the phone location."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "മാപ്പിന് കുഴപ്പമില്ല. ആവശ്യമില്ലെങ്കിൽ ഓഫ് ചെയ്യുക.",
+      "en": "Fine for maps. Switch it off when not needed."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "hotspot",
+    "category": "status",
+    "icon": "wifi_tethering",
+    "name": {
+      "ml": "ഹോട്ട്സ്പോട്ട്",
+      "en": "Hotspot"
+    },
+    "meaning": {
+      "ml": "ഫോൺ അതിന്റെ ഇന്റർനെറ്റ് മറ്റുള്ളവർക്ക് പങ്കിടുന്നു.",
+      "en": "The phone is sharing its internet with other phones."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "കഴിഞ്ഞാൽ ഓഫ് ചെയ്യുക. ഡാറ്റയും ചാർജും തീരും.",
+      "en": "Switch it off when done. It uses data and battery."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "nfc",
+    "category": "status",
+    "icon": "nfc",
+    "name": {
+      "ml": "NFC",
+      "en": "NFC"
+    },
+    "meaning": {
+      "ml": "NFC ഓൺ ആണ്. തൊട്ടുകൊണ്ട് പണം അടയ്ക്കാനോ ബന്ധിപ്പിക്കാനോ പറ്റും.",
+      "en": "NFC is on. The phone can pay or connect by touching."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ടാപ് ചെയ്ത് പണം കൊടുക്കുന്നില്ലെങ്കിൽ ഓഫ് ആക്കുക.",
+      "en": "Keep it off if you do not use tap to pay."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "flashlight",
+    "category": "status",
+    "icon": "flashlight_on",
+    "name": {
+      "ml": "ടോർച്ച്",
+      "en": "Flashlight"
+    },
+    "meaning": {
+      "ml": "ഫോണിന്റെ ടോർച്ച് കത്തുന്നുണ്ട്.",
+      "en": "The phone torch is on."
+    },
+    "where": {
+      "ml": "ക്വിക്ക് സെറ്റിംഗ്സിൽ. മുകളിൽ നിന്ന് താഴേക്ക് വലിക്കുക.",
+      "en": "In the quick settings, pull down from the top."
+    },
+    "todo": {
+      "ml": "\"Flashlight\" വീണ്ടും അമർത്തി ഓഫ് ചെയ്യുക.",
+      "en": "Tap \"Flashlight\" again to turn it off."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "auto-rotate",
+    "category": "status",
+    "icon": "screen_rotation_alt",
+    "name": {
+      "ml": "ഓട്ടോ റൊട്ടേറ്റ്",
+      "en": "Auto rotate"
+    },
+    "meaning": {
+      "ml": "ഫോൺ തിരിക്കുമ്പോൾ സ്ക്രീനും തിരിയും.",
+      "en": "The screen turns sideways when you turn the phone."
+    },
+    "where": {
+      "ml": "ക്വിക്ക് സെറ്റിംഗ്സിൽ. മുകളിൽ നിന്ന് താഴേക്ക് വലിക്കുക.",
+      "en": "In the quick settings, pull down from the top."
+    },
+    "todo": {
+      "ml": "ഒരേ ദിശയിൽ ഉറപ്പിക്കാൻ അമർത്തുക.",
+      "en": "Tap to lock the screen in one direction."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "notification-bell",
+    "category": "status",
+    "icon": "notifications",
+    "name": {
+      "ml": "നോട്ടിഫിക്കേഷൻ",
+      "en": "Notification"
+    },
+    "meaning": {
+      "ml": "ഒരു ആപ്പിൽ നിന്ന് പുതിയ മെസേജോ അറിയിപ്പോ വന്നിട്ടുണ്ട്.",
+      "en": "An app has a new message or alert for you."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "മുകളിൽ നിന്ന് താഴേക്ക് വലിച്ച് വായിക്കുക.",
+      "en": "Pull down from the top to read it."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "volume",
+    "category": "status",
+    "icon": "volume_up",
+    "name": {
+      "ml": "വോളിയം",
+      "en": "Volume"
+    },
+    "meaning": {
+      "ml": "ഫോണിന്റെ ശബ്ദത്തിന്റെ അളവ് കാണിക്കുന്നു.",
+      "en": "Shows the sound level of the phone."
+    },
+    "where": {
+      "ml": "ഫോണിന്റെ വശത്ത്, വോളിയം ബട്ടണുകളുടെ അടുത്ത്.",
+      "en": "On the side of the phone, beside the volume buttons."
+    },
+    "todo": {
+      "ml": "മുകളിലെ ബട്ടൺ കൂട്ടാനും താഴെയുള്ളത് കുറയ്ക്കാനും.",
+      "en": "Press the upper button for louder, the lower for softer."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "headphones",
+    "category": "status",
+    "icon": "headphones",
+    "name": {
+      "ml": "ഹെഡ്ഫോൺ",
+      "en": "Headphones"
+    },
+    "meaning": {
+      "ml": "ഇയർഫോൺ കുത്തിയിട്ടുണ്ട്. ശബ്ദം അതിലൂടെ വരും.",
+      "en": "Earphones are plugged in. Sound plays through them."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ഫോണിൽ ശബ്ദം കേൾക്കാൻ ഊരി മാറ്റുക.",
+      "en": "Unplug them to hear sound from the phone."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "cast",
+    "category": "status",
+    "icon": "cast",
+    "name": {
+      "ml": "കാസ്റ്റ്",
+      "en": "Cast"
+    },
+    "meaning": {
+      "ml": "ഫോണിലെ സ്ക്രീൻ ടിവിയിലോ മറ്റൊരു സ്ക്രീനിലോ കാണിക്കുന്നു.",
+      "en": "The phone screen is shown on a TV or another screen."
+    },
+    "where": {
+      "ml": "ക്വിക്ക് സെറ്റിംഗ്സിൽ. മുകളിൽ നിന്ന് താഴേക്ക് വലിക്കുക.",
+      "en": "In the quick settings, pull down from the top."
+    },
+    "todo": {
+      "ml": "\"Stop\" അമർത്തി നിർത്തുക.",
+      "en": "Tap \"Stop\" to end it."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "vpn",
+    "category": "status",
+    "icon": "vpn_key",
+    "name": {
+      "ml": "VPN",
+      "en": "VPN"
+    },
+    "meaning": {
+      "ml": "VPN ആപ്പ് ഓൺ ആണ്. ഇന്റർനെറ്റ് എവിടെ നിന്നെന്ന് മറയ്ക്കുന്നു.",
+      "en": "A VPN app is on. It hides where the internet use comes from."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "നിങ്ങൾ ഓൺ ആക്കിയതല്ലെങ്കിൽ കുടുംബത്തോട് ചോദിക്കുക.",
+      "en": "If you did not turn it on, ask family."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "data-saver",
+    "category": "status",
+    "icon": "data_saver_on",
+    "name": {
+      "ml": "ഡാറ്റ സേവർ",
+      "en": "Data saver"
+    },
+    "meaning": {
+      "ml": "ഡാറ്റ പാക്ക് ലാഭിക്കാൻ ഫോൺ പശ്ചാത്തല ഡാറ്റ കുറയ്ക്കുന്നു.",
+      "en": "The phone limits background data to save your data pack."
+    },
+    "where": {
+      "ml": "ക്വിക്ക് സെറ്റിംഗ്സിൽ. മുകളിൽ നിന്ന് താഴേക്ക് വലിക്കുക.",
+      "en": "In the quick settings, pull down from the top."
+    },
+    "todo": {
+      "ml": "ഒന്നും ചെയ്യേണ്ടതില്ല. എല്ലാം ശരിയാണ്.",
+      "en": "Nothing to do. All is well."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "sync",
+    "category": "status",
+    "icon": "sync",
+    "name": {
+      "ml": "സിങ്ക്",
+      "en": "Sync"
+    },
+    "meaning": {
+      "ml": "ഫോൺ നിങ്ങളുടെ അക്കൗണ്ടുമായി വിവരങ്ങൾ പുതുക്കുന്നു.",
+      "en": "The phone is updating data with your account."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
+    "todo": {
+      "ml": "ഒന്നും ചെയ്യേണ്ടതില്ല. എല്ലാം ശരിയാണ്.",
+      "en": "Nothing to do. All is well."
+    },
+    "todoReview": true
+  },
+  {
+    "id": "wifi-calling",
+    "category": "status",
+    "icon": "call",
+    "name": {
+      "ml": "വൈഫൈ കോളിംഗ്",
+      "en": "Wi-Fi calling"
+    },
+    "meaning": {
+      "ml": "കോൾ മൊബൈൽ നെറ്റ്‌വർക്കിൽ അല്ല, വൈഫൈയിലൂടെയാണ്.",
+      "en": "Calls are going over Wi-Fi, not the mobile network."
+    },
+    "where": {
+      "ml": "സ്ക്രീനിന്റെ മുകളിൽ.",
+      "en": "At the top of the screen."
+    },
     "todo": {
       "ml": "ഒന്നും ചെയ്യേണ്ടതില്ല. എല്ലാം ശരിയാണ്.",
       "en": "Nothing to do. All is well."

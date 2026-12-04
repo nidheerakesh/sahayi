@@ -1,0 +1,112 @@
+{
+  "id": "l1-long-press",
+  "level": 1,
+  "module": "basics",
+  "order": 3,
+  "type": "guide",
+  "title": {
+    "ml": "തൊട്ടുപിടിക്കുക (ലോങ് പ്രസ്)",
+    "en": "Touch and hold"
+  },
+  "summary": {
+    "ml": "{address}, ഐക്കണിൽ തൊട്ടുപിടിച്ചാൽ ഒളിഞ്ഞിരിക്കുന്ന തിരഞ്ഞെടുപ്പുകൾ കാണാം.",
+    "en": "{address}, holding an icon shows hidden choices."
+  },
+  "icon": "ads_click",
+  "requires": [
+    "l1-tap"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ഇന്ന് ലോങ് പ്രസ് പഠിക്കാം. ഒന്നും കേടാകില്ല.",
+        "en": "Hello {address}! Today we learn the long press. Nothing can break."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഹോം സ്ക്രീനിൽ ഒരു ആപ്പ് ഐക്കൺ കണ്ടെത്തുക.",
+        "en": "Find an app icon on the Home screen."
+      },
+      "image": "images/l1-long-press/step3.svg",
+      "mark": {
+        "x": 37.5,
+        "y": 17.0,
+        "kind": "circle",
+        "r": 8.0
+      }
+    },
+    {
+      "text": {
+        "ml": "ഐക്കണിൽ തൊട്ട് വിരൽ എടുക്കാതെ പിടിക്കുക. പതുക്കെ രണ്ട് വരെ എണ്ണുക.",
+        "en": "Touch the icon and keep your finger on it. Count slowly to two."
+      },
+      "image": "images/l1-long-press/step4.svg",
+      "mark": {
+        "x": 37.5,
+        "y": 17.0,
+        "kind": "circle",
+        "r": 8.0
+      },
+      "why": {
+        "ml": "ലോങ് പ്രസ് എന്നാൽ വിരൽ മാറ്റാതെ പിടിക്കുന്നത്. ഇത് ഒളിഞ്ഞ തിരഞ്ഞെടുപ്പുകൾ തുറക്കും.",
+        "en": "A long press is a touch that stays. It opens hidden choices."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഐക്കണിനടുത്ത് ഒരു ചെറിയ മെനു വരും. ഇനി വിരൽ എടുക്കുക.",
+        "en": "A small menu appears next to the icon. Now lift your finger."
+      },
+      "image": "images/l1-long-press/step5.svg",
+      "mark": {
+        "x": 51.0,
+        "y": 31.3,
+        "kind": "circle",
+        "r": 13.0
+      },
+      "why": {
+        "ml": "ഐക്കൺ നീങ്ങിത്തുടങ്ങിയാൽ വിരൽ എടുക്കുക. ഒന്നും നഷ്ടപ്പെടില്ല.",
+        "en": "If the icon starts to move, just lift your finger. Nothing is lost."
+      }
+    },
+    {
+      "text": {
+        "ml": "മെനുവിലെ തിരഞ്ഞെടുപ്പുകൾ വായിക്കുക. ഇപ്പോൾ ഒന്നിലും തൊടേണ്ട.",
+        "en": "Read the choices in the menu. Do not tap any of them now."
+      }
+    },
+    {
+      "text": {
+        "ml": "സ്ക്രീനിൽ ഒഴിഞ്ഞ സ്ഥലത്ത് തൊടുക. മെനു മാഞ്ഞുപോകും.",
+        "en": "Tap an empty space on the screen. The menu disappears."
+      },
+      "image": "images/l1-long-press/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 71.7,
+        "kind": "circle",
+        "r": 8.0
+      }
+    },
+    {
+      "text": {
+        "ml": "മെനു പോയില്ലെങ്കിൽ Back അമർത്തുക. അത് അടയും.",
+        "en": "If the menu stays, press Back. It will close."
+      }
+    },
+    {
+      "text": {
+        "ml": "വളരെ നല്ലത്, {address}. ഏത് ഐക്കണിലും സുരക്ഷിതമായി തൊട്ടുപിടിക്കാം.",
+        "en": "Well done, {address}. You can long press any icon safely."
+      }
+    }
+  ]
+}

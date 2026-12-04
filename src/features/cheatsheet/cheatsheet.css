@@ -1,0 +1,59 @@
+.cs-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+.cs-card {
+  display: block;
+  width: 100%;
+  min-height: 80px;
+  padding: var(--gap);
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+  font-size: var(--fs-h);
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cs-body {
+  margin: 0;
+  white-space: pre-wrap;
+  font-size: var(--fs-body);
+}
+
+.cs-body .lt + .lt {
+  margin-top: var(--gap);
+}
+
+.cs-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cs-field label {
+  font-size: var(--fs-body);
+  font-weight: 700;
+}
+
+.cs-input,
+.cs-area {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+  font-size: max(24px, var(--fs-body));
+}
+
+.cs-area {
+  min-height: 240px;
+  resize: vertical;
+}

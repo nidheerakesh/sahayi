@@ -1,0 +1,47 @@
+[
+  {
+    "id": "rule-otp",
+    "icon": "lock",
+    "todoReview": true,
+    "text": {
+      "ml": "OTP-യോ PIN-ഓ ആരോടും പറയരുത്. ബാങ്ക് ഒരിക്കലും ചോദിക്കില്ല.",
+      "en": "Never share an OTP or PIN with anyone. Banks never ask."
+    }
+  },
+  {
+    "id": "rule-upi-pin",
+    "icon": "payments",
+    "todoReview": true,
+    "text": {
+      "ml": "പണം കിട്ടാൻ UPI PIN അടിക്കേണ്ട. PIN അടിച്ചാൽ പണം പോകും.",
+      "en": "You never enter your UPI PIN to receive money."
+    }
+  },
+  {
+    "id": "rule-apps",
+    "icon": "install_mobile",
+    "todoReview": true,
+    "text": {
+      "ml": "മെസേജിലെ ലിങ്കിൽ നിന്ന് ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യരുത്. Play Store-ൽ നിന്ന് മാത്രം.",
+      "en": "Do not install apps from links in messages. Only from Play Store."
+    }
+  },
+  {
+    "id": "rule-care-number",
+    "icon": "support_agent",
+    "todoReview": true,
+    "text": {
+      "ml": "Google-ൽ കാണുന്ന കസ്റ്റമർ കെയർ നമ്പർ വ്യാജമാകാം. കാർഡിലെ നമ്പറോ ഔദ്യോഗിക ആപ്പോ ഉപയോഗിക്കുക.",
+      "en": "Customer care numbers from Google search can be fake. Use the number on the card or the official app."
+    }
+  },
+  {
+    "id": "rule-arrest",
+    "icon": "local_police",
+    "todoReview": true,
+    "text": {
+      "ml": "പോലീസോ കോടതിയോ വീഡിയോ കോളിൽ ആരെയും അറസ്റ്റ് ചെയ്യില്ല. കോൾ കട്ട് ചെയ്ത് വീട്ടിലുള്ളവരെ വിളിക്കുക.",
+      "en": "Police or courts never arrest anyone on a video call. Hang up and call family."
+    }
+  }
+]

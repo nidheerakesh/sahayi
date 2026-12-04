@@ -38,7 +38,7 @@ export default function Screen({ title, titleKey, children }: Props) {
           type="button"
           className="hbtn lang"
           onClick={() => setSettings({ lang: next })}
-          aria-label={t('lang.toggle')}
+          aria-label={`${lookup(lang === 'en' ? 'en' : 'ml', `lang.${lang}`)}, ${t('lang.toggle')}`}
         >
           <Icon name="translate" />
           <span>{lookup(lang === 'en' ? 'en' : 'ml', `lang.${lang}`)}</span>

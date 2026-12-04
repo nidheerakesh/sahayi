@@ -1,0 +1,70 @@
+{
+  "id": "l5-scam-collect-request",
+  "level": 5,
+  "module": "scam-lab",
+  "order": 103,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "പേയ്മെന്റ് റിക്വസ്റ്റ്",
+    "en": "A payment request"
+  },
+  "summary": {
+    "ml": "{address}, പണം കിട്ടുമെന്ന് പറഞ്ഞ് ഒരു റിക്വസ്റ്റ് വന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a request arrives saying you will get money. What do you do?"
+  },
+  "icon": "request_quote",
+  "requires": [
+    "l5-scam-qr-trap"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "popup",
+    "from": {
+      "ml": "UPI അഭ്യർത്ഥന: ramesh.refund@fakebank",
+      "en": "UPI request: ramesh.refund@fakebank"
+    },
+    "message": {
+      "ml": "Rs 4999 റീഫണ്ട് സ്വീകരിക്കാൻ \"Approve\" അമർത്തി നിങ്ങളുടെ PIN നൽകുക. ഇത് ഇന്ന് തന്നെ കാലഹരണപ്പെടും.",
+      "en": "To receive a Rs 4999 refund, press \"Approve\" and enter your PIN. This expires today."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "റീഫണ്ട് കിട്ടാൻ \"Approve\" അമർത്തി PIN നൽകും",
+          "en": "Press Approve and enter PIN to get the refund"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "പണം തിരികെ കിട്ടണമെന്ന ആഗ്രഹം മനസ്സിലാക്കാം. പക്ഷേ ഇത് പണം ചോദിക്കുന്ന റിക്വസ്റ്റാണ്. PIN നൽകിയാൽ പണം പോകും.",
+          "en": "Wanting a refund makes sense. But this is a request that takes money from you. Entering a PIN sends it away."
+        }
+      },
+      {
+        "text": {
+          "ml": "റിക്വസ്റ്റ് \"Decline\" ചെയ്ത് അവഗണിക്കും",
+          "en": "Decline the request and ignore it"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. പണം സ്വീകരിക്കാൻ PIN വേണ്ട. PIN ചോദിച്ചാൽ അത് തട്ടിപ്പാണ്.",
+          "en": "Well done. Receiving money needs no PIN. If a PIN is asked, it is a scam."
+        }
+      },
+      {
+        "text": {
+          "ml": "അയച്ചയാളെ വിളിച്ച് റീഫണ്ടിനെ കുറിച്ച് ചോദിക്കും",
+          "en": "Call the sender and ask about the refund"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ചോദിക്കാൻ തോന്നിയത് നല്ലതാണ്. പക്ഷേ അവർ കൂടുതൽ കള്ളം പറയും. അപരിചിതരെ വിളിക്കാതെ റിക്വസ്റ്റ് നിരസിക്കുക.",
+          "en": "Wanting to ask is fine. But they will only lie more. Decline instead of calling a stranger."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "പണം സ്വീകരിക്കാൻ UPI PIN ഒരിക്കലും വേണ്ട. PIN ചോദിച്ചാൽ തട്ടിപ്പ്.",
+    "en": "You never enter your UPI PIN to receive money. A PIN request is a scam."
+  }
+}

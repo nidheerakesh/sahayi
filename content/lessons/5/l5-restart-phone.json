@@ -1,0 +1,108 @@
+{
+  "id": "l5-restart-phone",
+  "level": 5,
+  "module": "care",
+  "order": 6,
+  "type": "guide",
+  "title": {
+    "ml": "ഫോൺ റീസ്റ്റാർട്ട് ചെയ്യുക",
+    "en": "Restart the phone"
+  },
+  "summary": {
+    "ml": "{address}, റീസ്റ്റാർട്ട് ചെയ്താൽ പല ചെറിയ പ്രശ്നങ്ങളും മാറും.",
+    "en": "{address}, a restart fixes many small problems."
+  },
+  "icon": "restart_alt",
+  "requires": [
+    "l5-free-storage"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! റീസ്റ്റാർട്ട് ഫോണിന് ഒരു ചെറിയ വിശ്രമം പോലെയാണ്.",
+        "en": "Hello {address}! A restart is like a short rest for the phone."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "വശത്തെ Power ബട്ടൺ രണ്ട് സെക്കൻഡ് അമർത്തിപ്പിടിക്കുക.",
+        "en": "Press and hold the Power button on the side for two seconds."
+      },
+      "image": "images/l5-restart-phone/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 36.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "ഏതാനും വട്ടബട്ടണുകളുള്ള ഒരു മെനു വരും.",
+        "en": "A menu appears with a few round buttons."
+      },
+      "image": "images/l5-restart-phone/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 46.7,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "റീസ്റ്റാർട്ട് ചെറിയ തകരാറുകൾ മാറ്റും. പേടിക്കാൻ ഒന്നുമില്ല.",
+        "en": "A restart clears small glitches and saves nothing you need to worry about."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Restart\" അമർത്തുക. മറ്റ് ബട്ടണുകൾ അമർത്തരുത്.",
+        "en": "Tap \"Restart\". Do not tap the other buttons."
+      },
+      "image": "images/l5-restart-phone/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 46.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "സ്ക്രീൻ ഇരുണ്ടുപോകും. ഒരു മിനിറ്റ് കാത്തിരിക്കുക.",
+        "en": "The screen goes dark. Wait about one minute."
+      }
+    },
+    {
+      "text": {
+        "ml": "സ്ക്രീനിൽ ഫോണിന്റെ പേര് കാണും. കാത്തിരിക്കുക.",
+        "en": "The phone brand name shows on the screen. Keep waiting."
+      }
+    },
+    {
+      "text": {
+        "ml": "ലോക്ക് സ്ക്രീനിൽ മുകളിലേക്ക് വലിച്ച് ഫോൺ തുറക്കുക.",
+        "en": "Swipe up on the lock screen to open the phone."
+      },
+      "image": "images/l5-restart-phone/step8.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 53.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "വളരെ നല്ലത്, {address}. ആഴ്ചയിൽ ഒരിക്കൽ റീസ്റ്റാർട്ട് ചെയ്യുക.",
+        "en": "Well done, {address}. Try a restart once a week."
+      }
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "l5-battery-saver",
+  "level": 5,
+  "module": "care",
+  "order": 4,
+  "type": "guide",
+  "title": {
+    "ml": "ബാറ്ററി ലാഭിക്കാം",
+    "en": "Save battery"
+  },
+  "summary": {
+    "ml": "{address}, ബാറ്ററി ദിവസം മുഴുവൻ നിൽക്കാൻ ചെയ്യാം.",
+    "en": "{address}, make the battery last longer through the day."
+  },
+  "icon": "battery_saver",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ബാറ്ററി കൂടുതൽ നേരം നിൽക്കാൻ സഹായിക്കാം.",
+        "en": "Hello {address}! Let us help your battery last longer."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Settings\" ആപ്പ് തുറക്കുക.",
+        "en": "Open the \"Settings\" app."
+      },
+      "image": "images/l5-battery-saver/step3.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 53.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Battery\" അമർത്തുക. ചാർജ് നിലയും പട്ടികയും കാണും.",
+        "en": "Tap \"Battery\". You see the charge level and a list."
+      },
+      "image": "images/l5-battery-saver/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Battery Saver\" അമർത്തുക. സ്വിച്ച് പേജ് തുറക്കും.",
+        "en": "Tap \"Battery Saver\". A switch page opens."
+      },
+      "image": "images/l5-battery-saver/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 45.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Use Battery Saver\" ഓണാക്കുക. മുകളിലെ ബാർ ഓറഞ്ച് ആകും.",
+        "en": "Turn on \"Use Battery Saver\". The top bar turns orange."
+      },
+      "image": "images/l5-battery-saver/step6.svg",
+      "mark": {
+        "x": 64.5,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "ബാറ്ററി സേവർ പശ്ചാത്തല ജോലികൾ കുറയ്ക്കും, അതിനാൽ ചാർജ് നിൽക്കും.",
+        "en": "Battery Saver slows background work, so the charge lasts longer."
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിൽ നിന്ന് താഴേക്ക് വലിക്കുക. ബ്രൈറ്റ്നസ് സ്ലൈഡർ അല്പം താഴ്ത്തുക.",
+        "en": "Swipe down from the top. Drag the brightness slider a little lower."
+      },
+      "image": "images/l5-battery-saver/step7.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 44.3,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "തെളിച്ചം കൂടിയ സ്ക്രീൻ ബാറ്ററി ഏറ്റവും കൂടുതൽ എടുക്കും.",
+        "en": "A bright screen uses the most battery."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഉപയോഗിക്കാത്ത ആപ്പുകൾ Recents ബട്ടൺ വഴി അടയ്ക്കുക.",
+        "en": "Close apps you are not using from the Recents button."
+      }
+    },
+    {
+      "text": {
+        "ml": "വളരെ നല്ലത്, {address}. എല്ലാ രാത്രിയും ഫോൺ ചാർജ് ചെയ്യുക.",
+        "en": "Well done, {address}. Charge the phone every night."
+      }
+    }
+  ]
+}

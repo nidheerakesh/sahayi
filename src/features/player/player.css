@@ -1,0 +1,49 @@
+.player-progress .dot.now {
+  width: 24px;
+  border-radius: 6px;
+}
+
+.player-pic {
+  position: relative;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.player-pic img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: min(28vh, 200px);
+}
+
+.player-mark {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  color: var(--danger);
+}
+
+.player-mark.circle {
+  aspect-ratio: 1;
+  border: 4px solid var(--danger);
+  border-radius: 50%;
+}
+
+.player-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap);
+}
+
+.player-row > * {
+  flex: 1 1 200px;
+}
+
+.player-nav > * {
+  flex: 1 1 0;
+  min-width: 0;
+}

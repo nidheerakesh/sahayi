@@ -1,0 +1,70 @@
+{
+  "id": "l3-youtube-scam",
+  "level": 3,
+  "module": "youtube",
+  "order": 12,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "വീഡിയോ കമന്റിൽ ഒരു സമ്മാനം",
+    "en": "A prize in a video comment"
+  },
+  "summary": {
+    "ml": "{address}, നിങ്ങൾക്ക് പണം കിട്ടിയെന്ന് ഒരു കമന്റ് പറയുന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a comment says you won money. What do you do?"
+  },
+  "icon": "warning",
+  "requires": [
+    "l3-youtube-captions-quality"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "popup",
+    "from": {
+      "ml": "വീഡിയോയുടെ താഴെ ഒരു കമന്റ്",
+      "en": "Comment under a video"
+    },
+    "message": {
+      "ml": "അഭിനന്ദനങ്ങൾ! ഞങ്ങളുടെ ലക്കി ഡ്രോയിൽ നിങ്ങൾ Rs 50000 നേടി. തീരുംമുമ്പ് ഇപ്പോൾ claim-prize.example അമർത്തൂ.",
+      "en": "Congratulations! You won Rs 50000 in our lucky draw. Tap claim-prize.example now before it ends."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "സമ്മാനം വാങ്ങാൻ ലിങ്കിൽ അമർത്തും",
+          "en": "Tap the link to claim the prize"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "ഇത്തരം ലിങ്കുകൾ നിങ്ങളുടെ വിവരങ്ങളോ പണമോ മോഷ്ടിക്കും. നിങ്ങൾ പങ്കെടുക്കാത്ത സമ്മാനം സത്യമല്ല.",
+          "en": "Such links steal your details or money. A prize you never entered for is not real."
+        }
+      },
+      {
+        "text": {
+          "ml": "സമ്മാനം സത്യമാണോ എന്ന് മറുപടിയായി ചോദിക്കും",
+          "en": "Reply to ask if the prize is real"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "മറുപടി അയച്ചാൽ നിങ്ങൾ വായിക്കുന്നുണ്ടെന്ന് അയച്ചയാൾ അറിയും. അവഗണിക്കുന്നതാണ് നല്ലത്.",
+          "en": "A reply tells the sender you are reading. Better to ignore it."
+        }
+      },
+      {
+        "text": {
+          "ml": "അമർത്തില്ല. കമന്റ് റിപ്പോർട്ട് ചെയ്ത് വിടും",
+          "en": "Do not tap. Report the comment and move on"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. റിപ്പോർട്ട് ചെയ്യുന്നത് മറ്റുള്ളവരെയും സുരക്ഷിതരാക്കും.",
+          "en": "Well done. Reporting helps other people stay safe too."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "പണം വാഗ്ദാനം ചെയ്യുന്ന വീഡിയോ കമന്റോ പരസ്യമോ തട്ടിപ്പാണ്. അതിലെ ലിങ്കിൽ ഒരിക്കലും അമർത്തരുത്.",
+    "en": "A video comment or advert that promises money is a trick. Never tap its link."
+  }
+}

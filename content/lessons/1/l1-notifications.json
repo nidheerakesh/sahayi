@@ -1,0 +1,117 @@
+{
+  "id": "l1-notifications",
+  "level": 1,
+  "module": "navigation",
+  "order": 7,
+  "type": "guide",
+  "title": {
+    "ml": "അറിയിപ്പുകളും ക്വിക്ക് സെറ്റിംഗ്സും",
+    "en": "Notifications and quick settings"
+  },
+  "summary": {
+    "ml": "{address}, മുകളിൽ നിന്ന് താഴേക്ക് നീക്കിയാൽ അറിയിപ്പുകൾ കാണാം.",
+    "en": "{address}, slide down from the top to see your notifications."
+  },
+  "icon": "notifications",
+  "requires": [
+    "l1-home-back-recents"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ഫോൺ കാണിക്കുന്ന അറിയിപ്പുകൾ നോക്കാം.",
+        "en": "Hello {address}! Let us see the messages your phone shows you."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "സ്ക്രീനിന്റെ ഏറ്റവും മുകളിലെ അറ്റത്ത് ഒരു വിരൽ വയ്ക്കുക.",
+        "en": "Put one finger at the very top edge of the screen."
+      },
+      "image": "images/l1-notifications/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 9.0,
+        "kind": "circle",
+        "r": 6.0
+      }
+    },
+    {
+      "text": {
+        "ml": "വിരൽ പതുക്കെ താഴേക്ക് നീക്കുക. അറിയിപ്പ് പാനൽ തുറക്കും.",
+        "en": "Slide your finger down slowly. The notification panel opens."
+      },
+      "image": "images/l1-notifications/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 50.0,
+        "kind": "arrow"
+      },
+      "why": {
+        "ml": "മിസ്ഡ് കോൾ പോലെ ആപ്പുകളിൽ നിന്നുള്ള ചെറിയ സന്ദേശങ്ങളാണ് അറിയിപ്പുകൾ.",
+        "en": "Notifications are small messages from apps, like missed calls."
+      }
+    },
+    {
+      "text": {
+        "ml": "അറിയിപ്പുകൾ നോക്കുക. ഓരോന്നും ഓരോ ആപ്പിൽ നിന്നുള്ള സന്ദേശമാണ്.",
+        "en": "Look at the notifications. Each one is a message from one app."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരിക്കൽക്കൂടി താഴേക്ക് നീക്കുക. ക്വിക്ക് സെറ്റിംഗ്സ് എന്ന വൃത്താകൃതിയിലുള്ള ബട്ടണുകൾ വരും.",
+        "en": "Slide down once more. Round buttons called quick settings appear."
+      },
+      "image": "images/l1-notifications/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 30.0,
+        "kind": "circle",
+        "r": 20.0
+      },
+      "why": {
+        "ml": "ക്വിക്ക് സെറ്റിംഗ്സ് കുറുക്കുവഴികളാണ്. തൊട്ടാൽ ഒരു സൗകര്യം ഓണോ ഓഫോ ആകും.",
+        "en": "Quick settings are shortcuts. Tapping one turns a feature on or off."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Wi-Fi\" ബട്ടൺ കണ്ടെത്തുക. നീല നിറം എന്നാൽ ഓൺ. ഇപ്പോൾ നോക്കിയാൽ മാത്രം മതി.",
+        "en": "Find the \"Wi-Fi\" button. Blue means it is on. Only look for now."
+      },
+      "image": "images/l1-notifications/step7.svg",
+      "mark": {
+        "x": 41.0,
+        "y": 23.3,
+        "kind": "circle",
+        "r": 7.0
+      }
+    },
+    {
+      "text": {
+        "ml": "പാനലിൽ നിന്ന് വിരൽ മുകളിലേക്ക് നീക്കുക. പാനൽ അടയും.",
+        "en": "Slide your finger up from the panel. The panel closes."
+      },
+      "image": "images/l1-notifications/step8.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 13.3,
+        "kind": "arrow"
+      }
+    },
+    {
+      "text": {
+        "ml": "പാനൽ അടഞ്ഞില്ലെങ്കിൽ Back അമർത്തുക. അത് അടയും.",
+        "en": "If the panel stays open, press Back. It will close."
+      }
+    }
+  ]
+}

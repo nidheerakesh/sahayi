@@ -1,0 +1,102 @@
+{
+  "id": "l4-upi-what-is",
+  "level": 4,
+  "module": "upi",
+  "order": 1,
+  "type": "guide",
+  "title": {
+    "ml": "എന്താണ് UPI?",
+    "en": "What is UPI?"
+  },
+  "summary": {
+    "ml": "{address}, ഫോൺ വഴി ബാങ്കിൽ നിന്ന് പണം അയയ്ക്കുന്ന വഴിയാണ് UPI.",
+    "en": "{address}, UPI sends money from your bank using the phone."
+  },
+  "icon": "account_balance_wallet",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ഫോൺ ഉപയോഗിച്ച് ബാങ്കിൽ നിന്ന് പണം അയയ്ക്കുന്ന വഴിയാണ് UPI.",
+        "en": "Hello {address}! UPI sends money from your bank account using your phone."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഹോം സ്ക്രീനിൽ പേയ്മെന്റ് ആപ്പ് കണ്ടെത്തുക. ഏതാണെന്ന് കുടുംബം കാണിച്ചുതരും.",
+        "en": "Find your payment app on the Home screen. Family can show you which one."
+      },
+      "image": "images/l4-upi-what-is/step3.svg",
+      "mark": {
+        "x": 52,
+        "y": 29,
+        "r": 8,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ആപ്പ് ഐക്കണിൽ തൊടുക. തെളിഞ്ഞ പ്രധാന സ്ക്രീൻ തുറക്കും.",
+        "en": "Tap the app icon. A bright main screen opens."
+      },
+      "image": "images/l4-upi-what-is/step4.svg",
+      "mark": {
+        "x": 50,
+        "y": 11.7,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ചതുരത്തിലുള്ള Scan ബട്ടൺ നോക്കുക. QR കോഡ് ഒരു ചെറിയ കറുപ്പും വെളുപ്പും ചിത്രമാണ്.",
+        "en": "See the square Scan button. A QR code is a small black and white square picture."
+      },
+      "image": "images/l4-upi-what-is/step5.svg",
+      "mark": {
+        "x": 50,
+        "y": 26.7,
+        "r": 10,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഓരോ പേയ്മെന്റിനും രഹസ്യ PIN വേണം. അത് നിങ്ങൾക്ക് മാത്രം അറിയാം. ആരോടും പറയരുത്.",
+        "en": "Every payment needs your secret PIN. Only you know it. Never tell anyone."
+      },
+      "why": {
+        "ml": "PIN നിങ്ങളുടെ ബാങ്ക് പണത്തിന്റെ താക്കോലാണ്. യഥാർത്ഥ ബാങ്ക് ഒരിക്കലും ചോദിക്കില്ല.",
+        "en": "A PIN is the key to your bank money. A real bank never asks for it."
+      }
+    },
+    {
+      "text": {
+        "ml": "പണം സ്വീകരിക്കാൻ ഒരിക്കലും PIN നൽകേണ്ടതില്ല. അയയ്ക്കാൻ മാത്രം മതി.",
+        "en": "You never enter your PIN to receive money. Only to send."
+      },
+      "why": {
+        "ml": "പണം സ്വീകരിക്കാൻ PIN ചോദിച്ചാൽ അത് തട്ടിപ്പാണ്.",
+        "en": "If a screen asks for the PIN to receive money, it is a trick."
+      }
+    },
+    {
+      "text": {
+        "ml": "വിശ്വസ്തനായ കുടുംബാംഗത്തിന് Rs 1 മാത്രം അയച്ച് നമ്മൾ പഠിക്കും.",
+        "en": "We will practise with only Rs 1, sent to a trusted family member."
+      }
+    },
+    {
+      "text": {
+        "ml": "വളരെ നല്ലത്, {address}. ഇവിടെ പണമൊന്നും പോയിട്ടില്ല. Home അമർത്തുക.",
+        "en": "Well done, {address}. Nothing here moved any money. Press Home."
+      }
+    }
+  ]
+}

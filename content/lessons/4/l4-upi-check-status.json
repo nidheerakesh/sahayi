@@ -1,0 +1,115 @@
+{
+  "id": "l4-upi-check-status",
+  "level": 4,
+  "module": "upi",
+  "order": 4,
+  "type": "guide",
+  "title": {
+    "ml": "പേയ്മെന്റ് പോയോ എന്ന് നോക്കാം",
+    "en": "Check if a payment went through"
+  },
+  "summary": {
+    "ml": "{address}, നിങ്ങളുടെ Rs 1 പേയ്മെന്റ് പൂർത്തിയായോ എന്ന് നോക്കാം.",
+    "en": "{address}, see if your Rs 1 payment is done, waiting or failed."
+  },
+  "icon": "receipt_long",
+  "requires": [
+    "l4-upi-pay-contact"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! നിങ്ങൾ അയച്ച Rs 1 പേയ്മെന്റ് നോക്കാം.",
+        "en": "Hello {address}! Let us check the Rs 1 payment you made."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഹോം സ്ക്രീനിലെ പേയ്മെന്റ് ആപ്പ് ഐക്കണിൽ തൊടുക. പ്രധാന സ്ക്രീൻ തുറക്കും.",
+        "en": "Tap your payment app icon on the Home screen. The main screen opens."
+      },
+      "image": "images/l4-upi-check-status/step3.svg",
+      "mark": {
+        "x": 52,
+        "y": 29,
+        "r": 8,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "\"History\" അമർത്തുക. നിങ്ങളുടെ പേയ്മെന്റുകളുടെ പട്ടിക തുറക്കും.",
+        "en": "Tap \"History\". A list of your payments opens."
+      },
+      "image": "images/l4-upi-check-status/step4.svg",
+      "mark": {
+        "x": 62,
+        "y": 46.7,
+        "r": 9,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "പട്ടികയുടെ മുകളിൽ Rs 1 പേയ്മെന്റ് കണ്ടെത്തുക.",
+        "en": "Find the Rs 1 payment at the top of the list."
+      },
+      "image": "images/l4-upi-check-status/step5.svg",
+      "mark": {
+        "x": 50,
+        "y": 24.3,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "അതിനടുത്തുള്ള വാക്ക് വായിക്കുക. Success എന്നാൽ പണം പോയി.",
+        "en": "Read the word beside it. Success means it went through."
+      },
+      "image": "images/l4-upi-check-status/step6.svg",
+      "mark": {
+        "x": 37,
+        "y": 24.3,
+        "r": 8,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "Pending എന്നാൽ കാത്തിരിക്കുക. വീണ്ടും അയയ്ക്കരുത്. കുറച്ച് കഴിഞ്ഞ് നോക്കുക.",
+        "en": "Pending means wait. Do not pay again. Check later."
+      },
+      "why": {
+        "ml": "വീണ്ടും അയച്ചാൽ പണം രണ്ടുതവണ പോകാം.",
+        "en": "Paying again can send the money twice."
+      }
+    },
+    {
+      "text": {
+        "ml": "Failed എന്നാൽ പൂർത്തിയായില്ല. വീണ്ടും ശ്രമിക്കും മുമ്പ് കുടുംബത്തോട് ചോദിക്കുക.",
+        "en": "Failed means it did not complete. Ask family before trying again."
+      }
+    },
+    {
+      "text": {
+        "ml": "വിവരങ്ങൾ കാണാൻ പേയ്മെന്റിൽ തൊടുക. കിട്ടിയോ എന്ന് കുടുംബാംഗത്തോട് ചോദിക്കുക.",
+        "en": "Tap the payment to see details. Ask your family member if they got it."
+      },
+      "image": "images/l4-upi-check-status/step9.svg",
+      "mark": {
+        "x": 50,
+        "y": 23.3,
+        "r": 14,
+        "kind": "circle"
+      }
+    }
+  ]
+}

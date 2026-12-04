@@ -1,0 +1,129 @@
+{
+  "id": "l5-permissions-review",
+  "level": 5,
+  "module": "privacy",
+  "order": 13,
+  "type": "guide",
+  "title": {
+    "ml": "ആപ്പ് അനുമതികൾ പരിശോധിക്കാം",
+    "en": "Check app permissions"
+  },
+  "summary": {
+    "ml": "{address}, ഏതൊക്കെ ആപ്പുകൾക്ക് ക്യാമറയും ലൊക്കേഷനും ഉപയോഗിക്കാം എന്ന് നോക്കാം.",
+    "en": "{address}, see which apps can use your camera and location."
+  },
+  "icon": "privacy_tip",
+  "requires": [
+    "l5-spot-fake-apps"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! ആപ്പുകൾ ക്യാമറ പോലുള്ളവ ഉപയോഗിക്കാൻ അനുമതി ചോദിക്കും. നോക്കാം.",
+        "en": "Hello {address}! Apps ask permission to use your camera and more. Let us look."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Settings\" ആപ്പ് തുറക്കുക.",
+        "en": "Open the \"Settings\" app."
+      },
+      "image": "images/l5-permissions-review/step3.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 53.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Security & privacy\" അമർത്തുക. പട്ടിക തുറക്കും.",
+        "en": "Tap \"Security & privacy\". A list opens."
+      },
+      "image": "images/l5-permissions-review/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 56.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Privacy\" അമർത്തുക. ചെറിയ പട്ടിക തുറക്കും.",
+        "en": "Tap \"Privacy\". A shorter list opens."
+      },
+      "image": "images/l5-permissions-review/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 45.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Permission manager\" അമർത്തുക. ക്യാമറ, ലൊക്കേഷൻ പോലുള്ള വിഭാഗങ്ങൾ കാണും.",
+        "en": "Tap \"Permission manager\". Groups like Camera and Location appear."
+      },
+      "image": "images/l5-permissions-review/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 45.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Camera\" അമർത്തുക. ക്യാമറ ഉപയോഗിക്കാവുന്ന ആപ്പുകളുടെ പട്ടിക കാണും.",
+        "en": "Tap \"Camera\". It lists apps that can use the camera."
+      },
+      "image": "images/l5-permissions-review/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "ടോർച്ച് അല്ലെങ്കിൽ ഗെയിം ആപ്പിന് ക്യാമറ വേണ്ട കാര്യമില്ല.",
+        "en": "A torch or game app has no reason to use your camera."
+      }
+    },
+    {
+      "text": {
+        "ml": "ആവശ്യമില്ലാത്ത ആപ്പിൽ അമർത്തുക. \"Don't allow\" തിരഞ്ഞെടുക്കുക.",
+        "en": "Tap an app that should not have it. Choose \"Don't allow\"."
+      },
+      "image": "images/l5-permissions-review/step8.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "Back അമർത്തി \"Location\" ഇതേ പോലെ നോക്കുക.",
+        "en": "Press Back and check \"Location\" the same way."
+      },
+      "image": "images/l5-permissions-review/step9.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 34.0,
+        "kind": "circle",
+        "r": 8
+      }
+    }
+  ]
+}

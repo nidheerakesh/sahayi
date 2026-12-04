@@ -1,0 +1,120 @@
+{
+  "id": "l2-gmail-read",
+  "level": 2,
+  "module": "gmail",
+  "order": 14,
+  "type": "guide",
+  "title": {
+    "ml": "ഒരു ഇമെയിൽ വായിക്കുക",
+    "en": "Read an email"
+  },
+  "summary": {
+    "ml": "{address}, ഇൻബോക്സ് തുറന്ന് ഒരു ഇമെയിൽ വായിക്കാം.",
+    "en": "{address}, open your inbox and read an email."
+  },
+  "icon": "mail",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, Gmail എന്ന ആപ്പ് കണ്ടുപിടിക്കുക. അതിൽ ഒരു കവർ ചിത്രം കാണാം.",
+        "en": "{address}, find the app called Gmail. It shows an envelope."
+      },
+      "image": "images/l2-gmail-read/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 41.7,
+        "r": 15,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "കവർ ഐക്കണിൽ അമർത്തുക. ഇമെയിലുകളുടെ പട്ടികയുള്ള ഇൻബോക്സ് തുറക്കും.",
+        "en": "Tap the envelope icon. Your inbox opens with a list of emails."
+      },
+      "image": "images/l2-gmail-read/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 41.7,
+        "r": 15,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഓരോ വരിയിലും അയച്ച ആളെ കാണാം. കട്ടിയിലുള്ള വരികൾ വായിക്കാത്തവയാണ്.",
+        "en": "Each row shows who sent it. Bold rows are not read yet."
+      },
+      "image": "images/l2-gmail-read/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 20.6,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ആ ഇമെയിൽ തുറക്കാൻ ഒരു വരിയിൽ അമർത്തുക.",
+        "en": "Tap a row to open that email."
+      },
+      "image": "images/l2-gmail-read/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 20.6,
+        "r": 39,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ബാക്കി വായിക്കാൻ വിരൽ സ്ക്രീനിൽ മുകളിലേക്ക് നീക്കുക.",
+        "en": "Slide your finger up the screen to read the rest."
+      },
+      "image": "images/l2-gmail-read/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 55.6,
+        "r": 29,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലെ അയച്ച ആളുടെ പേര് നോക്കുക. ശരിയാണെന്ന് തോന്നുന്നോ?",
+        "en": "Look at the sender name at the top. Does it look right?"
+      },
+      "image": "images/l2-gmail-read/step7.svg",
+      "mark": {
+        "x": 30.0,
+        "y": 25.6,
+        "r": 19,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "വ്യാജ ഇമെയിലുകൾ പലപ്പോഴും വിചിത്രമായതോ തെറ്റായി എഴുതിയതോ ആയ പേരിൽ നിന്നാണ് വരുന്നത്.",
+        "en": "Fake emails often come from strange or misspelt names."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഇൻബോക്സിലേക്ക് മടങ്ങാൻ Back അമർത്തുക.",
+        "en": "Press Back to return to the inbox."
+      },
+      "image": "images/l2-gmail-read/step8.svg",
+      "mark": {
+        "x": 12.0,
+        "y": 11.1,
+        "r": 10,
+        "kind": "circle"
+      }
+    }
+  ]
+}

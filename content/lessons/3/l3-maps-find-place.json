@@ -1,0 +1,86 @@
+{
+  "id": "l3-maps-find-place",
+  "level": 3,
+  "module": "maps",
+  "order": 13,
+  "type": "guide",
+  "title": {
+    "ml": "മാപ്പിൽ ഒരു സ്ഥലം കണ്ടുപിടിക്കുക",
+    "en": "Find a place on the map"
+  },
+  "summary": {
+    "ml": "{address}, ഒരു കടയോ ആശുപത്രിയോ സ്റ്റേഷനോ തിരഞ്ഞ് അത് എവിടെയെന്ന് കാണാം.",
+    "en": "{address}, look up a shop, a hospital or a station and see where it is."
+  },
+  "icon": "place",
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, ഹോം സ്ക്രീനിൽ നിന്ന് \"Maps\" എന്ന മാപ്പ് ആപ്പ് തുറക്കുക.",
+        "en": "{address}, open the map app named \"Maps\" from the home screen."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലെ സെർച്ച് പെട്ടിയിൽ അമർത്തുക. കീബോർഡ് തുറക്കും.",
+        "en": "Tap the search box at the top. The keyboard opens."
+      },
+      "image": "images/l3-maps-find-place/step3.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 12.7,
+        "r": 30,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഒരു സ്ഥലത്തിന്റെ പേര് ടൈപ്പ് ചെയ്യുക, ഉദാഹരണത്തിന് \"Kottayam railway station\".",
+        "en": "Type a place name, for example \"Kottayam railway station\"."
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴെയുള്ള ലിസ്റ്റിൽ ശരിയായ പേരിൽ അമർത്തുക. സ്ഥലം മാപ്പിൽ കാണാം.",
+        "en": "Tap the matching name in the list below. The place shows on the map."
+      },
+      "image": "images/l3-maps-find-place/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.0,
+        "r": 32,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വിലാസത്തിനും ഫോൺ നമ്പറിനുമായി താഴത്തെ കാർഡ് നോക്കുക.",
+        "en": "Look at the card at the bottom for the address and the phone number."
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോട്ടോകളും തുറക്കുന്ന സമയവും കാണാൻ കാർഡ് മുകളിലേക്ക് വലിക്കുക.",
+        "en": "Drag the card up to see photos and opening hours."
+      },
+      "image": "images/l3-maps-find-place/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 65.7,
+        "r": 20,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "എത്തുമ്പോൾ സ്ഥലം തിരിച്ചറിയാൻ ഫോട്ടോകൾ സഹായിക്കും.",
+        "en": "Photos help you recognise the place when you arrive."
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "l3-translate-camera",
+  "level": 3,
+  "module": "lens",
+  "order": 6,
+  "type": "guide",
+  "title": {
+    "ml": "ക്യാമറ കൊണ്ട് പരിഭാഷ",
+    "en": "Translate with the camera"
+  },
+  "summary": {
+    "ml": "{address}, ക്യാമറ കാണിച്ച് മറ്റൊരു ഭാഷയിലെ ബോർഡോ ലഘുലേഖയോ വായിക്കാം.",
+    "en": "{address}, read a sign or leaflet in another language by pointing the camera."
+  },
+  "icon": "document_scanner",
+  "requires": [
+    "l3-translate-text"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, \"Translate\" ആപ്പ് തുറക്കുക.",
+        "en": "{address}, open the app named \"Translate\"."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "ടെക്സ്റ്റ് പെട്ടിക്ക് താഴെയുള്ള \"Camera\" ബട്ടൺ അമർത്തുക. ക്യാമറ തുറക്കും.",
+        "en": "Tap the \"Camera\" button below the text box. The camera opens."
+      },
+      "image": "images/l3-translate-camera/step3.svg",
+      "mark": {
+        "x": 39.0,
+        "y": 42.7,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ക്യാമറ അച്ചടിച്ച ഒരു ബോർഡിലോ ലഘുലേഖയിലോ പിടിക്കുക.",
+        "en": "Point the camera at a printed sign or leaflet."
+      }
+    },
+    {
+      "text": {
+        "ml": "അനക്കാതെ പിടിക്കുക. വാക്കുകൾ സ്ക്രീനിൽ നിങ്ങളുടെ ഭാഷയിലേക്ക് മാറും.",
+        "en": "Hold steady. The words change into your language on the screen."
+      },
+      "image": "images/l3-translate-camera/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 36.7,
+        "r": 28,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ചിത്രം നിർത്താൻ വൃത്താകൃതിയിലെ ബട്ടൺ അമർത്തുക.",
+        "en": "Tap the round button to freeze the picture."
+      },
+      "image": "images/l3-translate-camera/step6.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 83.3,
+        "r": 12,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "പരിഭാഷ വായിക്കുക. മരുന്നിന്റെ അളവിന് ഫാർമസിസ്റ്റിനോടും ചോദിക്കുക.",
+        "en": "Read the translation. For medicine doses, also ask the pharmacist."
+      },
+      "why": {
+        "ml": "യന്ത്രത്തിന് തെറ്റുപറ്റാം. മരുന്നിന്റെ അളവ് ഒരിക്കലും ഊഹിക്കരുത്.",
+        "en": "A machine can make mistakes. Never guess a dose."
+      }
+    }
+  ]
+}

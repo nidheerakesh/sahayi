@@ -1,0 +1,20 @@
+{
+  "id": "voice-note-to-ravi",
+  "title": { "ml": "Ravi ക്ക് വോയ്സ് നോട്ട് അയയ്ക്കുക", "en": "Send Ravi a voice note" },
+  "app": "messages",
+  "steps": [
+    {
+      "target": "thread-ravi",
+      "hint": { "ml": "\"Ravi\" അമർത്തുക.", "en": "Tap \"Ravi\". The chat opens." }
+    },
+    {
+      "target": "chat-mic",
+      "hint": { "ml": "മൈക്ക് അമർത്തുക. റെക്കോർഡിങ് തുടങ്ങും.", "en": "Tap the mic. Recording starts." }
+    },
+    {
+      "target": "chat-mic",
+      "hint": { "ml": "മൈക്ക് വീണ്ടും അമർത്തുക. വോയ്സ് നോട്ട് അയയ്ക്കും.", "en": "Tap the mic again. The voice note is sent." }
+    }
+  ],
+  "todoReview": true
+}

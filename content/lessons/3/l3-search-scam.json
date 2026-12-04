@@ -1,0 +1,70 @@
+{
+  "id": "l3-search-scam",
+  "level": 3,
+  "module": "search",
+  "order": 3,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "സെർച്ചിൽ കണ്ട ഹെൽപ്പ്ലൈൻ നമ്പർ",
+    "en": "A helpline number in search"
+  },
+  "summary": {
+    "ml": "{address}, ബാങ്കിന്റെ ഹെൽപ്പ്ലൈൻ തിരഞ്ഞപ്പോൾ ഒരു നമ്പർ ഒന്നാമതായി കണ്ടു.",
+    "en": "{address}, you searched for your bank's helpline. A number tops the list."
+  },
+  "icon": "warning",
+  "requires": [
+    "l3-voice-search"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "popup",
+    "from": {
+      "ml": "സെർച്ച് ഫലം: ബാങ്ക് കസ്റ്റമർ കെയർ (90000 00000)",
+      "en": "Search result: Bank Customer Care (90000 00000)"
+    },
+    "message": {
+      "ml": "ബാങ്ക് കസ്റ്റമർ കെയർ ഹെൽപ്പ്ലൈൻ. ഇപ്പോൾ 90000 00000 വിളിക്കൂ. നിങ്ങളുടെ കാർഡ് പ്രശ്നം ഞങ്ങൾ ഉടൻ തീർക്കും.",
+      "en": "Bank Customer Care Helpline. Call 90000 00000 now. Our agent will fix your card problem at once."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "ഫലങ്ങളിൽ ഏറ്റവും മുകളിലെ നമ്പറിൽ വിളിക്കും",
+          "en": "Call the number at the top of the results"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "പണം കൊടുത്ത് ആർക്കും വ്യാജ നമ്പർ മുകളിൽ വയ്ക്കാം. ദയവായി വിളിക്കരുത്.",
+          "en": "Anyone can pay to put a fake number at the top. Please do not call it."
+        }
+      },
+      {
+        "text": {
+          "ml": "കാർഡിൽ അച്ചടിച്ച നമ്പറോ ബാങ്കിന്റെ സ്വന്തം ആപ്പിലെ നമ്പറോ ഉപയോഗിക്കും",
+          "en": "Use the number printed on my card or in the bank's own app"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. ആ നമ്പറുകൾ സത്യമാണ്. സംശയമുണ്ടെങ്കിൽ കുടുംബത്തോട് ചോദിക്കുക.",
+          "en": "Well done. Those numbers are real. Ask family if you are unsure."
+        }
+      },
+      {
+        "text": {
+          "ml": "വിളിച്ച് സഹായിക്കാൻ കാർഡ് വിവരങ്ങൾ ഏജന്റിനോട് പറയും",
+          "en": "Call and tell the agent my card details so they can help"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "യഥാർത്ഥ ബാങ്ക് ജീവനക്കാർക്ക് കാർഡ് വിവരങ്ങൾ വായിച്ചുകേൾക്കേണ്ട. ചോദിക്കുന്നയാൾ കള്ളനാണ്.",
+          "en": "Real bank staff never need you to read out card details. A caller who asks is a thief."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "Google തിരച്ചിലിലെ നമ്പർ വ്യാജമാകാം. കാർഡിലെയോ ഔദ്യോഗിക ആപ്പിലെയോ നമ്പർ ഉപയോഗിക്കുക.",
+    "en": "A number from Google search can be fake. Use the number on your card or in the official app."
+  }
+}

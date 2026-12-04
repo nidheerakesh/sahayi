@@ -1,0 +1,103 @@
+{
+  "id": "l1-make-call",
+  "level": 1,
+  "module": "calls",
+  "order": 12,
+  "type": "guide",
+  "title": {
+    "ml": "വീട്ടുകാരെ വിളിക്കുക",
+    "en": "Call a family member"
+  },
+  "summary": {
+    "ml": "{address}, കുറച്ച് അമർത്തലുകൾ കൊണ്ട് പ്രിയപ്പെട്ടവരെ വിളിക്കാം.",
+    "en": "{address}, call someone you love in a few touches."
+  },
+  "icon": "call",
+  "requires": [
+    "l1-voice-typing-ml"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, പച്ച നിറത്തിലുള്ള \"Phone\" ആപ്പ് തുറക്കുക.",
+        "en": "{address}, open the green \"Phone\" app."
+      },
+      "image": "images/l1-make-call/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 21.7,
+        "r": 16,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "സ്ക്രീനിന്റെ താഴെയുള്ള \"Contacts\" അമർത്തുക.",
+        "en": "Tap \"Contacts\" at the bottom of the screen."
+      },
+      "image": "images/l1-make-call/step3.svg",
+      "mark": {
+        "x": 70.0,
+        "y": 88.3,
+        "r": 20,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "വീട്ടിലെ ഒരാളുടെ പേരിൽ അമർത്തുക.",
+        "en": "Tap the name of a family member."
+      },
+      "image": "images/l1-make-call/step4.svg",
+      "mark": {
+        "x": 40.0,
+        "y": 21.4,
+        "r": 20,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "പച്ച \"Call\" ബട്ടണിൽ അമർത്തുക. മണി അടിക്കുന്നത് കേൾക്കാം.",
+        "en": "Tap the green \"Call\" button. You hear ringing."
+      },
+      "image": "images/l1-make-call/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 52.8,
+        "r": 22,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "ഫോൺ ചെവിയോട് ചേർത്തുപിടിക്കുക. അവർ എടുക്കുമ്പോൾ ഹലോ പറയുക.",
+        "en": "Hold the phone to your ear. Say hello when they answer."
+      }
+    },
+    {
+      "text": {
+        "ml": "സംസാരം കഴിഞ്ഞാൽ ചുവന്ന \"End call\" ബട്ടണിൽ അമർത്തുക.",
+        "en": "When you finish, tap the red \"End call\" button."
+      },
+      "image": "images/l1-make-call/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 77.8,
+        "r": 22,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "കോൾ അവസാനിപ്പിക്കാൻ ചെലവൊന്നുമില്ല.",
+        "en": "Hanging up does not cost anything."
+      }
+    }
+  ]
+}

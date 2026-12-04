@@ -1,0 +1,70 @@
+{
+  "id": "l2-whatsapp-scam",
+  "level": 2,
+  "module": "whatsapp",
+  "order": 11,
+  "type": "safety-scenario",
+  "title": {
+    "ml": "പുതിയ നമ്പറിൽ നിന്നൊരു സന്ദേശം",
+    "en": "A message from a new number"
+  },
+  "summary": {
+    "ml": "{address}, ഒരു അപരിചിതൻ കുടുംബാംഗമാണെന്ന് എഴുതുന്നു. എന്ത് ചെയ്യും?",
+    "en": "{address}, a stranger writes that they are family. What do you do?"
+  },
+  "icon": "warning",
+  "requires": [
+    "l2-whatsapp-share-screen"
+  ],
+  "todoReview": true,
+  "scenario": {
+    "kind": "whatsapp",
+    "from": {
+      "ml": "അറിയാത്ത നമ്പർ (+91 90000 00000)",
+      "en": "Unknown number (+91 90000 00000)"
+    },
+    "message": {
+      "ml": "ഹായ് {address}, എന്റെ ഫോൺ നഷ്ടപ്പെട്ടു. ഇത് എന്റെ പുതിയ നമ്പറാണ്. ദയവായി ഇപ്പോൾ Rs 5000 അയയ്ക്കൂ, പിന്നെ വിശദീകരിക്കാം.",
+      "en": "Hi {address}, I lost my phone. This is my new number. Please send Rs 5000 now, I will explain later."
+    },
+    "choices": [
+      {
+        "text": {
+          "ml": "അവർ കുഴപ്പത്തിലാണെന്ന് തോന്നുന്നു, പണം അയയ്ക്കും",
+          "en": "Send the money, they sound in trouble"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "സഹായിക്കാൻ തോന്നുന്നത് നല്ലതാണ്, പക്ഷേ ഇതൊരു സാധാരണ തട്ടിപ്പാണ്. ദയവായി പണം അയയ്ക്കരുത്.",
+          "en": "It is kind to want to help, but this is a common trick. Please do not send money."
+        }
+      },
+      {
+        "text": {
+          "ml": "എന്റെ കൈവശമുള്ള പഴയ നമ്പറിൽ കുടുംബാംഗത്തെ വിളിക്കും",
+          "en": "Call my family member on the old number I already have"
+        },
+        "correct": true,
+        "feedback": {
+          "ml": "വളരെ നല്ലത്. സേവ് ചെയ്ത നമ്പറിൽ വിളിച്ചാൽ സത്യം അറിയാം. പിന്നെ പുതിയ നമ്പർ ബ്ലോക്ക് ചെയ്യുക.",
+          "en": "Well done. A call to the saved number shows the truth. Then block the new number."
+        }
+      },
+      {
+        "text": {
+          "ml": "മറുപടി അയച്ച് അവരുടെ ബാങ്ക് വിവരങ്ങൾ ചോദിക്കും",
+          "en": "Reply and ask for their bank details"
+        },
+        "correct": false,
+        "feedback": {
+          "ml": "അപരിചിതൻ നിങ്ങളോട് സംസാരിച്ചുകൊണ്ടിരിക്കാൻ ഇത് ഇടയാക്കും. മറുപടി അയയ്ക്കാതിരിക്കുന്നതാണ് നല്ലത്.",
+          "en": "That keeps the stranger talking to you. Better not to reply at all."
+        }
+      }
+    ]
+  },
+  "rule": {
+    "ml": "പുതിയ നമ്പറിൽ നിന്ന് പണം ചോദിച്ചാൽ, പഴയ നമ്പറിൽ കുടുംബം ഉറപ്പിക്കുന്നതുവരെ അത് തട്ടിപ്പാണ്.",
+    "en": "A new number asking for money is a scam until family confirms on the old number."
+  }
+}

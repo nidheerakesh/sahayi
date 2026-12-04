@@ -1,0 +1,16 @@
+{
+  "id": "scan-qr-practice",
+  "title": { "ml": "QR സ്കാൻ ചെയ്യാൻ പരിശീലിക്കുക", "en": "Practise scanning a QR" },
+  "app": "pay",
+  "steps": [
+    {
+      "target": "pay-scan",
+      "hint": { "ml": "\"Scan QR\" അമർത്തുക. ഇത് പരിശീലനം, ഒന്നും സ്കാൻ ആകില്ല.", "en": "Tap \"Scan QR\". Practice only, nothing is scanned." }
+    },
+    {
+      "target": "pay-scan",
+      "hint": { "ml": "\"Scan QR\" വീണ്ടും അമർത്തുക. സ്കാനർ അടയും.", "en": "Tap \"Scan QR\" again. The scanner closes." }
+    }
+  ],
+  "todoReview": true
+}

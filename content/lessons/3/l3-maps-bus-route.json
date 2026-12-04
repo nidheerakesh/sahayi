@@ -1,0 +1,99 @@
+{
+  "id": "l3-maps-bus-route",
+  "level": 3,
+  "module": "maps",
+  "order": 14,
+  "type": "guide",
+  "title": {
+    "ml": "കോട്ടയത്തേക്കുള്ള ബസ് കണ്ടുപിടിക്കുക",
+    "en": "Find a bus to Kottayam"
+  },
+  "summary": {
+    "ml": "{address}, ഏത് ബസിൽ പോകണമെന്നും എപ്പോൾ പുറപ്പെടുമെന്നും കാണാം.",
+    "en": "{address}, see which bus to take and when it leaves."
+  },
+  "icon": "directions_bus",
+  "requires": [
+    "l3-maps-find-place"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, \"Maps\" എന്ന മാപ്പ് ആപ്പ് തുറക്കുക.",
+        "en": "{address}, open the map app named \"Maps\"."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലെ സെർച്ച് പെട്ടിയിൽ \"Kottayam bus stand\" ടൈപ്പ് ചെയ്യുക.",
+        "en": "Type \"Kottayam bus stand\" in the search box at the top."
+      }
+    },
+    {
+      "text": {
+        "ml": "താഴെയുള്ള ലിസ്റ്റിൽ ശരിയായ പേരിൽ അമർത്തുക.",
+        "en": "Tap the matching name in the list below."
+      }
+    },
+    {
+      "text": {
+        "ml": "കാർഡിലെ \"Directions\" ബട്ടൺ അമർത്തുക.",
+        "en": "Tap the \"Directions\" button on the card."
+      },
+      "image": "images/l3-maps-bus-route/step5.svg",
+      "mark": {
+        "x": 40.0,
+        "y": 78.3,
+        "r": 16,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മുകളിലെ ചെറിയ ബസ് ചിഹ്നത്തിൽ അമർത്തുക. ബസ് റൂട്ടുകൾ വരും.",
+        "en": "Tap the small bus icon at the top. Bus routes appear."
+      },
+      "image": "images/l3-maps-bus-route/step6.svg",
+      "mark": {
+        "x": 55.0,
+        "y": 16.7,
+        "r": 10,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "കാർ, നടത്തം, ബസ് എന്നിവയ്ക്ക് വേറെ ചിഹ്നങ്ങളാണ്. ബസിനാണ് സമയക്രമം കാണിക്കുക.",
+        "en": "Car, walk and bus have separate icons. Only bus shows timetables."
+      }
+    },
+    {
+      "text": {
+        "ml": "ബസ് നമ്പറും പുറപ്പെടുന്ന സമയവും കാണാൻ ആദ്യ റൂട്ടിൽ അമർത്തുക.",
+        "en": "Tap the first route to see the bus number and leaving time."
+      },
+      "image": "images/l3-maps-bus-route/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 32.3,
+        "r": 30,
+        "kind": "circle"
+      },
+      "why": {
+        "ml": "ചെറിയ സ്വകാര്യ ബസുകൾ ലിസ്റ്റിൽ ഉണ്ടാകണമെന്നില്ല, സ്റ്റാൻഡിലും ചോദിക്കുക.",
+        "en": "Small private buses may not be listed, so ask at the stand too."
+      }
+    },
+    {
+      "text": {
+        "ml": "ബസ് കടന്നുപോകുന്ന സ്റ്റോപ്പുകൾ കാണാൻ താഴേക്ക് സ്ക്രോൾ ചെയ്യുക.",
+        "en": "Scroll down to see the stops where the bus passes."
+      }
+    }
+  ]
+}

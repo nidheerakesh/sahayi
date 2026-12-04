@@ -1,0 +1,126 @@
+{
+  "id": "l5-accessibility-settings",
+  "level": 5,
+  "module": "privacy",
+  "order": 14,
+  "type": "guide",
+  "title": {
+    "ml": "വലിയ അക്ഷരങ്ങളും എളുപ്പ വായനയും",
+    "en": "Bigger text and easier reading"
+  },
+  "summary": {
+    "ml": "{address}, സ്ക്രീൻ കണ്ണിന് എളുപ്പമാക്കാം.",
+    "en": "{address}, make the screen easier on your eyes."
+  },
+  "icon": "accessibility_new",
+  "requires": [
+    "l5-permissions-review"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "നമസ്കാരം {address}! അക്ഷരങ്ങൾ വലുതും വ്യക്തവുമാക്കാം.",
+        "en": "Hello {address}! Let us make the text bigger and clearer."
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Settings\" ആപ്പ് തുറക്കുക.",
+        "en": "Open the \"Settings\" app."
+      },
+      "image": "images/l5-accessibility-settings/step3.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 53.0,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Accessibility\" അമർത്തുക. എളുപ്പ ഉപയോഗത്തിനുള്ള ഓപ്ഷനുകൾ തുറക്കും.",
+        "en": "Tap \"Accessibility\". The easy-use options open."
+      },
+      "image": "images/l5-accessibility-settings/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 45.3,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Display size and text\" അമർത്തുക. ഒരു സാമ്പിൾ എഴുത്ത് കാണും.",
+        "en": "Tap \"Display size and text\". A sample text appears."
+      },
+      "image": "images/l5-accessibility-settings/step5.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 22.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"Font size\" സ്ലൈഡർ വലത്തേക്ക് വലിക്കുക. അക്ഷരങ്ങൾ വലുതാകും.",
+        "en": "Drag the \"Font size\" slider to the right. The text grows."
+      },
+      "image": "images/l5-accessibility-settings/step6.svg",
+      "mark": {
+        "x": 52.0,
+        "y": 44.3,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "വലിയ അക്ഷരങ്ങൾ വായിക്കാൻ എളുപ്പമാണ്, കണ്ണിന് ബുദ്ധിമുട്ടില്ല.",
+        "en": "Bigger text is easier to read and does not hurt the eyes."
+      }
+    },
+    {
+      "text": {
+        "ml": "Back അമർത്തുക. \"Magnification\" അമർത്തി മൂന്ന് തവണ തൊട്ടാൽ സൂം ചെയ്യാം.",
+        "en": "Press Back. Tap \"Magnification\" to zoom with three quick taps."
+      },
+      "image": "images/l5-accessibility-settings/step7.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 56.7,
+        "kind": "circle",
+        "r": 8
+      }
+    },
+    {
+      "text": {
+        "ml": "\"TalkBack\" ഓണാക്കുന്നതിന് മുൻപ് വീട്ടിലുള്ളവരോട് ചോദിക്കുക. ഇത് സ്ക്രീൻ വായിച്ചു കേൾപ്പിക്കും.",
+        "en": "Ask family before turning on \"TalkBack\". It reads the screen aloud."
+      },
+      "image": "images/l5-accessibility-settings/step8.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 79.3,
+        "kind": "circle",
+        "r": 8
+      },
+      "why": {
+        "ml": "TalkBack ഉള്ളപ്പോൾ ഒരു തൊടൽ കേൾപ്പിക്കും, രണ്ട് തൊടൽ തുറക്കും.",
+        "en": "With TalkBack on, you tap once to hear and twice to open."
+      }
+    },
+    {
+      "text": {
+        "ml": "വളരെ നല്ലത്, {address}. ഇവ എപ്പോൾ വേണമെങ്കിലും മാറ്റാം.",
+        "en": "Well done, {address}. You can change these any time."
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "l3-voice-search",
+  "level": 3,
+  "module": "search",
+  "order": 2,
+  "type": "guide",
+  "title": {
+    "ml": "സംസാരിച്ച് തിരയുക",
+    "en": "Search by speaking"
+  },
+  "summary": {
+    "ml": "{address}, ടൈപ്പ് ചെയ്യേണ്ട. തിരയേണ്ടത് പറഞ്ഞാൽ മതി.",
+    "en": "{address}, no typing needed. Just say what you want to find."
+  },
+  "icon": "mic",
+  "requires": [
+    "l3-google-search"
+  ],
+  "todoReview": true,
+  "steps": [
+    {
+      "text": {
+        "ml": "{address}, ഹോം സ്ക്രീനിലെ Google സെർച്ച് ബാർ കണ്ടുപിടിക്കുക.",
+        "en": "{address}, find the Google search bar on the home screen."
+      },
+      "image": "images/l3-voice-search/step1.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 78.7,
+        "r": 30,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
+        "en": "If you see something different, press Back and try again."
+      }
+    },
+    {
+      "text": {
+        "ml": "സെർച്ച് ബാറിന്റെ വലതുവശത്തെ ചെറിയ മൈക്രോഫോൺ കണ്ടുപിടിക്കുക.",
+        "en": "Find the small microphone on the right of the search bar."
+      },
+      "image": "images/l3-voice-search/step3.svg",
+      "mark": {
+        "x": 65.5,
+        "y": 78.7,
+        "r": 8,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "മൈക്രോഫോണിൽ അമർത്തുക. സ്ക്രീനിൽ \"Listening\" എന്ന് കാണാം.",
+        "en": "Tap the microphone. The word \"Listening\" shows on the screen."
+      },
+      "image": "images/l3-voice-search/step4.svg",
+      "mark": {
+        "x": 50.0,
+        "y": 63.3,
+        "r": 14,
+        "kind": "circle"
+      }
+    },
+    {
+      "text": {
+        "ml": "പതുക്കെ സംസാരിക്കുക, ഉദാഹരണത്തിന് \"bus to Kottayam\".",
+        "en": "Speak slowly, for example \"bus to Kottayam\"."
+      }
+    },
+    {
+      "text": {
+        "ml": "സംസാരം നിർത്തുക. വാക്കുകൾ തെളിഞ്ഞ് ഫലങ്ങൾ താനേ വരും.",
+        "en": "Stop talking. The words appear and the results load by themselves."
+      },
+      "why": {
+        "ml": "ഒരു ചെറിയ ഇടവേള കഴിഞ്ഞാൽ അത് തിരയാൻ തുടങ്ങും.",
+        "en": "It waits for a short pause, then starts searching."
+      }
+    },
+    {
+      "text": {
+        "ml": "വാക്കുകൾ തെറ്റിയെങ്കിൽ മൈക്രോഫോണിൽ അമർത്തി വീണ്ടും പറയുക.",
+        "en": "If the words are wrong, tap the microphone and say it again."
+      },
+      "why": {
+        "ml": "വീണ്ടും പറയുന്നത് ഒന്നും കേടാക്കില്ല.",
+        "en": "Speaking again costs nothing and breaks nothing."
+      }
+    }
+  ]
+}
