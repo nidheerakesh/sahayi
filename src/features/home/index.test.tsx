@@ -1,9 +1,10 @@
-import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { cleanup, render, screen, within } from '@testing-library/react';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { act, cleanup, render, screen, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { lessons } from '../../lib/content';
 import { dailySymbol } from '../../lib/daily';
 import { nextLesson } from '../../lib/unlock';
+import { pull } from '../family/sync';
 import { useStore } from '../../store';
 import Home from './index';
 
@@ -69,5 +70,44 @@ describe('review prompt', () => {
     renderHome();
     expect(screen.getByTestId('review-due')).toHaveAttribute('href', `/lesson/${id}`);
     expect(screen.getByTestId('review-due')).toHaveTextContent('Refresh:');
+  });
+});
+
+describe('family notice', () => {
+  const note = { id: 'n1', text_ml: 'ഇന്ന് വിളിക്കൂ', text_en: 'Call me today', created_at: '2026-01-01T00:00:00Z' };
+
+  const setRemote = async (list: unknown[], on: boolean) => {
+    vi.stubEnv('VITE_SUPABASE_URL', 'https://proj.supabase.co');
+    vi.stubEnv('VITE_SUPABASE_ANON_KEY', 'anon-test-key');
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async (u: string) => new Response(JSON.stringify(u.includes('notices') ? list : []), { status: 200 })),
+    );
+    useStore.getState().setSettings({ sync: true });
+    await act(() => pull());
+    useStore.getState().setSettings({ sync: on });
+  };
+
+  afterEach(() => {
+    vi.unstubAllEnvs();
+    vi.unstubAllGlobals();
+  });
+
+  it('is hidden when no notice exists', async () => {
+    await setRemote([], true);
+    renderHome();
+    expect(screen.queryByTestId('family-notice')).not.toBeInTheDocument();
+  });
+
+  it('shows the notice when sync is on', async () => {
+    await setRemote([note], true);
+    renderHome();
+    expect(screen.getByTestId('family-notice')).toHaveTextContent('Call me today');
+  });
+
+  it('stays hidden when sync is off', async () => {
+    await setRemote([note], false);
+    renderHome();
+    expect(screen.queryByTestId('family-notice')).not.toBeInTheDocument();
   });
 });
