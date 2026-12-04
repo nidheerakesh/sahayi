@@ -51,6 +51,14 @@ jobs:
           else
             echo "no lighthouserc.json, skipping"
           fi
+      - name: Build for Pages
+        env:
+          VITE_BASE: /sahayi/
+        run: |
+          export VITE_VERSION="$(echo "$GITHUB_SHA" | cut -c1-7)"
+          export VITE_BUILD_DATE="$(date -u +%Y-%m-%d)"
+          npm run build
+          grep -q '/sahayi/assets/' dist/index.html
       - name: SPA fallback
         run: cp dist/index.html dist/404.html
       - uses: actions/configure-pages@v5
