@@ -38,6 +38,12 @@
           "text": {
             "ml": "{address}, സ്ക്രീനിന്റെ മുകളിൽ വലതുവശത്തെ മൂലയിൽ നിന്ന് താഴേക്ക് വിരൽ നീക്കുക.",
             "en": "{address}, swipe down from the top right corner of the screen."
+          },
+          "image": "images/l1-flashlight/step1-xiaomi.svg",
+          "mark": {
+            "x": 75,
+            "y": 34.7,
+            "kind": "arrow"
           }
         }
       ]
@@ -77,6 +83,13 @@
           "text": {
             "ml": "ചെറിയ വട്ടബട്ടണുകൾ കാണാം. അവ നോക്കുക.",
             "en": "Look at the small round buttons that appear."
+          },
+          "image": "images/l1-flashlight/step3-xiaomi.svg",
+          "mark": {
+            "x": 50,
+            "y": 21,
+            "r": 22,
+            "kind": "circle"
           }
         }
       ]
