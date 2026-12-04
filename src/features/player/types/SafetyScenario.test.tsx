@@ -54,6 +54,18 @@ describe('SafetyScenario', () => {
     expect(screen.queryByTestId('next')).not.toBeInTheDocument();
   });
 
+  it('can be skipped before a choice is made', () => {
+    renderScenario();
+    fireEvent.click(screen.getByTestId('skip'));
+    expect(useStore.getState().progress.lessons[lesson.id].done).toBe(true);
+  });
+
+  it('hides skip once a choice is made', () => {
+    renderScenario();
+    fireEvent.click(screen.getByText('Tap the link'));
+    expect(screen.queryByTestId('skip')).not.toBeInTheDocument();
+  });
+
   it('shows a cross and the feedback for a wrong pick, and lets him choose again', () => {
     renderScenario();
     fireEvent.click(screen.getByText('Tap the link'));
