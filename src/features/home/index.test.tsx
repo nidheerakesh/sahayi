@@ -111,3 +111,30 @@ describe('family notice', () => {
     expect(screen.queryByTestId('home-notice')).not.toBeInTheDocument();
   });
 });
+
+describe('phone setup card', () => {
+  beforeEach(() => useStore.getState().setSettings({ brand: '', nav: '' }));
+
+  it('is shown when the phone is not set up', () => {
+    renderHome();
+    expect(screen.getByTestId('home-phone')).toBeInTheDocument();
+    expect(screen.getByTestId('phone-setup')).toHaveAttribute('href', '/phone');
+  });
+
+  it('is shown when only the company is set', () => {
+    useStore.getState().setSettings({ brand: 'samsung' });
+    renderHome();
+    expect(screen.getByTestId('home-phone')).toBeInTheDocument();
+  });
+
+  it('is hidden once both company and navigation are set', () => {
+    useStore.getState().setSettings({ brand: 'other', nav: 'gestures' });
+    renderHome();
+    expect(screen.queryByTestId('home-phone')).not.toBeInTheDocument();
+  });
+
+  it('keeps one primary button on the screen', () => {
+    const { container } = renderHome();
+    expect(container.querySelectorAll('.primary')).toHaveLength(1);
+  });
+});
