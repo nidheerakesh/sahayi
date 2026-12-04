@@ -15,8 +15,9 @@ export type ChRow = { device: string; challenge_id: string; done: boolean; confi
 
 export type Data = { progress: ProgRow[]; challenges: ChRow[] };
 
-const tokenKey = 'sahayi-family-token';
+const codesKey = 'sahayi-family-codes';
 const levels = [1, 2, 3, 4, 5];
+const uuid = /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i;
 
 const cfg = () => {
   const url = import.meta.env.VITE_SUPABASE_URL;
@@ -24,31 +25,42 @@ const cfg = () => {
   return url && key ? { url, key } : undefined;
 };
 
-export const getToken = (): string | null => {
+export const parseCode = (s: string): string | null => s.match(uuid)?.[0].toLowerCase() ?? null;
+
+export const getCodes = (): string[] => {
   try {
-    return sessionStorage.getItem(tokenKey);
+    const v: unknown = JSON.parse(localStorage.getItem(codesKey) ?? '[]');
+    return Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string' && parseCode(x) === x) : [];
   } catch {
-    return null;
+    return [];
   }
 };
 
-export const setToken = (t: string | null) => {
+export const setCodes = (c: string[]) => {
   try {
-    if (t) sessionStorage.setItem(tokenKey, t);
-    else sessionStorage.removeItem(tokenKey);
+    if (c.length) localStorage.setItem(codesKey, JSON.stringify(c));
+    else localStorage.removeItem(codesKey);
   } catch {
     return;
   }
 };
 
-const req = async (path: string, init: RequestInit, token: string) => {
+export const addCode = (c: string): string[] => {
+  const cur = getCodes();
+  const res = cur.includes(c) ? cur : [...cur, c];
+  setCodes(res);
+  return res;
+};
+
+const req = async (path: string, init: RequestInit, code: string) => {
   const c = cfg();
   if (!c) throw new Error('config');
   const r = await fetch(`${c.url}${path}`, {
     ...init,
     headers: {
       apikey: c.key,
-      authorization: `Bearer ${token}`,
+      authorization: `Bearer ${c.key}`,
+      'x-device': code,
       'content-type': 'application/json',
       ...(init.headers as Record<string, string> | undefined),
     },
@@ -57,27 +69,18 @@ const req = async (path: string, init: RequestInit, token: string) => {
   return r;
 };
 
-export const login = async (email: string, password: string): Promise<string> => {
-  const c = cfg();
-  if (!c) throw new Error('config');
-  const r = await fetch(`${c.url}/auth/v1/token?grant_type=password`, {
-    method: 'POST',
-    headers: { apikey: c.key, 'content-type': 'application/json' },
-    body: JSON.stringify({ email, password }),
-  });
-  if (!r.ok) throw new Error(String(r.status));
-  const j = (await r.json()) as { access_token?: string };
-  if (!j.access_token) throw new Error('token');
-  return j.access_token;
-};
-
-export const load = async (token: string): Promise<Data> => {
+const loadOne = async (code: string): Promise<Data> => {
   const cols = 'device,lesson_id,opened,done,stars,done_at,last_opened,updated_at';
   const [p, c] = await Promise.all([
-    req(`/rest/v1/progress?select=${cols}`, {}, token).then((r) => r.json()),
-    req('/rest/v1/challenges?select=device,challenge_id,done,confirmed', {}, token).then((r) => r.json()),
+    req(`/rest/v1/progress?select=${cols}`, {}, code).then((r) => r.json()),
+    req('/rest/v1/challenges?select=device,challenge_id,done,confirmed', {}, code).then((r) => r.json()),
   ]);
   return { progress: p as ProgRow[], challenges: c as ChRow[] };
+};
+
+export const load = async (codes: string[]): Promise<Data> => {
+  const all = await Promise.all(codes.map(loadOne));
+  return { progress: all.flatMap((d) => d.progress), challenges: all.flatMap((d) => d.challenges) };
 };
 
 export const stuck = (rows: ProgRow[]): ProgRow[] => rows.filter((r) => r.opened > 2 && !r.done);
@@ -91,16 +94,20 @@ export const deviceLevels = (rows: ProgRow[], dev: string) =>
 
 export const devicesOf = (rows: ProgRow[]): string[] => [...new Set(rows.map((r) => r.device))];
 
-export const confirm = (token: string, device: string, id: string) =>
+export const confirm = (device: string, id: string) =>
   req(
     `/rest/v1/challenges?device=eq.${encodeURIComponent(device)}&challenge_id=eq.${encodeURIComponent(id)}`,
     { method: 'PATCH', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ confirmed: true }) },
-    token,
+    device,
   ).then(() => undefined);
 
-export const postNotice = (token: string, text_ml: string, text_en: string) =>
-  req(
-    '/rest/v1/notices',
-    { method: 'POST', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ text_ml, text_en }) },
-    token,
+export const postNotice = (codes: string[], text_ml: string, text_en: string) =>
+  Promise.all(
+    codes.map((device) =>
+      req(
+        '/rest/v1/notices',
+        { method: 'POST', headers: { Prefer: 'return=minimal' }, body: JSON.stringify({ device, text_ml, text_en }) },
+        device,
+      ),
+    ),
   ).then(() => undefined);

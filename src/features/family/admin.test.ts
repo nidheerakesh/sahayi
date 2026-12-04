@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { lessonsByLevel } from '../../lib/content';
-import { confirm, deviceLevels, devicesOf, getToken, login, setToken, stuck } from './admin';
+import { addCode, confirm, deviceLevels, devicesOf, getCodes, load, parseCode, postNotice, setCodes, stuck } from './admin';
 import type { ProgRow } from './admin';
 
 const url = 'https://proj.supabase.co';
@@ -53,45 +53,74 @@ describe('family admin helpers', () => {
     expect(devicesOf(rows)).toEqual(['dev-1', 'dev-2']);
   });
 
-  it('confirm sends a PATCH that sets confirmed true for one challenge', async () => {
+  const A = '0f8fad5b-d9cb-469f-a165-70867728950e';
+  const B = '7c9e6679-7425-40de-944b-e07fc1f90ae7';
+
+  it('confirm sends a PATCH with the device code as x-device', async () => {
     env();
     const f = vi.fn<(u: string, i?: RequestInit) => Promise<Response>>(async () => new Response(null, { status: 204 }));
     vi.stubGlobal('fetch', f);
-    await confirm('tok-1', 'dev-1', 'l1-phone-buttons');
+    await confirm(A, 'l1-phone-buttons');
     const [u, init] = f.mock.calls[0] as [string, RequestInit];
-    expect(u).toBe(`${url}/rest/v1/challenges?device=eq.dev-1&challenge_id=eq.l1-phone-buttons`);
+    expect(u).toBe(`${url}/rest/v1/challenges?device=eq.${A}&challenge_id=eq.l1-phone-buttons`);
     expect(init.method).toBe('PATCH');
     expect(init.body).toBe('{"confirmed":true}');
     const h = init.headers as Record<string, string>;
-    expect(h.authorization).toBe('Bearer tok-1');
+    expect(h['x-device']).toBe(A);
+    expect(h.authorization).toBe(`Bearer ${key}`);
     expect(h.apikey).toBe(key);
   });
 
   it('confirm rejects on a server error', async () => {
     env();
     vi.stubGlobal('fetch', vi.fn(async () => new Response('no', { status: 403 })));
-    await expect(confirm('tok-1', 'dev-1', 'c1')).rejects.toThrow('403');
+    await expect(confirm(A, 'c1')).rejects.toThrow('403');
   });
 
-  it('login posts email and password and returns the access token', async () => {
+  it('reads a code from a full family link or a bare code', () => {
+    expect(parseCode(`https://x.test/sahayi/#/family?code=${A.toUpperCase()}`)).toBe(A);
+    expect(parseCode(` ${A} `)).toBe(A);
+    expect(parseCode('not a code')).toBeNull();
+  });
+
+  it('keeps paired codes in localStorage without duplicates', () => {
+    expect(getCodes()).toEqual([]);
+    addCode(A);
+    addCode(B);
+    expect(addCode(A)).toEqual([A, B]);
+    expect(getCodes()).toEqual([A, B]);
+    setCodes([]);
+    expect(localStorage.getItem('sahayi-family-codes')).toBeNull();
+  });
+
+  it('ignores stored values that are not codes', () => {
+    localStorage.setItem('sahayi-family-codes', JSON.stringify([A, 'x', 3]));
+    expect(getCodes()).toEqual([A]);
+    localStorage.setItem('sahayi-family-codes', '{bad');
+    expect(getCodes()).toEqual([]);
+  });
+
+  it('loads each phone with its own code and merges the rows', async () => {
     env();
-    const f = vi.fn<(u: string, i?: RequestInit) => Promise<Response>>(
-      async () => new Response(JSON.stringify({ access_token: 'tok-9' }), { status: 200 }),
-    );
+    const f = vi.fn<(u: string, i?: RequestInit) => Promise<Response>>(async (u, i) => {
+      const d = (i?.headers as Record<string, string>)['x-device'];
+      const body = u.includes('progress') ? [row({ device: d })] : [];
+      return new Response(JSON.stringify(body), { status: 200 });
+    });
     vi.stubGlobal('fetch', f);
-    const t = await login('admin@example.test', 'pw-test');
-    expect(t).toBe('tok-9');
-    const [u, init] = f.mock.calls[0] as [string, RequestInit];
-    expect(u).toBe(`${url}/auth/v1/token?grant_type=password`);
-    expect(JSON.parse(String(init.body))).toEqual({ email: 'admin@example.test', password: 'pw-test' });
+    const d = await load([A, B]);
+    expect(devicesOf(d.progress)).toEqual([A, B]);
+    expect(f).toHaveBeenCalledTimes(4);
   });
 
-  it('keeps the token in sessionStorage only', () => {
-    setToken('tok-secret');
-    expect(getToken()).toBe('tok-secret');
-    expect(sessionStorage.length).toBe(1);
-    expect(localStorage.length).toBe(0);
-    setToken(null);
-    expect(getToken()).toBeNull();
+  it('posts one notice per paired phone', async () => {
+    env();
+    const f = vi.fn<(u: string, i?: RequestInit) => Promise<Response>>(async () => new Response(null, { status: 201 }));
+    vi.stubGlobal('fetch', f);
+    await postNotice([A, B], 'ml', 'en');
+    expect(f).toHaveBeenCalledTimes(2);
+    const [, init] = f.mock.calls[1] as [string, RequestInit];
+    expect(JSON.parse(String(init.body))).toEqual({ device: B, text_ml: 'ml', text_en: 'en' });
+    expect((init.headers as Record<string, string>)['x-device']).toBe(B);
   });
 });
