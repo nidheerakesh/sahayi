@@ -63,6 +63,7 @@ const renderAt = (path: string) =>
       <Routes>
         <Route path="/lesson/:id" element={<Player />} />
         <Route path="/" element={<p>HOME PAGE</p>} />
+        <Route path="/learn" element={<p>LEARN PAGE</p>} />
       </Routes>
     </MemoryRouter>,
   );
@@ -89,6 +90,28 @@ describe('lesson player', () => {
     fireEvent.click(screen.getByTestId('prev'));
     expect(heading('First step')).toBeInTheDocument();
     expect(useStore.getState().progress.lessons.g1.step).toBe(0);
+  });
+
+  it('skips a lesson the learner already knows', () => {
+    renderAt('/lesson/g1');
+    fireEvent.click(screen.getByTestId('skip'));
+    const l = useStore.getState().progress.lessons.g1;
+    expect(l.done).toBe(true);
+    expect(l.stars).toBe(0);
+    expect(l.doneAt).toBeGreaterThan(0);
+    expect(screen.getByText('LEARN PAGE')).toBeInTheDocument();
+  });
+
+  it('offers skip only on the first step of a lesson not yet done', () => {
+    renderAt('/lesson/g1');
+    fireEvent.click(screen.getByTestId('next'));
+    expect(screen.queryByTestId('skip')).not.toBeInTheDocument();
+    cleanup();
+    useStore.setState({
+      progress: { ...defaultProgress, lessons: { g1: { opened: 1, done: true, stars: 1, step: 0, reviews: [] } } },
+    });
+    renderAt('/lesson/g1');
+    expect(screen.queryByTestId('skip')).not.toBeInTheDocument();
   });
 
   it('shows the done button instead of next on the last step', () => {
