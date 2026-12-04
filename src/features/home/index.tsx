@@ -30,6 +30,8 @@ export default function Home() {
   const sym = dailySymbol(new Date());
   const note = useNotice();
   const syncOn = useStore((s) => s.settings.sync);
+  const brand = useStore((s) => s.settings.brand);
+  const nav = useStore((s) => s.settings.nav);
 
   return (
     <Screen>
@@ -63,6 +65,16 @@ export default function Home() {
           <Icon name="campaign" size={40} />
           <LangText as="h2" k="home.notice" />
           <LangText as="p" text={{ ml: note.text_ml, en: note.text_en }} />
+        </section>
+      ) : null}
+      {brand === '' || nav === '' ? (
+        <section className="home-card" data-testid="home-phone">
+          <Icon name="smartphone" size={40} />
+          <LangText as="h2" k="home.phone.title" />
+          <LangText as="p" k="home.phone.text" />
+          <Link to="/phone" className="big secondary" data-testid="phone-setup">
+            <LangText k="home.phone.btn" />
+          </Link>
         </section>
       ) : null}
       <div className="home-tiles">
