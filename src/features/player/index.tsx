@@ -14,7 +14,7 @@ import type { Lesson, LessonType, Mark, Step, SymbolEntry } from '../../types/co
 import SafetyScenario from './types/SafetyScenario';
 import SymbolQuiz from './types/SymbolQuiz';
 import ChallengeNote from './types/Challenge';
-import { Btn, Finished, HomeLink, clamp } from './types/shared';
+import { Btn, Finished, HomeLink, Skip, clamp } from './types/shared';
 import './player.css';
 
 const supported: LessonType[] = ['guide', 'review', 'challenge'];
@@ -135,6 +135,8 @@ function Guide({ lesson, steps, challenge }: GuideProps) {
           />
         )}
       </div>
+
+      {i === 0 && !challenge ? <Skip id={id} /> : null}
 
       {i === last ? (
         <div className="player-row">
