@@ -52,6 +52,40 @@
   border-top: 2px solid var(--line);
 }
 
+.sim-gnav {
+  display: flex;
+  align-items: center;
+  height: var(--target);
+  border-top: 2px solid var(--line);
+}
+
+.sim-gback,
+.sim-handle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--target);
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.sim-gback {
+  flex: 0 0 var(--target);
+  min-width: var(--target);
+}
+
+.sim-handle {
+  flex: 1;
+}
+
+.sim-handle-line {
+  width: 120px;
+  height: 5px;
+  border-radius: 3px;
+  background: var(--fg);
+}
+
 .sim-navbtn {
   display: inline-flex;
   align-items: center;
