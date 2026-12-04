@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import Icon from '../../components/Icon';
 import LangText from '../../components/LangText';
 import Screen from '../../components/Screen';
+import ShareLink from '../family/ShareLink';
 import { configured } from '../family/sync';
 import { useStore } from '../../store';
 import type { Scale, Settings } from '../../store';
@@ -146,6 +147,7 @@ export default function Feature() {
           <LangText k={st.sync ? 'family.sync.on' : 'family.sync.off'} />
         </button>
         <LangText as="p" className="stg-hint" k="family.sync.hint" />
+        {st.sync && configured() ? <ShareLink /> : null}
         {configured() ? null : <LangText as="p" className="stg-hint" k="family.sync.setup" />}
       </Sec>
       <footer className="stg-ver">
