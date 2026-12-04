@@ -135,6 +135,13 @@
           "text": {
             "ml": "\"Place order\" അമർത്തരുത്. ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിക്കുക. യഥാർത്ഥ ഓർഡർ കുടുംബത്തിനൊപ്പം ചെയ്യുക.",
             "en": "Do not tap \"Place order\". Swipe in from the left or right edge. Order for real with family."
+          },
+          "image": "images/l4-order-food/step9-gestures.svg",
+          "mark": {
+            "x": 50,
+            "y": 78.7,
+            "r": 11,
+            "kind": "circle"
           }
         }
       ]
