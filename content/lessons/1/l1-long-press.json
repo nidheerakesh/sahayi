@@ -28,7 +28,16 @@
       "text": {
         "ml": "മറ്റൊന്ന് കണ്ടാൽ Back അമർത്തി വീണ്ടും ശ്രമിക്കുക.",
         "en": "If you see something different, press Back and try again."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "മറ്റൊന്ന് കണ്ടാൽ ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിച്ച് പിന്നോട്ട് പോയി വീണ്ടും ശ്രമിക്കുക.",
+            "en": "If you see something different, swipe in from the left or right edge to go back, then try again."
+          }
+        }
+      ]
     },
     {
       "text": {
@@ -100,7 +109,16 @@
       "text": {
         "ml": "മെനു പോയില്ലെങ്കിൽ Back അമർത്തുക. അത് അടയും.",
         "en": "If the menu stays, press Back. It will close."
-      }
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "text": {
+            "ml": "മെനു പോയില്ലെങ്കിൽ ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിക്കുക. അത് അടയും.",
+            "en": "If the menu stays, swipe in from the left or right edge. It will close."
+          }
+        }
+      ]
     },
     {
       "text": {
