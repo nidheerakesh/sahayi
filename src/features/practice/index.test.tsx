@@ -28,14 +28,17 @@ describe('practice routes', () => {
   });
 
   it('every shipped drill can be finished by tapping its targets in order', () => {
-    for (const d of drills) {
-      const { unmount } = renderAt(`/practice/${d.id}`);
-      for (const s of d.steps) {
-        const el = document.querySelector(`[data-sim="${s.target}"]`) as HTMLElement;
-        fireEvent.click(el);
+    for (const nav of ['', 'gestures'] as const) {
+      useStore.setState({ settings: { ...defaultSettings, lang: 'en', nav } });
+      for (const d of drills) {
+        const { unmount } = renderAt(`/practice/${d.id}`);
+        for (const s of d.steps) {
+          const el = document.querySelector(`[data-sim="${s.target}"]`) as HTMLElement;
+          fireEvent.click(el);
+        }
+        expect(screen.getByText('Well done')).toBeInTheDocument();
+        unmount();
       }
-      expect(screen.getByText('Well done')).toBeInTheDocument();
-      unmount();
     }
   });
 

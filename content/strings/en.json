@@ -317,5 +317,6 @@
   "phone.row.change": "Change",
   "home.phone.title": "Tell Sahayi about your phone",
   "home.phone.text": "This helps me show the right buttons for you.",
-  "home.phone.btn": "Set up my phone"
+  "home.phone.btn": "Set up my phone",
+  "practice.nav.recents": "Recent apps"
 }
