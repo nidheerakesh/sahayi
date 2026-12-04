@@ -29,7 +29,7 @@ function Opts<V extends string | number>({ opts, value, onPick }: { opts: Opt<V>
             type="button"
             role="radio"
             aria-checked={on}
-            className={`big stg-opt ${on ? 'primary' : 'secondary'}`}
+            className={`big stg-opt ${on ? 'on' : 'secondary'}`}
             onClick={() => onPick(o.v)}
             data-testid={o.testId}
           >
@@ -81,7 +81,7 @@ export default function Feature() {
           type="button"
           role="switch"
           aria-checked={st.contrast}
-          className={`big stg-opt ${st.contrast ? 'primary' : 'secondary'}`}
+          className={`big stg-opt ${st.contrast ? 'on' : 'secondary'}`}
           onClick={() => setSettings({ contrast: !st.contrast })}
           data-testid="contrast"
         >
@@ -131,7 +131,7 @@ export default function Feature() {
           type="button"
           role="switch"
           aria-checked={st.sync}
-          className={`big stg-opt ${st.sync ? 'primary' : 'secondary'}`}
+          className={`big stg-opt ${st.sync ? 'on' : 'secondary'}`}
           onClick={() => setSettings({ sync: !st.sync })}
           data-testid="sync"
         >
