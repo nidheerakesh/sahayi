@@ -163,6 +163,16 @@
       },
       "vary": [
         {
+          "brand": [
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "സെറ്റിംഗ്സിലെ തിരയൽ ബാറിൽ \"Magnification\" എന്ന് ടൈപ്പ് ചെയ്യുക. മൂന്ന് വേഗത്തിലുള്ള തൊടലിൽ സൂം ആകും.",
+            "en": "In the Settings search bar, type \"Magnification\". It zooms with three quick taps."
+          }
+        },
+        {
           "nav": "gestures",
           "text": {
             "ml": "ഇടത്തോ വലത്തോ വശത്തുനിന്ന് ഉള്ളിലേക്ക് വലിക്കുക. \"Magnification\" അമർത്തി മൂന്ന് തവണ തൊട്ടാൽ സൂം ചെയ്യാം.",
