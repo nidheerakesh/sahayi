@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import LangText from '../../components/LangText';
 import Screen from '../../components/Screen';
 import Dashboard from './Dashboard';
-import Login from './Login';
-import { getToken, load, setToken } from './admin';
+import Pair from './Pair';
+import { addCode, getCodes, load, parseCode, setCodes } from './admin';
 import type { Data } from './admin';
 import { configured } from './sync';
 import './family.css';
@@ -12,33 +13,34 @@ const setupLink = 'https://github.com/nidheerakesh/sahayi/blob/main/supabase/REA
 
 export default function Feature() {
   const on = configured();
-  const [token, setTok] = useState<string | null>(() => getToken());
+  const [params] = useSearchParams();
+  const nav = useNavigate();
+  const [codes, setCs] = useState<string[]>(() => getCodes());
   const [data, setData] = useState<Data | null>(null);
   const [err, setErr] = useState(false);
   const [ver, setVer] = useState(0);
 
-  const signOut = () => {
-    setToken(null);
-    setTok(null);
+  const forget = () => {
+    setCodes([]);
+    setCs([]);
     setData(null);
     setErr(false);
   };
 
   useEffect(() => {
-    if (!token || !on) return;
+    const c = parseCode(params.get('code') ?? '');
+    if (!c) return;
+    setCs(addCode(c));
+    nav('/family', { replace: true });
+  }, [params, nav]);
+
+  useEffect(() => {
+    if (!codes.length || !on) return;
     setErr(false);
-    load(token)
+    load(codes)
       .then(setData)
-      .catch((e: Error) => {
-        if (e.message === '401') {
-          setToken(null);
-          setTok(null);
-          setData(null);
-        } else {
-          setErr(true);
-        }
-      });
-  }, [token, on, ver]);
+      .catch(() => setErr(true));
+  }, [codes, on, ver]);
 
   const reload = () => setVer((v) => v + 1);
 
@@ -53,10 +55,15 @@ export default function Feature() {
         </a>
       </section>
     );
-  } else if (!token) {
-    body = <Login onIn={setTok} />;
+  } else if (!codes.length) {
+    body = <Pair onAdd={setCs} />;
   } else if (data) {
-    body = <Dashboard data={data} token={token} reload={reload} signOut={signOut} />;
+    body = (
+      <>
+        <Dashboard data={data} codes={codes} reload={reload} forget={forget} />
+        <Pair onAdd={setCs} />
+      </>
+    );
   } else if (err) {
     body = (
       <section className="fam-sec">
@@ -64,8 +71,8 @@ export default function Feature() {
         <button type="button" className="big primary" onClick={reload}>
           <LangText k="family.admin.refresh" />
         </button>
-        <button type="button" className="big secondary" onClick={signOut}>
-          <LangText k="family.admin.signout" />
+        <button type="button" className="big secondary" onClick={forget}>
+          <LangText k="family.admin.forget" />
         </button>
       </section>
     );

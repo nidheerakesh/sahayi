@@ -8,9 +8,9 @@ import type { Data } from './admin';
 
 type Props = {
   data: Data;
-  token: string;
+  codes: string[];
   reload: () => void;
-  signOut: () => void;
+  forget: () => void;
 };
 
 function Name({ id }: { id: string }) {
@@ -18,7 +18,7 @@ function Name({ id }: { id: string }) {
   return l ? <LangText as="p" text={l.title} /> : <p>{id}</p>;
 }
 
-export default function Dashboard({ data, token, reload, signOut }: Props) {
+export default function Dashboard({ data, codes, reload, forget }: Props) {
   const t = useT();
   const [ml, setMl] = useState('');
   const [en, setEn] = useState('');
@@ -29,7 +29,7 @@ export default function Dashboard({ data, token, reload, signOut }: Props) {
 
   const doConfirm = (device: string, id: string) => {
     setNote('');
-    confirm(token, device, id)
+    confirm(device, id)
       .then(reload)
       .catch(() => setNote(t('family.admin.error')));
   };
@@ -42,7 +42,7 @@ export default function Dashboard({ data, token, reload, signOut }: Props) {
     }
     setBusy(true);
     setNote('');
-    postNotice(token, ml.trim(), en.trim())
+    postNotice(codes, ml.trim(), en.trim())
       .then(() => {
         setMl('');
         setEn('');
@@ -136,8 +136,8 @@ export default function Dashboard({ data, token, reload, signOut }: Props) {
         <button type="button" className="big secondary" onClick={reload}>
           <LangText k="family.admin.refresh" />
         </button>
-        <button type="button" className="big secondary" onClick={signOut} data-testid="family-signout">
-          <LangText k="family.admin.signout" />
+        <button type="button" className="big secondary" onClick={forget} data-testid="family-forget">
+          <LangText k="family.admin.forget" />
         </button>
       </div>
     </div>
