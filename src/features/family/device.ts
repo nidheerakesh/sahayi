@@ -15,3 +15,5 @@ export const deviceId = (): string => {
   }
   return mem;
 };
+
+export const familyLink = (): string => `${location.origin}${location.pathname}#/family?code=${deviceId()}`;
