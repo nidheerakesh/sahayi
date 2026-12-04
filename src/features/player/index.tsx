@@ -119,30 +119,9 @@ function Guide({ lesson, steps, challenge }: GuideProps) {
         <Dots n={steps.length} i={i} />
       </div>
 
-      {img ? (
-        <div className="player-pic">
-          <img src={img} alt={t('player.picture')} />
-          {step.mark ? <Pointer m={step.mark} /> : null}
-        </div>
-      ) : null}
-
       <LangText as="p" className="player-step" text={step.text} />
 
-      <div className="player-row">
-        <div>
-          <ListenButton key={i} lesson={id} step={i} text={step.text} />
-        </div>
-        <Btn k="player.repeat" icon="restart_alt" testId="repeat" onClick={repeat} />
-      </div>
-
-      {step.why ? (
-        <>
-          <Btn k="player.why" icon="help" testId="why" onClick={() => setWhy(!why)} />
-          {why ? <LangText as="p" text={step.why} /> : null}
-        </>
-      ) : null}
-
-      <div className="player-row">
+      <div className="player-row player-nav">
         {i > 0 ? <Btn k="player.prev" icon="arrow_back" testId="prev" onClick={() => go(i - 1)} /> : null}
         {i < last ? (
           <Btn k="player.next" icon="arrow_forward" variant="primary" testId="next" onClick={() => go(i + 1)} />
@@ -161,6 +140,27 @@ function Guide({ lesson, steps, challenge }: GuideProps) {
         <div className="player-row">
           <Btn k="player.again" icon="replay" testId="again" onClick={() => go(0)} />
         </div>
+      ) : null}
+
+      {img ? (
+        <div className="player-pic">
+          <img src={img} alt={t('player.picture')} />
+          {step.mark ? <Pointer m={step.mark} /> : null}
+        </div>
+      ) : null}
+
+      <div className="player-row">
+        <div>
+          <ListenButton key={i} lesson={id} step={i} text={step.text} />
+        </div>
+        <Btn k="player.repeat" icon="restart_alt" testId="repeat" onClick={repeat} />
+      </div>
+
+      {step.why ? (
+        <>
+          <Btn k="player.why" icon="help" testId="why" onClick={() => setWhy(!why)} />
+          {why ? <LangText as="p" text={step.why} /> : null}
+        </>
       ) : null}
     </Screen>
   );
