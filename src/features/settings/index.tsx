@@ -4,7 +4,6 @@ import Icon from '../../components/Icon';
 import LangText from '../../components/LangText';
 import Screen from '../../components/Screen';
 import { configured } from '../family/sync';
-import { defaultAddress, useT } from '../../lib/i18n';
 import { useStore } from '../../store';
 import type { Scale, Settings } from '../../store';
 import './settings.css';
@@ -57,7 +56,6 @@ function Sec({ k, children }: { k: string; children: ReactNode }) {
 export default function Feature() {
   const st = useStore((s) => s.settings);
   const setSettings = useStore((s) => s.setSettings);
-  const t = useT();
   return (
     <Screen titleKey="route.settings">
       <LangText as="p" className="stg-saved" k="settings.saved" />
@@ -106,7 +104,6 @@ export default function Feature() {
           className="stg-in"
           type="text"
           value={st.address}
-          placeholder={t.text(defaultAddress)}
           onChange={(e) => setSettings({ address: e.target.value })}
           data-testid="address"
         />
