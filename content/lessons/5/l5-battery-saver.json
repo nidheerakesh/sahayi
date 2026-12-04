@@ -92,6 +92,16 @@
             "ml": "\"Battery saver\" അമർത്തുക. സ്വിച്ച് പേജ് തുറക്കും.",
             "en": "Tap \"Battery saver\". A switch page opens."
           }
+        },
+        {
+          "brand": [
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "പട്ടികയിൽ \"Power saving mode\" കണ്ടെത്തുക. അതിൽ ഒരു സ്വിച്ച് ഉണ്ട്.",
+            "en": "Find \"Power saving mode\" in the list. It has a switch."
+          }
         }
       ]
     },
@@ -129,6 +139,16 @@
             "ml": "\"Battery saver\" ഓണാക്കുക. ഫോൺ ഇപ്പോൾ ഊർജ്ജം ലാഭിക്കും.",
             "en": "Turn on \"Battery saver\". The phone now saves power."
           }
+        },
+        {
+          "brand": [
+            "vivo",
+            "oppo"
+          ],
+          "text": {
+            "ml": "\"Power saving mode\" ഓണാക്കുക. ഫോൺ ഇപ്പോൾ ഊർജ്ജം ലാഭിക്കും.",
+            "en": "Turn on \"Power saving mode\". The phone now saves power."
+          }
         }
       ]
     },
@@ -151,7 +171,8 @@
       "vary": [
         {
           "brand": [
-            "xiaomi"
+            "xiaomi",
+            "vivo"
           ],
           "text": {
             "ml": "മുകളിൽ വലതുവശത്തെ മൂലയിൽ നിന്ന് താഴേക്ക് വലിക്കുക. ബ്രൈറ്റ്നസ് സ്ലൈഡർ അല്പം താഴ്ത്തുക.",
