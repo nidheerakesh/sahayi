@@ -1,0 +1,34 @@
+{
+  "id": "go-home-from-camera",
+  "title": {
+    "ml": "ആപ്പിൽ നിന്ന് ഹോമിലേക്ക്",
+    "en": "Go home from an app"
+  },
+  "app": "camera",
+  "steps": [
+    {
+      "target": "shutter",
+      "hint": {
+        "ml": "ഫോട്ടോ എടുക്കാൻ വട്ടത്തിലുള്ള ബട്ടൺ അമർത്തുക.",
+        "en": "Tap the round button to take a photo."
+      }
+    },
+    {
+      "target": "nav-home",
+      "hint": {
+        "ml": "താഴെ നടുവിലുള്ള ഹോം ബട്ടൺ അമർത്തുക. ഹോം സ്ക്രീൻ വരും.",
+        "en": "Tap Home, the middle button at the bottom. The home screen comes back."
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "hint": {
+            "ml": "ഹോമിലേക്ക് പോകാൻ താഴത്തെ അറ്റത്ത് നിന്ന് മുകളിലേക്ക് സ്വൈപ്പ് ചെയ്യുക. ഇവിടെ വര അമർത്തുക.",
+            "en": "Swipe up from the bottom edge to go home. Here, tap the line."
+          }
+        }
+      ]
+    }
+  ],
+  "todoReview": true
+}
