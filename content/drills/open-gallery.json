@@ -1,0 +1,38 @@
+{
+  "id": "open-gallery",
+  "title": {
+    "ml": "ഫോട്ടോകൾ കാണുക",
+    "en": "See your photos"
+  },
+  "app": "home",
+  "steps": [
+    {
+      "target": "more-apps",
+      "hint": {
+        "ml": "എല്ലാ ആപ്പുകളും കാണാൻ സ്ക്രീനിന്റെ നടുവിൽ നിന്ന് മുകളിലേക്ക് സ്വൈപ്പ് ചെയ്യുക. ഇവിടെ അമ്പടയാളം അമർത്തുക.",
+        "en": "Swipe up from the middle of the screen for all apps. Here, tap the arrow."
+      },
+      "vary": [
+        {
+          "brand": [
+            "xiaomi",
+            "vivo",
+            "oppo"
+          ],
+          "hint": {
+            "ml": "അടുത്ത പേജിലെ ആപ്പുകൾക്കായി ഇടത്തേക്ക് സ്വൈപ്പ് ചെയ്യുക. ഇവിടെ അമ്പടയാളം അമർത്തുക.",
+            "en": "Swipe left for the next page of apps. Here, tap the arrow."
+          }
+        }
+      ]
+    },
+    {
+      "target": "app-gallery",
+      "hint": {
+        "ml": "\"Gallery\" അമർത്തുക. ഫോട്ടോകൾ തുറക്കും.",
+        "en": "Tap \"Gallery\". Your photos open."
+      }
+    }
+  ],
+  "todoReview": true
+}
