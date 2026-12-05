@@ -1,0 +1,52 @@
+{
+  "id": "wifi-from-quick",
+  "title": {
+    "ml": "മുകളിൽ നിന്ന് Wi-Fi ഓൺ ചെയ്യുക",
+    "en": "Turn on Wi-Fi from the top"
+  },
+  "app": "home",
+  "steps": [
+    {
+      "target": "status-pull",
+      "hint": {
+        "ml": "സ്ക്രീനിന്റെ മുകളിൽ നിന്ന് താഴേക്ക് സ്വൈപ്പ് ചെയ്യുക. ഇവിടെ മുകളിലെ ബാർ അമർത്തുക.",
+        "en": "Swipe down from the top of the screen. Here, tap the top bar."
+      },
+      "vary": [
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "hint": {
+            "ml": "മുകളിൽ വലത് മൂലയിൽ നിന്ന് താഴേക്ക് സ്വൈപ്പ് ചെയ്യുക. ഇവിടെ മുകളിൽ വലതുവശത്തെ ചിഹ്നങ്ങൾ അമർത്തുക.",
+            "en": "Swipe down from the top right corner. Here, tap the icons at top right."
+          }
+        }
+      ]
+    },
+    {
+      "target": "qs-wifi",
+      "hint": {
+        "ml": "\"Wi-Fi\" അമർത്തുക. അത് ഓൺ ആകും.",
+        "en": "Tap \"Wi-Fi\". It changes to On."
+      }
+    },
+    {
+      "target": "nav-home",
+      "hint": {
+        "ml": "താഴെ നടുവിലുള്ള ഹോം ബട്ടൺ അമർത്തുക. ഹോം സ്ക്രീൻ വരും.",
+        "en": "Tap Home, the middle button at the bottom. The home screen comes back."
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "hint": {
+            "ml": "ഹോമിലേക്ക് പോകാൻ താഴത്തെ അറ്റത്ത് നിന്ന് മുകളിലേക്ക് സ്വൈപ്പ് ചെയ്യുക. ഇവിടെ വര അമർത്തുക.",
+            "en": "Swipe up from the bottom edge to go home. Here, tap the line."
+          }
+        }
+      ]
+    }
+  ],
+  "todoReview": true
+}
