@@ -1,0 +1,43 @@
+{
+  "id": "torch-on-off",
+  "title": {
+    "ml": "ടോർച്ച് ഓണും ഓഫും ആക്കുക",
+    "en": "Turn the torch on and off"
+  },
+  "app": "home",
+  "steps": [
+    {
+      "target": "status-pull",
+      "hint": {
+        "ml": "സ്ക്രീനിന്റെ മുകളിൽ നിന്ന് താഴേക്ക് സ്വൈപ്പ് ചെയ്യുക. ഇവിടെ മുകളിലെ ബാർ അമർത്തുക.",
+        "en": "Swipe down from the top of the screen. Here, tap the top bar."
+      },
+      "vary": [
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "hint": {
+            "ml": "മുകളിൽ വലത് മൂലയിൽ നിന്ന് താഴേക്ക് സ്വൈപ്പ് ചെയ്യുക. ഇവിടെ മുകളിൽ വലതുവശത്തെ ചിഹ്നങ്ങൾ അമർത്തുക.",
+            "en": "Swipe down from the top right corner. Here, tap the icons at top right."
+          }
+        }
+      ]
+    },
+    {
+      "target": "qs-torch",
+      "hint": {
+        "ml": "\"Torch\" അമർത്തുക. ടോർച്ച് ഓൺ ആകും.",
+        "en": "Tap \"Torch\". The torch turns on."
+      }
+    },
+    {
+      "target": "qs-torch",
+      "hint": {
+        "ml": "വീണ്ടും \"Torch\" അമർത്തുക. ടോർച്ച് ഓഫ് ആകും.",
+        "en": "Tap \"Torch\" again. The torch turns off."
+      }
+    }
+  ],
+  "todoReview": true
+}
