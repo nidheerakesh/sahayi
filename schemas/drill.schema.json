@@ -20,7 +20,27 @@
         "required": ["target", "hint"],
         "properties": {
           "target": { "type": "string", "minLength": 1 },
-          "hint": { "$ref": "#/definitions/T" }
+          "hint": { "$ref": "#/definitions/T" },
+          "vary": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["hint"],
+              "anyOf": [{ "required": ["brand"] }, { "required": ["nav"] }],
+              "properties": {
+                "brand": {
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": { "enum": ["samsung", "xiaomi", "vivo", "oppo"] }
+                },
+                "nav": { "enum": ["buttons", "gestures"] },
+                "hint": { "$ref": "#/definitions/T" }
+              }
+            }
+          }
         }
       }
     },
