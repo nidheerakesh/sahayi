@@ -92,3 +92,54 @@ describe('fake phone frame', () => {
     expect(el(container, 'nav-back')).not.toHaveClass('sim-hl');
   });
 });
+
+describe('fake phone by brand', () => {
+  afterEach(cleanup);
+
+  const as = (brand: 'samsung' | 'xiaomi' | 'other', nav: 'buttons' | 'gestures' = 'buttons') =>
+    useStore.setState({ settings: { ...defaultSettings, lang: 'en', brand, nav } });
+
+  const order = (c: HTMLElement) => [...c.querySelectorAll('.sim-nav [data-sim]')].map((e) => e.getAttribute('data-sim'));
+
+  it('orders the Samsung buttons with Back on the right', () => {
+    as('samsung');
+    const { container } = render(<Frame start="home" hl={null} onTap={() => {}} />);
+    expect(order(container)).toEqual(['nav-recents', 'nav-home', 'nav-back']);
+    cleanup();
+    as('other');
+    const r = render(<Frame start="home" hl={null} onTap={() => {}} />);
+    expect(order(r.container)).toEqual(['nav-back', 'nav-home', 'nav-recents']);
+  });
+
+  it('opens the app drawer with search on Samsung', () => {
+    as('samsung');
+    const { container } = render(<Frame start="home" hl={null} onTap={() => {}} />);
+    fireEvent.click(el(container, 'more-apps'));
+    expect(screen.getByText('Search')).toBeInTheDocument();
+    expect(el(container, 'app-clock')).not.toBeNull();
+    expect(el(container, 'app-phone')).not.toBeNull();
+    fireEvent.click(el(container, 'app-clock'));
+    expect(screen.getByText('Alarm')).toBeInTheDocument();
+  });
+
+  it('shows a second home page on Xiaomi', () => {
+    as('xiaomi');
+    const { container } = render(<Frame start="home" hl={null} onTap={() => {}} />);
+    fireEvent.click(el(container, 'more-apps'));
+    expect(screen.queryByText('Search')).toBeNull();
+    expect(el(container, 'app-gallery')).not.toBeNull();
+    expect(el(container, 'app-phone')).toBeNull();
+  });
+
+  it('pulls down quick settings and turns the torch on from any screen', () => {
+    as('xiaomi', 'gestures');
+    const { container } = render(<Frame start="camera" hl={null} onTap={() => {}} />);
+    expect(el(container, 'status-pull')).toHaveClass('sim-pull-r');
+    fireEvent.click(el(container, 'status-pull'));
+    fireEvent.click(el(container, 'qs-torch'));
+    expect(el(container, 'qs-torch')).toHaveClass('on');
+    expect(screen.getAllByRole('img', { name: 'Torch' }).length).toBe(1);
+    fireEvent.click(el(container, 'nav-back'));
+    expect(el(container, 'shutter')).not.toBeNull();
+  });
+});
