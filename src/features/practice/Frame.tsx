@@ -83,7 +83,7 @@ export default function Frame({ start, hl, onTap }: Props) {
             </Tap>
           </div>
         ) : (
-          <Tap id="status-pull" className="sim-status sim-pull" label={t('practice.quick.open')} onClick={pull}>
+          <Tap id="status-pull" className="sim-status sim-pull" label={`10:30, ${t('practice.quick.open')}`} onClick={pull}>
             <span>10:30</span>
             {icons}
           </Tap>
