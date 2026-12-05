@@ -1,0 +1,329 @@
+---
+import "@fontsource/noto-sans/400.css";
+import "@fontsource/noto-sans/700.css";
+import "@fontsource/noto-sans-malayalam/400.css";
+import "@fontsource/noto-sans-malayalam/700.css";
+import Landing from "../layouts/Landing.astro";
+import { cfg, withBase, sourceExcerpt, blob } from "../lib/source";
+
+const raw = sourceExcerpt("content/lessons/1/l1-tap.json", 34, 44);
+const code = raw.split("\n").map((l) => l.replace(/^ {6}/, "")).join("\n");
+const total = 4;
+---
+
+<Landing title={`${cfg.name}: a smartphone, one step at a time`} description={cfg.description}>
+  <script slot="head" is:inline>
+    document.documentElement.classList.add("js");
+    try {
+      var l = localStorage.getItem("sahayi-lang");
+      if (l === "ml" || l === "en" || l === "both") document.documentElement.dataset.lang = l;
+    } catch (e) {}
+  </script>
+
+  <header class="bar">
+    <a class="brand" href={withBase("")} aria-label="Sahayi home">
+      <span class="brand__ml" lang="ml">സഹായി</span>
+      <span class="brand__en">Sahayi</span>
+    </a>
+    <div class="langs" role="group" aria-label="Language / ഭാഷ">
+      <button type="button" data-set-lang="ml" lang="ml">മലയാളം</button>
+      <button type="button" data-set-lang="en" lang="en">English</button>
+      <button type="button" data-set-lang="both" lang="ml">രണ്ടും</button>
+    </div>
+    <nav class="links" aria-label="Primary">
+      <a href={withBase("guide/")}>Guide</a>
+      <a href={cfg.repoUrl} rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <div class="stage" data-stage>
+    <ol class="dots" aria-label="Steps" data-dots>
+      {Array.from({ length: total }, (_, i) => <li data-dot={i}><span class="sr-only">Step {i + 1}</span></li>)}
+    </ol>
+
+    <section class="step" id="s1" data-step aria-labelledby="h1">
+      <div class="copy">
+        <p class="count"><span class="t" lang="ml">ഘട്ടം 1 / 4</span><span class="t" lang="en">Step 1 of 4</span></p>
+        <h1 id="h1" tabindex="-1">
+          <span class="t" lang="ml">സഹായി: ഓരോ ഘട്ടമായി, സ്മാർട്ട്ഫോൺ പഠിക്കാം.</span>
+          <span class="t" lang="en">Sahayi teaches a smartphone, one step at a time.</span>
+        </h1>
+        <p class="sub">
+          <span class="t" lang="ml">കേരളത്തിലെ മുതിർന്നവർക്കായി, ആൻഡ്രോയിഡ് ഫോണിൽ.</span>
+          <span class="t" lang="en">For seniors in Kerala, on an Android phone. Built to work offline and install like an app.</span>
+        </p>
+        <p class="status"><span class="dot" aria-hidden="true"></span><span><span class="t" lang="ml">അഞ്ച് തലങ്ങളിലായി പാഠങ്ങൾ. മലയാളം പരിശോധനയ്ക്ക് കാത്തിരിക്കുന്നു.</span><span class="t" lang="en">Five levels of lessons. Malayalam awaiting review.</span></span></p>
+      </div>
+      <figure class="phone" data-draw-root>
+        <svg viewBox="0 0 290 460" role="img" aria-label="A phone screen reading: Press the power button on the side. The power button on the phone's right edge is circled.">
+          <rect x="10" y="10" width="232" height="440" rx="40" class="body"/>
+          <rect x="241" y="122" width="9" height="64" rx="3" class="body"/>
+          <rect x="22" y="22" width="208" height="416" rx="30" class="screen"/>
+          <g class="pdots"><circle cx="100" cy="58" r="5.5" class="on"/><circle cx="126" cy="58" r="5.5"/><circle cx="152" cy="58" r="5.5"/></g>
+          <g class="ptxt" text-anchor="middle">
+            <text x="126" y="150" font-size="17" font-weight="700" lang="ml">വശത്തുള്ള ഓൺ</text>
+            <text x="126" y="178" font-size="17" font-weight="700" lang="ml">ബട്ടൺ അമർത്തുക.</text>
+            <text x="126" y="222" font-size="17" font-weight="700" lang="en" class="m">Press the power button</text>
+            <text x="126" y="246" font-size="17" font-weight="700" lang="en" class="m">on the side.</text>
+          </g>
+          <rect x="40" y="370" width="172" height="52" rx="16" class="pbtn"/>
+          <text x="126" y="404" text-anchor="middle" font-size="19" font-weight="700" class="pbtn-t" lang="ml">അടുത്തത്</text>
+          <circle cx="246" cy="154" r="26" pathLength="1" class="ring halo"/>
+          <circle cx="246" cy="154" r="26" pathLength="1" class="ring ink"/>
+        </svg>
+      </figure>
+    </section>
+
+    <section class="step" id="s2" data-step aria-labelledby="h2">
+      <div class="copy">
+        <p class="count"><span class="t" lang="ml">ഘട്ടം 2 / 4</span><span class="t" lang="en">Step 2 of 4</span></p>
+        <h2 id="h2" tabindex="-1">
+          <span class="t" lang="ml">മലയാളം, English, അല്ലെങ്കിൽ രണ്ടും.</span>
+          <span class="t" lang="en">Malayalam, English, or both.</span>
+        </h2>
+        <p class="sub">
+          <span class="t" lang="ml">ആദ്യം മലയാളം, താഴെ അതേ വലുപ്പത്തിൽ ഇംഗ്ലീഷ്. ഏത് സ്ക്രീനിലും ഭാഷ മാറ്റാം.</span>
+          <span class="t" lang="en">Malayalam first, English below at the same size. Switch language on any screen.</span>
+        </p>
+      </div>
+      <figure class="phone">
+        <svg viewBox="0 0 290 460" role="img" aria-label="A phone home screen with two big buttons, Learn and Help, each labelled in Malayalam with English below.">
+          <rect x="10" y="10" width="232" height="440" rx="40" class="body"/>
+          <rect x="22" y="22" width="208" height="416" rx="30" class="screen"/>
+          <g class="ptxt" text-anchor="middle">
+            <text x="126" y="84" font-size="22" font-weight="700" lang="ml">ഹോം</text>
+            <text x="126" y="110" font-size="19" font-weight="700" lang="en" class="m">Home</text>
+          </g>
+          <rect x="40" y="150" width="172" height="92" rx="16" class="pbtn"/>
+          <g text-anchor="middle" class="pbtn-t">
+            <text x="126" y="190" font-size="22" font-weight="700" lang="ml">പഠിക്കാം</text>
+            <text x="126" y="220" font-size="19" font-weight="700" lang="en">Learn</text>
+          </g>
+          <rect x="41.5" y="270" width="169" height="89" rx="16" class="obtn"/>
+          <g text-anchor="middle" class="ptxt">
+            <text x="126" y="310" font-size="22" font-weight="700" lang="ml">സഹായം</text>
+            <text x="126" y="340" font-size="19" font-weight="700" lang="en" class="m">Help</text>
+          </g>
+        </svg>
+      </figure>
+    </section>
+
+    <section class="step" id="s3" data-step aria-labelledby="h3">
+      <div class="copy">
+        <p class="count"><span class="t" lang="ml">ഘട്ടം 3 / 4</span><span class="t" lang="en">Step 3 of 4</span></p>
+        <h2 id="h3" tabindex="-1">
+          <span class="t" lang="ml">ഇവിടെ ഒന്നും കേടാകില്ല.</span>
+          <span class="t" lang="en">You can't break anything here.</span>
+        </h2>
+        <p class="sub">
+          <span class="t" lang="ml">തൊട്ടാൽ മതി. സമയപരിധിയില്ല. എല്ലാ സ്ക്രീനിലും പിന്നോട്ടും ഹോമും ഉണ്ട്.</span>
+          <span class="t" lang="en">Taps only. No timers, no swiping. Back and Home are on every screen.</span>
+        </p>
+      </div>
+      <figure class="phone">
+        <svg viewBox="0 0 290 460" role="img" aria-label="A phone screen reading: You can't break anything here, with a green tick, and Back and Home buttons at the bottom.">
+          <rect x="10" y="10" width="232" height="440" rx="40" class="body"/>
+          <rect x="22" y="22" width="208" height="416" rx="30" class="screen"/>
+          <g class="ptxt" text-anchor="middle">
+            <text x="126" y="96" font-size="19" font-weight="700" lang="ml">ഇവിടെ ഒന്നും</text>
+            <text x="126" y="122" font-size="19" font-weight="700" lang="ml">കേടാകില്ല.</text>
+            <text x="126" y="162" font-size="17" font-weight="700" lang="en" class="m">You can't break</text>
+            <text x="126" y="186" font-size="17" font-weight="700" lang="en" class="m">anything here.</text>
+          </g>
+          <circle cx="126" cy="262" r="38" fill="none" class="okc" stroke-width="7"/>
+          <path d="M108 262 l14 14 l26 -30" fill="none" class="okc" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="36" y="364" width="84" height="56" rx="16" class="obtn"/>
+          <rect x="132" y="364" width="84" height="56" rx="16" class="obtn"/>
+          <g class="ptxt" text-anchor="middle" font-size="17" font-weight="700">
+            <text x="78" y="398" lang="en" class="m">Back</text>
+            <text x="174" y="398" lang="en" class="m">Home</text>
+          </g>
+        </svg>
+      </figure>
+    </section>
+
+    <section class="step" id="s4" data-step aria-labelledby="h4">
+      <div class="copy">
+        <p class="count"><span class="t" lang="ml">ഘട്ടം 4 / 4</span><span class="t" lang="en">Step 4 of 4</span></p>
+        <h2 id="h4" tabindex="-1">
+          <span class="t" lang="ml">വീട്ടിലുള്ള ഒരാൾക്ക് പാഠങ്ങൾ എഴുതാം.</span>
+          <span class="t" lang="en">A family member can write the lessons.</span>
+        </h2>
+        <p class="sub">
+          <span class="t" lang="ml">പാഠങ്ങൾ ലളിതമായ JSON ഫയലുകളാണ്. എങ്ങനെ എഴുതാമെന്ന് ഗൈഡിൽ ഉണ്ട്.</span>
+          <span class="t" lang="en">Lessons are plain JSON files. The guide explains how to write one.</span>
+        </p>
+        <p class="cta">
+          <a class="btn-primary" href={withBase("guide/")}>
+            <span class="t" lang="ml">ഗൈഡ് വായിക്കുക</span><span class="t" lang="en">Read the guide</span>
+          </a>
+        </p>
+        <p class="alt"><a href={cfg.repoUrl} rel="noopener">GitHub</a></p>
+      </div>
+      <figure class="code">
+        <figcaption>A step from the "Tap the screen" lesson, <a href={blob("content/lessons/1/l1-tap.json")}>content/lessons/1/l1-tap.json</a></figcaption>
+        <pre><code lang="ml">{code}</code></pre>
+      </figure>
+    </section>
+
+    <div class="ctl" data-ctl hidden>
+      <button type="button" class="sec" data-home><span class="t" lang="ml">ഹോം</span><span class="t" lang="en">Home</span></button>
+      <button type="button" class="sec" data-back><span class="t" lang="ml">പിന്നോട്ട്</span><span class="t" lang="en">Back</span></button>
+      <button type="button" class="pri" data-next><span class="t" lang="ml">അടുത്തത്</span><span class="t" lang="en">Next</span></button>
+    </div>
+    <p class="sr-only" aria-live="polite" data-live></p>
+  </div>
+
+  <footer class="foot">
+    <p>{cfg.footnote}</p>
+    <p><a href={withBase("guide/")}>Guide</a> <a href={cfg.repoUrl} rel="noopener">GitHub</a></p>
+  </footer>
+
+  <script>
+    const root = document.documentElement;
+    const btns = document.querySelectorAll<HTMLButtonElement>("[data-set-lang]");
+    const setLang = (l: string, save = true) => {
+      root.dataset.lang = l;
+      btns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.setLang === l)));
+      if (save) try { localStorage.setItem("sahayi-lang", l); } catch {}
+    };
+    btns.forEach((b) => b.addEventListener("click", () => setLang(b.dataset.setLang!)));
+    setLang(root.dataset.lang ?? "both", false);
+
+    const steps = [...document.querySelectorAll<HTMLElement>("[data-step]")];
+    const dots = [...document.querySelectorAll<HTMLElement>("[data-dot]")];
+    const ctl = document.querySelector<HTMLElement>("[data-ctl]")!;
+    const next = ctl.querySelector<HTMLButtonElement>("[data-next]")!;
+    const back = ctl.querySelector<HTMLButtonElement>("[data-back]")!;
+    const home = ctl.querySelector<HTMLButtonElement>("[data-home]")!;
+    const live = document.querySelector<HTMLElement>("[data-live]")!;
+    let cur = 0;
+    const show = (i: number, focus: boolean) => {
+      cur = Math.max(0, Math.min(steps.length - 1, i));
+      steps.forEach((s, k) => {
+        s.hidden = k !== cur;
+        s.classList.toggle("is-active", k === cur);
+      });
+      dots.forEach((d, k) => d.classList.toggle("on", k === cur));
+      next.hidden = cur === steps.length - 1;
+      back.disabled = cur === 0;
+      home.disabled = cur === 0;
+      history.replaceState(null, "", cur === 0 ? location.pathname + location.search : `#s${cur + 1}`);
+      live.textContent = `Step ${cur + 1} of ${steps.length}`;
+      if (focus) steps[cur].querySelector<HTMLElement>("h1, h2")?.focus({ preventScroll: true });
+    };
+    root.classList.add("stepped");
+    ctl.hidden = false;
+    next.addEventListener("click", () => show(cur + 1, true));
+    back.addEventListener("click", () => show(cur - 1, true));
+    home.addEventListener("click", () => show(0, true));
+    const m = /^#s([1-4])$/.exec(location.hash);
+    show(m ? Number(m[1]) - 1 : 0, false);
+    if (m) scrollTo(0, 0);
+  </script>
+</Landing>
+
+<style is:global>
+  :root {
+    color-scheme: light dark;
+    --bg: light-dark(#ffffff, #000000);
+    --fg: light-dark(#111111, #ffffff);
+    --mu: light-dark(#333333, #e8e8e8);
+    --pr: light-dark(#0b4f9c, #ffdd00);
+    --on-pr: light-dark(#ffffff, #000000);
+    --soft: light-dark(#eef3fa, #141414);
+    --line: light-dark(#111111, #ffffff);
+    --ok: light-dark(#0a5c2b, #7dff9a);
+    --mari: #ffbf00;
+    --font: "Noto Sans", "Noto Sans Malayalam", system-ui, sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { font-family: var(--font); font-size: 100%; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-size: 1.25rem; line-height: 1.5; overflow-x: clip; }
+  h1, h2, p, figure, ol { margin: 0; padding: 0; }
+  a { color: var(--pr); text-underline-offset: 0.25em; }
+  :focus-visible { outline: 4px solid var(--mari); outline-offset: 3px; border-radius: 6px; }
+  h1:focus, h2:focus { outline: none; }
+  .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  .t { display: block; }
+  html[data-lang="ml"] .t[lang="en"], html[data-lang="en"] .t[lang="ml"] { display: none; }
+  html[data-lang="ml"] svg [lang="en"], html[data-lang="en"] svg [lang="ml"] { display: none; }
+
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; max-width: 72rem; margin: 0 auto; padding: 1rem 1rem 0; }
+  .brand { display: inline-flex; align-items: baseline; gap: 0.6rem; color: var(--fg); text-decoration: none; font-weight: 700; min-height: 44px; align-items: center; }
+  .brand__ml { font-size: 1.6rem; color: var(--pr); }
+  .brand__en { font-size: 1.25rem; }
+  .langs { display: flex; gap: 0.5rem; margin-left: auto; }
+  .langs button { min-height: 44px; padding: 0.35rem 0.9rem; border: 2px solid var(--line); border-radius: 999px; background: var(--bg); color: var(--fg); font: inherit; font-size: 1rem; font-weight: 700; cursor: pointer; }
+  .langs button[aria-pressed="true"] { background: var(--pr); color: var(--on-pr); border-color: var(--pr); }
+  .links { display: flex; gap: 1rem; }
+  .links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+  html:not(.js) .langs { display: none; }
+  .links { margin-left: auto; }
+  html.js .links { margin-left: 0; }
+
+  .stage { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1rem 0; }
+  .dots { display: none; list-style: none; gap: 0.75rem; margin-bottom: 1.5rem; }
+  html.stepped .dots { display: flex; }
+  .dots li { width: 18px; height: 18px; border-radius: 50%; border: 3px solid var(--line); }
+  .dots li.on { background: var(--pr); border-color: var(--pr); }
+
+  .step { display: grid; gap: 2rem; align-items: center; padding: 1.5rem 0 3rem; border-top: 2px solid var(--line); }
+  html.stepped .step { border-top: 0; padding-top: 0; min-height: 34rem; }
+  .step[hidden] { display: none; }
+  .count { font-weight: 700; color: var(--mu); margin-bottom: 0.75rem; }
+  h1, h2 { font-size: clamp(1.75rem, 1.2rem + 2.2vw, 2.6rem); line-height: 1.2; font-weight: 700; margin-bottom: 1rem; }
+  h1 .t + .t, h2 .t + .t { margin-top: 0.15em; }
+  .sub { color: var(--mu); max-width: 34rem; }
+  .sub .t + .t { margin-top: 0.25rem; }
+  .status { display: flex; align-items: center; gap: 0.75rem; margin-top: 1.5rem; font-weight: 700; }
+  .dot { width: 18px; height: 18px; border-radius: 50%; background: var(--mari); border: 3px solid var(--line); flex: none; }
+  .cta { margin-top: 1.5rem; }
+  .btn-primary { display: inline-flex; flex-direction: column; justify-content: center; min-height: 56px; padding: 0.5rem 1.75rem; border-radius: 16px; background: var(--pr); color: var(--on-pr); font-weight: 700; text-decoration: none; }
+  .btn-primary:hover { text-decoration: underline; }
+  .alt { margin-top: 1rem; }
+
+  .phone { width: min(100%, 280px); justify-self: center; }
+  .phone svg { width: 100%; height: auto; overflow: visible; }
+  .body { fill: light-dark(#111111, #3a3a3a); }
+  .screen { fill: var(--bg); }
+  .ptxt text, .ptxt { fill: var(--fg); }
+  .pbtn { fill: var(--pr); }
+  .pbtn-t, .pbtn-t text { fill: var(--on-pr); }
+  .obtn { fill: var(--bg); stroke: var(--line); stroke-width: 3; }
+  .okc { stroke: var(--ok); }
+  .pdots circle { fill: none; stroke: var(--line); stroke-width: 2.5; }
+  .pdots circle.on { fill: var(--pr); stroke: var(--pr); }
+  .ring { fill: none; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+  .halo { stroke: var(--mari); stroke-width: 11; }
+  .ink { stroke: #111; stroke-width: 3; }
+  html.stepped .ring { stroke-dashoffset: 1; }
+  html.stepped .step.is-active .ring { animation: draw 0.9s 0.35s var(--ease, ease-out) forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  html.stepped .step.is-active .copy, html.stepped .step.is-active .phone, html.stepped .step.is-active .code { animation: rise 0.35s ease-out both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+
+  .code { min-width: 0; }
+  .code figcaption { color: var(--mu); font-size: 1rem; margin-bottom: 0.5rem; }
+  .code pre { margin: 0; padding: 1rem 1.25rem; border: 2px solid var(--line); border-radius: 16px; background: var(--soft); overflow-x: auto; font: 0.95rem/1.6 ui-monospace, SFMono-Regular, Menlo, "Noto Sans Malayalam", monospace; }
+
+  .ctl { position: sticky; bottom: 0; display: flex; flex-wrap: wrap; gap: 1rem; padding: 1rem 0; background: var(--bg); border-top: 2px solid var(--line); }
+  .ctl[hidden] { display: none; }
+  .ctl button { min-height: 56px; min-width: 56px; padding: 0.4rem 1.5rem; border-radius: 16px; font: inherit; font-weight: 700; cursor: pointer; border: 2px solid var(--line); background: var(--bg); color: var(--fg); }
+  .ctl button:disabled { opacity: 0.5; cursor: default; }
+  .ctl .pri { background: var(--pr); border-color: var(--pr); color: var(--on-pr); margin-left: auto; }
+  .ctl .pri[hidden] { display: none; }
+
+  .foot { max-width: 72rem; margin: 2rem auto 0; padding: 1.5rem 1rem 2.5rem; border-top: 2px solid var(--line); color: var(--mu); font-size: 1rem; display: grid; gap: 0.75rem; }
+  .foot p:last-child { display: flex; gap: 1.25rem; }
+
+  @media (min-width: 880px) {
+    .step { grid-template-columns: 1.1fr 0.9fr; gap: 3rem; }
+    html.stepped .step { min-height: 30rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html.stepped .ring { stroke-dashoffset: 0; }
+    html.stepped .step.is-active .ring, html.stepped .step.is-active .copy, html.stepped .step.is-active .phone, html.stepped .step.is-active .code { animation: none; }
+  }
+</style>

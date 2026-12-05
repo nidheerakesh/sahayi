@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Sahayi (സഹായി): an offline-first web app that teaches seniors to use an Android smartphone in Malayalam and English. A drawn phone screen shows one lesson step with the power button circled.">
+</p>
+
 # Sahayi (സഹായി)
 
 Sahayi teaches seniors to use an Android smartphone, one small step at a time, in Malayalam and English. It is a web app that can be added to the phone's home screen and keeps working without internet once the lessons are saved. The lessons cover the basics, messages and email, search and maps, payments and online services, and how to stay safe from scams. A practice screen shows a fake phone, so the learner can tap through common tasks without changing anything real.
