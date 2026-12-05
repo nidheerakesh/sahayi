@@ -1,35 +1,51 @@
 import Icon from '../../../components/Icon';
-import { lookup } from '../../../lib/i18n';
-import { appIcon } from '../model';
+import { useT } from '../../../lib/i18n';
 import { useSim } from '../sim';
+import { hasDrawer } from '../skin';
 import Tap from '../Tap';
+import Tile from './Tile';
+import type { AppName } from './Tile';
 
-const order = ['phone', 'contacts', 'messages', 'chat', 'camera', 'settings', 'pay'] as const;
-
-const colour: Record<(typeof order)[number], string> = {
-  phone: '#2e7d32',
-  contacts: '#1565c0',
-  messages: '#6a1b9a',
-  chat: '#00838f',
-  camera: '#546e7a',
-  settings: '#ad1457',
-  pay: '#ef6c00',
-};
+const grid: AppName[] = ['contacts', 'chat', 'settings', 'pay'];
+const dock: AppName[] = ['phone', 'messages', 'camera'];
 
 export default function Home() {
-  const { go } = useSim();
+  const t = useT();
+  const { go, skin } = useSim();
+  const drawer = hasDrawer(skin);
   return (
-    <div className="sim-grid">
-      {order.map((app) => (
-        <Tap key={app} id={`app-${app}`} className="sim-tile" onClick={() => go(app)}>
-          <span className="sim-tile-ic" style={{ background: colour[app] }}>
-            <Icon name={appIcon[app]} size={36} />
-          </span>
-          <span className="sim-tile-t" lang="en">
-            {lookup('en', `practice.app.${app}`)}
-          </span>
-        </Tap>
-      ))}
+    <div className="sim-home">
+      <div className="sim-clockw" aria-hidden="true">
+        <span className="sim-clockw-t">10:30</span>
+        <span>{t('practice.home.date')}</span>
+      </div>
+      <div className="sim-grid">
+        {grid.map((a) => (
+          <Tile key={a} app={a} />
+        ))}
+      </div>
+      <div className="sim-more">
+        {drawer ? (
+          <Tap id="more-apps" className="sim-up" label={t('practice.home.allApps')} onClick={() => go('apps')}>
+            <Icon name="keyboard_arrow_up" size={32} />
+          </Tap>
+        ) : (
+          <>
+            <span className="sim-dots" aria-hidden="true">
+              <span className="on" />
+              <span />
+            </span>
+            <Tap id="more-apps" className="sim-up" label={t('practice.home.nextPage')} onClick={() => go('apps')}>
+              <Icon name="chevron_right" size={32} />
+            </Tap>
+          </>
+        )}
+      </div>
+      <div className="sim-dock">
+        {dock.map((a) => (
+          <Tile key={a} app={a} />
+        ))}
+      </div>
     </div>
   );
 }
