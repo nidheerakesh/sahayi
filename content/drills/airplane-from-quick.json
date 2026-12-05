@@ -1,0 +1,43 @@
+{
+  "id": "airplane-from-quick",
+  "title": {
+    "ml": "മുകളിൽ നിന്ന് എയർപ്ലെയിൻ മോഡ്",
+    "en": "Airplane mode from the top"
+  },
+  "app": "home",
+  "steps": [
+    {
+      "target": "status-pull",
+      "hint": {
+        "ml": "സ്ക്രീനിന്റെ മുകളിൽ നിന്ന് താഴേക്ക് സ്വൈപ്പ് ചെയ്യുക. ഇവിടെ മുകളിലെ ബാർ അമർത്തുക.",
+        "en": "Swipe down from the top of the screen. Here, tap the top bar."
+      },
+      "vary": [
+        {
+          "brand": [
+            "xiaomi"
+          ],
+          "hint": {
+            "ml": "മുകളിൽ വലത് മൂലയിൽ നിന്ന് താഴേക്ക് സ്വൈപ്പ് ചെയ്യുക. ഇവിടെ മുകളിൽ വലതുവശത്തെ ചിഹ്നങ്ങൾ അമർത്തുക.",
+            "en": "Swipe down from the top right corner. Here, tap the icons at top right."
+          }
+        }
+      ]
+    },
+    {
+      "target": "qs-airplane",
+      "hint": {
+        "ml": "\"Airplane mode\" അമർത്തുക. കോളുകൾ നിൽക്കും.",
+        "en": "Tap \"Airplane mode\". Calls stop for now."
+      }
+    },
+    {
+      "target": "qs-airplane",
+      "hint": {
+        "ml": "വീണ്ടും \"Airplane mode\" അമർത്തുക. കോളുകൾ തിരികെ വരും.",
+        "en": "Tap \"Airplane mode\" again. Calls work again."
+      }
+    }
+  ],
+  "todoReview": true
+}

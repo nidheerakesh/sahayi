@@ -8,7 +8,12 @@ export type SimScreen =
   | 'camera'
   | 'settings'
   | 'pay'
-  | 'pay-confirm';
+  | 'pay-confirm'
+  | 'apps'
+  | 'quick'
+  | 'clock'
+  | 'calculator'
+  | 'gallery';
 
 export const targets = {
   'app-phone': 'home',
@@ -21,6 +26,15 @@ export const targets = {
   'nav-back': 'home',
   'nav-home': 'home',
   'nav-recents': 'home',
+  'more-apps': 'home',
+  'status-pull': 'home',
+  'app-clock': 'apps',
+  'app-calculator': 'apps',
+  'app-gallery': 'apps',
+  'qs-wifi': 'quick',
+  'qs-bluetooth': 'quick',
+  'qs-torch': 'quick',
+  'qs-airplane': 'quick',
   'key-0': 'phone',
   'key-1': 'phone',
   'key-2': 'phone',

@@ -15,6 +15,11 @@ const opens: Record<string, SimScreen> = {
   'thread-amma': 'chat',
   'thread-ravi': 'chat',
   'pay-contact': 'pay-confirm',
+  'more-apps': 'apps',
+  'status-pull': 'quick',
+  'app-clock': 'clock',
+  'app-calculator': 'calculator',
+  'app-gallery': 'gallery',
 };
 
 const walk = (start: SimScreen, ids: string[]): string | null => {
@@ -24,7 +29,7 @@ const walk = (start: SimScreen, ids: string[]): string | null => {
   let num = false;
   for (const id of ids) {
     if (!isTarget(id)) return `unknown target ${id}`;
-    const nav = id === 'nav-back' || id === 'nav-home';
+    const nav = id === 'nav-back' || id === 'nav-home' || id === 'status-pull';
     if (!nav && screenOf(id) !== top()) return `${id} is not on screen ${top()}`;
     if (id.startsWith('preset-name')) name = true;
     if (id.startsWith('preset-number')) num = true;
@@ -58,8 +63,10 @@ describe('practice drill files', () => {
       expect(d.steps.length, d.id).toBeGreaterThanOrEqual(2);
       expect(d.steps.length, d.id).toBeLessThanOrEqual(6);
       for (const s of d.steps) {
-        expect(s.hint.ml.length, d.id).toBeLessThanOrEqual(140);
-        expect(s.hint.en.length, d.id).toBeLessThanOrEqual(140);
+        for (const h of [s.hint, ...(s.vary ?? []).map((v) => v.hint)]) {
+          expect(h.ml.length, d.id).toBeLessThanOrEqual(140);
+          expect(h.en.length, d.id).toBeLessThanOrEqual(140);
+        }
       }
     }
   });

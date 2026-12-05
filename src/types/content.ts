@@ -81,6 +81,8 @@ export type Drill = {
   id: string;
   title: T;
   app: DrillApp;
-  steps: { target: string; hint: T }[];
+  steps: DrillStep[];
   todoReview?: boolean;
 };
+
+export type DrillStep = { target: string; hint: T; vary?: { brand?: Brand[]; nav?: Nav; hint: T }[] };

@@ -469,3 +469,312 @@
 .sim-done h2 {
   margin: 0;
 }
+
+.sim-pull {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.sim-status.sim-pull {
+  width: 100%;
+  height: var(--target);
+}
+
+.sim-status:has(.sim-pull-r) {
+  height: var(--target);
+}
+
+.sim-pull-r {
+  display: flex;
+  align-items: center;
+  min-height: var(--target);
+  padding: 0 8px;
+}
+
+.sim-wall {
+  --wall-a: #1b3a5c;
+  --wall-b: #0d1b2a;
+  background: linear-gradient(160deg, var(--wall-a), var(--wall-b));
+  color: #ffffff;
+  padding: 8px 12px;
+}
+
+.sim-skin-samsung .sim-wall {
+  --wall-a: #22305e;
+  --wall-b: #0e1430;
+}
+
+.sim-skin-xiaomi .sim-wall {
+  --wall-a: #13423f;
+  --wall-b: #08201e;
+}
+
+.sim-skin-vivo .sim-wall {
+  --wall-a: #1d2f6b;
+  --wall-b: #0a1233;
+}
+
+.sim-skin-oppo .sim-wall {
+  --wall-a: #1f4a2b;
+  --wall-b: #0b2212;
+}
+
+.sim-home {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sim-home .sim-grid {
+  gap: 4px 12px;
+}
+
+.sim-clockw {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sim-skin-xiaomi .sim-clockw,
+.sim-skin-vivo .sim-clockw {
+  align-items: flex-start;
+}
+
+.sim-clockw-t {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.sim-wall .sim-tile {
+  color: #ffffff;
+}
+
+.sim-skin-samsung .sim-tile-ic {
+  border-radius: 22px;
+}
+
+.sim-skin-oppo .sim-tile-ic {
+  border-radius: 50%;
+}
+
+.sim-skin-vivo .sim-tile-ic {
+  border-radius: 20px;
+}
+
+.sim-skin-stock .sim-tile-ic {
+  border-radius: 50%;
+}
+
+.sim-more {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.sim-up {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--target);
+  min-height: var(--target);
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.sim-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.sim-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.sim-dots span.on {
+  background: #ffffff;
+}
+
+.sim-dock {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 4px 0 0;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.sim-skin-xiaomi .sim-dock,
+.sim-skin-vivo .sim-dock {
+  background: transparent;
+}
+
+.sim-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.sim-big {
+  margin: 0;
+  font-size: 56px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.sim-photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.sim-photo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  background: var(--line);
+}
+
+.sim-qs {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sim-bright {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+.sim-bright-bar {
+  flex: 1;
+  height: 8px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--primary) 60%, var(--line) 60%);
+}
+
+.sim-qs-tiles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.sim-qt {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-height: 80px;
+  padding: 10px 12px;
+  border: 2px solid var(--line);
+  border-radius: 24px;
+  background: var(--bg);
+  text-align: left;
+  cursor: pointer;
+}
+
+.sim-qt.on {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.sim-qt-t {
+  font-weight: 700;
+}
+
+.sim-qt-s {
+  font-size: 18px;
+}
+
+.sim-qs-samsung {
+  flex-direction: column-reverse;
+}
+
+.sim-qs-samsung .sim-qs-tiles {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.sim-qs-samsung .sim-qt,
+.sim-qs-xiaomi .sim-qt:nth-child(n + 3),
+.sim-qs-oppo .sim-qt:nth-child(n + 3) {
+  align-items: center;
+  padding: 4px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: center;
+}
+
+.sim-qs-samsung .sim-qt-ic,
+.sim-qs-xiaomi .sim-qt:nth-child(n + 3) .sim-qt-ic,
+.sim-qs-oppo .sim-qt:nth-child(n + 3) .sim-qt-ic {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border: 2px solid var(--line);
+  border-radius: 50%;
+}
+
+.sim-qs-samsung .sim-qt.on,
+.sim-qs-xiaomi .sim-qt.on:nth-child(n + 3),
+.sim-qs-oppo .sim-qt.on:nth-child(n + 3) {
+  background: transparent;
+  color: inherit;
+}
+
+.sim-qs-samsung .sim-qt.on .sim-qt-ic,
+.sim-qs-xiaomi .sim-qt.on:nth-child(n + 3) .sim-qt-ic,
+.sim-qs-oppo .sim-qt.on:nth-child(n + 3) .sim-qt-ic {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.sim-qs-samsung .sim-qt-t,
+.sim-qs-samsung .sim-qt-s {
+  font-size: 16px;
+}
+
+.sim-qs-xiaomi .sim-qt:nth-child(-n + 2) {
+  min-height: 120px;
+  border-radius: 28px;
+}
+
+.sim-qs-xiaomi .sim-qt:nth-child(n + 3),
+.sim-qs-oppo .sim-qt:nth-child(n + 3) {
+  grid-column: span 1;
+}
+
+.sim-qs-vivo .sim-qt {
+  border-radius: 16px;
+}
+
+.sim-qs-oppo .sim-qt:nth-child(-n + 2) {
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  border-radius: 999px;
+}

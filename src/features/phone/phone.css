@@ -11,3 +11,9 @@
   max-width: 100%;
   height: auto;
 }
+
+.phone-detect {
+  padding: 12px;
+  border: 2px solid var(--primary);
+  border-radius: var(--radius);
+}

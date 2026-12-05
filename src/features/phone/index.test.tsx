@@ -1,4 +1,4 @@
-import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import App from '../../App';
@@ -57,5 +57,58 @@ describe('phone setup screen', () => {
     fireEvent.click(screen.getByTestId('done'));
     expect(window.location.hash).toBe('#/');
     window.location.hash = '';
+  });
+});
+
+describe('phone model detection', () => {
+  beforeEach(reset);
+  afterEach(() => {
+    cleanup();
+    vi.unstubAllGlobals();
+  });
+
+  const mount = () =>
+    render(
+      <MemoryRouter>
+        <Feature />
+      </MemoryRouter>,
+    );
+
+  const hint = (model: string) =>
+    vi.stubGlobal('navigator', {
+      ...navigator,
+      userAgent: 'Mozilla/5.0 (Linux; Android 10; K)',
+      userAgentData: { getHighEntropyValues: async () => ({ model }) },
+    });
+
+  it('offers the detected brand and saves it on Yes', async () => {
+    hint('SM-A515F');
+    useStore.setState({ settings: { ...defaultSettings, lang: 'en' } });
+    mount();
+    expect(await screen.findByTestId('detect')).toHaveTextContent('This looks like a Samsung phone (SM-A515F)');
+    fireEvent.click(screen.getByTestId('detect-yes'));
+    expect(useStore.getState().settings.brand).toBe('samsung');
+    expect(screen.queryByTestId('detect')).toBeNull();
+  });
+
+  it('hides the guess on No without saving', async () => {
+    hint('CPH2239');
+    mount();
+    fireEvent.click(await screen.findByTestId('detect-no'));
+    expect(screen.queryByTestId('detect')).toBeNull();
+    expect(useStore.getState().settings.brand).toBe('');
+  });
+
+  it('shows nothing for an unknown model or once a brand is set', async () => {
+    hint('Pixel 7');
+    mount();
+    await Promise.resolve();
+    expect(screen.queryByTestId('detect')).toBeNull();
+    cleanup();
+    hint('SM-A515F');
+    useStore.setState({ settings: { ...defaultSettings, brand: 'xiaomi' } });
+    mount();
+    await Promise.resolve();
+    expect(screen.queryByTestId('detect')).toBeNull();
   });
 });

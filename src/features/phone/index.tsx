@@ -1,9 +1,11 @@
-import { useId } from 'react';
+import { useEffect, useId, useState } from 'react';
 import type { ReactNode } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import Icon from '../../components/Icon';
 import LangText from '../../components/LangText';
 import Screen from '../../components/Screen';
+import { brandOf, detectModel } from '../../lib/detect';
+import { lookup } from '../../lib/i18n';
 import { useStore } from '../../store';
 import type { Settings } from '../../store';
 import '../settings/settings.css';
@@ -95,8 +97,44 @@ export default function Feature() {
   const nav = useNavigate();
   const loc = useLocation();
   const done = () => (loc.key === 'default' ? nav('/') : nav(-1));
+  const [model, setModel] = useState('');
+  const [no, setNo] = useState(false);
+  const guess = brandOf(model);
+
+  useEffect(() => {
+    let live = true;
+    void detectModel().then((m) => {
+      if (live) setModel(m);
+    });
+    return () => {
+      live = false;
+    };
+  }, []);
+
   return (
     <Screen titleKey="route.phone">
+      {guess && st.brand === '' && !no ? (
+        <section className="stg-sec phone-detect" data-testid="detect">
+          <LangText as="p" k="phone.detect" vars={{ brand: lookup('en', `phone.brand.${guess}`), model }} />
+          <button
+            type="button"
+            className="big primary"
+            onClick={() => setSettings({ brand: guess })}
+            data-testid="detect-yes"
+          >
+            <Icon name="check" />
+            <span className="big-t">
+              <LangText k="phone.detect.yes" />
+            </span>
+          </button>
+          <button type="button" className="big secondary" onClick={() => setNo(true)} data-testid="detect-no">
+            <Icon name="close" />
+            <span className="big-t">
+              <LangText k="phone.detect.no" />
+            </span>
+          </button>
+        </section>
+      ) : null}
       <Q
         k="phone.brand.q"
         hint="phone.brand.hint"

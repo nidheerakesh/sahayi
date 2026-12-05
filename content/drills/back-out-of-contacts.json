@@ -1,0 +1,70 @@
+{
+  "id": "back-out-of-contacts",
+  "title": {
+    "ml": "Back കൊണ്ട് പുറത്തുകടക്കുക",
+    "en": "Leave with Back"
+  },
+  "app": "contacts",
+  "steps": [
+    {
+      "target": "contact-add",
+      "hint": {
+        "ml": "\"Add contact\" അമർത്തുക. പുതിയ ഫോം തുറക്കും.",
+        "en": "Tap \"Add contact\". A new form opens."
+      }
+    },
+    {
+      "target": "nav-back",
+      "hint": {
+        "ml": "താഴെ ഇടതുവശത്തെ അമ്പടയാളമായ Back അമർത്തുക.",
+        "en": "Tap Back, the arrow at the bottom left."
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "hint": {
+            "ml": "തിരികെ പോകാൻ ഇടത്തോ വലത്തോ അറ്റത്ത് നിന്ന് ഉള്ളിലേക്ക് സ്വൈപ്പ് ചെയ്യുക. ഇവിടെ അമ്പടയാളം അമർത്തുക.",
+            "en": "Swipe in from the left or right edge to go back. Here, tap the arrow."
+          }
+        },
+        {
+          "brand": [
+            "samsung"
+          ],
+          "nav": "buttons",
+          "hint": {
+            "ml": "താഴെ വലതുവശത്തെ അമ്പടയാളമായ Back അമർത്തുക.",
+            "en": "Tap Back, the arrow at the bottom right."
+          }
+        }
+      ]
+    },
+    {
+      "target": "nav-back",
+      "hint": {
+        "ml": "വീണ്ടും താഴെ ഇടതുവശത്തെ അമ്പടയാളമായ Back അമർത്തുക.",
+        "en": "Tap Back again, the arrow at the bottom left."
+      },
+      "vary": [
+        {
+          "nav": "gestures",
+          "hint": {
+            "ml": "തിരികെ പോകാൻ വീണ്ടും ഇടത്തോ വലത്തോ അറ്റത്ത് നിന്ന് ഉള്ളിലേക്ക് സ്വൈപ്പ് ചെയ്യുക. ഇവിടെ അമ്പടയാളം അമർത്തുക.",
+            "en": "Swipe in from the left or right edge to go back again. Here, tap the arrow."
+          }
+        },
+        {
+          "brand": [
+            "samsung"
+          ],
+          "nav": "buttons",
+          "hint": {
+            "ml": "വീണ്ടും താഴെ വലതുവശത്തെ അമ്പടയാളമായ Back അമർത്തുക.",
+            "en": "Tap Back again, the arrow at the bottom right."
+          }
+        }
+      ]
+    }
+  ],
+  "todoReview": true
+}

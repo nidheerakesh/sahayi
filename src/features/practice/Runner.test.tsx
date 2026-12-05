@@ -102,3 +102,43 @@ describe('drill runner with gesture navigation', () => {
     expect(el('toggle-wifi')).toHaveClass('sim-hl');
   });
 });
+
+describe('drill runner with phone hints', () => {
+  afterEach(cleanup);
+
+  const vd: Drill = {
+    id: 'vx',
+    title: { ml: 'V', en: 'V' },
+    app: 'home',
+    steps: [
+      {
+        target: 'more-apps',
+        hint: { ml: 'Swipe up', en: 'Swipe up' },
+        vary: [{ brand: ['xiaomi'], hint: { ml: 'Swipe left', en: 'Swipe left' } }],
+      },
+      { target: 'app-clock', hint: { ml: 'Tap Clock', en: 'Tap Clock' } },
+    ],
+  };
+
+  it('shows the hint for the learner phone', () => {
+    useStore.setState({ settings: { ...defaultSettings, lang: 'en', brand: 'xiaomi' } });
+    render(
+      <MemoryRouter>
+        <Runner drill={vd} />
+      </MemoryRouter>,
+    );
+    expect(screen.getByText('Swipe left')).toBeInTheDocument();
+    fireEvent.click(el('more-apps'));
+    expect(screen.getByText('Tap Clock')).toBeInTheDocument();
+  });
+
+  it('shows the default hint for other phones', () => {
+    useStore.setState({ settings: { ...defaultSettings, lang: 'en', brand: 'samsung' } });
+    render(
+      <MemoryRouter>
+        <Runner drill={vd} />
+      </MemoryRouter>,
+    );
+    expect(screen.getByText('Swipe up')).toBeInTheDocument();
+  });
+});

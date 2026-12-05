@@ -120,7 +120,7 @@ const checkLesson = (root: string, label: string, l: Lesson, ids: Set<string>, r
 };
 
 const checkDrill = (label: string, d: Drill, res: Res): void => {
-  const lines = d.steps.map((s, i) => ({ n: i + 1, t: s.hint }));
+  const lines = d.steps.flatMap((s, i) => [s, ...(s.vary ?? [])].map((x) => ({ n: i + 1, t: x.hint })));
   res.errors.push(...secretErrors(label, lines));
   res.warnings.push(...multiWarnings(label, lines));
 };

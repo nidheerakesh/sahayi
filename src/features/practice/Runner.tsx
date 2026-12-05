@@ -4,6 +4,8 @@ import Dots from '../../components/Dots';
 import Icon from '../../components/Icon';
 import LangText from '../../components/LangText';
 import Screen from '../../components/Screen';
+import { hintOf } from '../../lib/vary';
+import { useSettings } from '../../store';
 import type { Drill } from '../../types/content';
 import Frame from './Frame';
 import { isDone, needsHelp, startRun, tap } from './model';
@@ -12,6 +14,7 @@ import type { Run } from './model';
 type Props = { drill: Drill };
 
 export default function Runner({ drill }: Props) {
+  const st = useSettings();
   const [run, setRun] = useState<Run>(startRun);
   const [helpAt, setHelpAt] = useState<number | null>(null);
   const n = drill.steps.length;
@@ -44,7 +47,7 @@ export default function Runner({ drill }: Props) {
         <>
           <section className="sim-hint">
             <Dots n={n} i={run.i} />
-            <LangText as="p" className="sim-hint-t" text={step.hint} />
+            <LangText as="p" className="sim-hint-t" text={hintOf(step, st)} />
             {needsHelp(run) ? <LangText as="p" className="sim-hint-help" k="practice.help.hint" /> : null}
           </section>
           <Frame start={drill.app} hl={hl} onTap={onTap} />
